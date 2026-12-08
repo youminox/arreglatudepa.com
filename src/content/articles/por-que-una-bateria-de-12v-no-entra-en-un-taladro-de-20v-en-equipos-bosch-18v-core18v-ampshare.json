@@ -4,141 +4,114 @@
   "path": "/guia-de-compatibilidad-baterias-y-voltaje/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-en-equipos-bosch-18v-core18v-ampshare/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "por que una bateria de 12v no entra en un taladro de 20v en equipos bosch 18v core18v ampshare",
   "title": "Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Equipos Bosch 18V CORE18V y Alianza AMPShare",
-  "seoTitle": "Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Equipos Bosch 18V CORE18V y Alianza AMPShare | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Equipos Bosch 18V CORE18V y Alianza AMPShare. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Equipos Bosch 18V CORE18V y Alianza AMPShare: guía técnica y práctica sobre por qué las baterías de 12v no encajan en herramientas de 18v/20v aunque usen el mismo cargador en equipos bosch 18v core18v y alianza ampshare, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Equipos Bosch 18V CORE18V y Alianza AMPShare, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre por qué las baterías de 12v no encajan en herramientas de 18v/20v aunque usen el mismo cargador en equipos bosch 18v core18v y alianza ampshare, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "readingMinutes": 6,
+  "seoTitle": "Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Equipos Bosch 18V CORE18V y Alianza AMPShare | arreglatudepa.com",
+  "metaDescription": "Por qué una batería de 12V no encaja en herramientas Bosch 18V CORE18V ni AMPShare, y qué pack compacto de 18V conviene elegir.",
+  "excerpt": "Explicamos por qué las baterías de 12V quedan fuera del estándar Bosch 18V CORE18V y AMPShare, y qué batería compacta de 18V elegir si buscas ligereza.",
+  "quickAnswer": "Las baterías **Bosch 12V Max** no encajan en equipos **18V CORE18V / AMPShare** porque la plataforma de 18V emplea rieles deslizantes multipin preparados para descargas superiores a **60A** con **5 celdas 21700**, mientras que el sistema 12V usa un cartucho interno de **3 celdas** incompatible física, eléctrica y digitalmente.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Overhead flat-lay knolling composition showcasing the tool, compatible battery and drill bits (35mm lens): close-up of a cordless drill lithium-ion battery pack, LED charge indicator and charger terminals on an oak workbench, on a birch plywood apartment workbench with a spirit level and brass screws, warm golden-hour afternoon sunlight streaming into a modern apartment. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Equipos Bosch 18V CORE18V y Alianza AMPShare' (por que una bateria de 12v no entra en un taladro de 20v en equipos bosch 18v core18v ampshare) for arreglatudepa.com, featuring equipment in olive sage green with anodized silver accents, on a matte dark-gray technical mat with measuring tools nearby, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Equipos Bosch 18V CORE18V y Alianza AMPShare"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Equipos Bosch 18V CORE18V y Alianza AMPShare** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre por qué las baterías de 12v no encajan en herramientas de 18v/20v aunque usen el mismo cargador en equipos bosch 18v core18v y alianza ampshare, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "La alianza **AMPShare** de **Bosch 18V** permite compartir baterías **CORE18V** entre decenas de marcas profesionales en un mismo taller. Sin embargo, quienes ya poseen un destornillador compacto **Bosch 12V Max** y compran su primer equipo **18V CORE18V** suelen preguntarse por qué la batería pequeña no puede usarse ni siquiera como emergencia en el taladro grande."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Equipos Bosch 18V CORE18V y Alianza AMPShare"
+      "text": "Por qué AMPShare solo unifica 18V y excluye los packs de 12V"
     },
     {
       "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre por qué las baterías de 12v no encajan en herramientas de 18v/20v aunque usen el mismo cargador en equipos bosch 18v core18v y alianza ampshare, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "text": "El estándar **Bosch 18V CORE18V / AMPShare** está optimizado para entregar descargas de altísima corriente (superiores a **60A–90A** en picos de trabajo gracias a sus celdas **21700** y barras colectoras de cobre) sobre una arquitectura de **5 celdas en serie (18V nominal)**. Por el contrario, una batería **12V Max** solo entrega **10,8V nominales** mediante 3 celdas **18650** en un formato cilíndrico de inserción vertical. Si un cargador dual como el **Bosch GAX1218V-30** acepta ambos formatos, es únicamente porque integra un hueco para el cartucho **12V** y un riel lateral para el bloque **18V** sobre dos circuitos reguladores distintos. Revisa el mapa completo de plataformas en nuestro [hub de compatibilidad de baterías y voltaje](/guia-de-compatibilidad-baterias-y-voltaje/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Equipos Bosch 18V CORE18V y Alianza AMPShare",
       "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
+        "Atributo del sistema",
+        "Bosch 12V Max",
+        "Bosch 18V CORE18V (AMPShare)"
       ],
       "rows": [
         [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
+          "Compatibilidad AMPShare multimarca",
+          "No incluida",
+          "Sí, 100 % compatible en 18V"
         ],
         [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
+          "Tipo de celda habitual",
+          "18650 (3 en serie)",
+          "21700 de alta descarga (5 o 10 celdas)"
         ],
         [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
+          "Interfaz de conexión al taladro",
+          "Cartucho interno de 3 pines en el mango",
+          "Riel deslizante plano multipin (5+ contactos)"
         ],
         [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
+          "Protección electrónica COOLPACK",
+          "Disipación pasiva estándar",
+          "Carcasa HDPE conductiva COOLPACK 2.0"
         ]
-      ]
+      ],
+      "caption": "Comparativa técnica entre Bosch 12V Max y la plataforma Bosch 18V CORE18V / AMPShare"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Equipos Bosch 18V CORE18V y Alianza AMPShare"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
-        },
-        {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre por qué las baterías de 12v no encajan en herramientas de 18v/20v aunque usen el mismo cargador en equipos bosch 18v core18v y alianza ampshare, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
-        },
-        {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
+      "text": "Tres razones por las que nunca debes adaptar 12V a 18V CORE18V"
     },
     {
       "type": "ul",
       "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
+        "**Incompatibilidad de protocolo digital:** Los equipos **CORE18V** intercambian datos de temperatura y estado de carga con la placa **AMPShare**; un pack de 12V carece de esa comunicación y el taladro ni siquiera arrancaría.",
+        "**Límite térmico de las celdas:** Someter una batería 12V de 2.0Ah a la demanda de corriente de un taladro percutor de **18V** dispararía su temperatura interna en segundos.",
+        "**Caída de tensión bajo carga:** Al perforar concreto o madera dura, el voltaje de un pack 3S colapsaría por debajo del umbral de corte del variador electrónico."
       ]
     },
     {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Si buscas una batería ligera para tu taladro **Bosch 18V AMPShare** sin cargar peso extra al instalar repisas o cortinas, elige la **CORE18V de 4.0Ah Compact (GBA18V40)**: usa una sola fila de 5 celdas **21700**, pesa mucho menos que los packs de **8.0Ah** y mantiene toda la potencia del sistema.",
+      "title": "La alternativa ligera dentro de 18V CORE18V"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo comprobar la salud de tus baterías CORE18V en casa"
+    },
+    {
+      "type": "p",
+      "text": "Cuando compras herramientas **Bosch 18V** o packs **AMPShare** en Amazon EE. UU., conviene revisar el estado de las celdas apenas llegan o tras meses sin uso en departamento. Puedes seguir nuestra guía para [medir el voltaje real con multímetro en equipos Bosch 18V CORE18V y AMPShare](/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-en-equipos-bosch-18v-core18v-ampshare/) y compararlo con los valores de [baterías usadas solo 1 o 2 veces al mes](/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-para-uso-ocasional-en-departamento/). Así te aseguras de que las 5 celdas **21700** mantengan un equilibrio óptimo entre **18,0V y 20,8V**."
+    },
+    {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "Revisa los packs Bosch CORE18V compatibles con AMPShare en las tarjetas de Amazon integradas en esta página o consulta al Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Equipos Bosch 18V CORE18V y Alianza AMPShare?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿La alianza AMPShare permite usar baterías de 12V de otras marcas en Bosch 18V?",
+      "a": "No. La alianza AMPShare opera exclusivamente sobre la arquitectura deslizante de 18V de Bosch. Las baterías de 12V Max tienen otro diseño físico, voltaje y protocolo electrónico."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Qué voltaje real entrega una batería Bosch CORE18V de 4.0Ah?",
+      "a": "Una batería CORE18V de 4.0Ah entrega alrededor de 18V nominales (hasta 20,5V–21V recién cargada) gracias a 5 celdas 21700 de baja resistencia interna que sostienen el voltaje bajo carga pesada."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Puedo usar baterías Bosch 18V antiguas (no CORE18V) en un taladro AMPShare nuevo?",
+      "a": "Las baterías antiguas Bosch 18V estándar sí encajan en herramientas CORE18V, aunque las herramientas de muy alto consumo rinden mejor con packs CORE18V por su menor caída de tensión."
     }
   ],
   "related": [
-    "/guia-de-compatibilidad-baterias-y-voltaje/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-en-herramientas-makita-18v-lxt-star-protection/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-en-taladros-makita-12v-max-cxt/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-en-equipos-black-decker-20v-powerconnect/"
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-en-taladros-dewalt-20v-max-y-xr/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-en-equipos-bosch-18v-core18v-ampshare/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-en-equipos-black-decker-20v-powerconnect/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-para-uso-ocasional-en-departamento/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-en-equipos-bosch-18v-core18v-ampshare.webp"
 }

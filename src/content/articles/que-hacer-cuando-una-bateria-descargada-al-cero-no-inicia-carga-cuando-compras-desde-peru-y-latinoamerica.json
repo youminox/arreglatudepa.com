@@ -4,141 +4,109 @@
   "path": "/guia-de-compatibilidad-baterias-y-voltaje/que-hacer-cuando-una-bateria-descargada-al-cero-no-inicia-carga-cuando-compras-desde-peru-y-latinoamerica/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "que hacer cuando una bateria descargada al cero no inicia carga cuando compras desde peru y latinoamerica",
   "title": "Por Qué el Cargador Rechaza una Batería Descargada por Debajo del Voltaje Mínimo y Qué Hacer al Comprar en Amazon EE. UU. desde Perú y Latinoamérica",
-  "seoTitle": "Por Qué el Cargador Rechaza una Batería Descargada por Debajo del Voltaje Mínimo y Qué Hacer al Comprar en Amazon EE. UU. desde Perú y Latinoamérica | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Por Qué el Cargador Rechaza una Batería Descargada por Debajo del Voltaje Mínimo y Qué Hacer al Comprar en Amazon EE. UU. desde Perú y Latinoamérica. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Por Qué el Cargador Rechaza una Batería Descargada por Debajo del Voltaje Mínimo y Qué Hacer al Comprar en Amazon EE. UU. desde Perú y Latinoamérica: guía técnica y práctica sobre por qué el cargador rechaza una batería descargada por debajo del voltaje mínimo y qué hacer al comprar en amazon ee. uu. desde perú y latinoamérica, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Por Qué el Cargador Rechaza una Batería Descargada por Debajo del Voltaje Mínimo y Qué Hacer al Comprar en Amazon EE. UU. desde Perú y Latinoamérica, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre por qué el cargador rechaza una batería descargada por debajo del voltaje mínimo y qué hacer al comprar en amazon ee. uu. desde perú y latinoamérica, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "readingMinutes": 6,
+  "seoTitle": "Por Qué el Cargador Rechaza una Batería Descargada por Debajo del Voltaje Mínimo y Qué Hacer al Comprar en Amazon EE. UU. desde Perú y Latinoamérica | arreglatudepa.com",
+  "metaDescription": "Descubre qué hacer si tu batería nueva comprada en Amazon EE. UU. desde Perú o Latinoamérica no carga: revisa voltaje 120V/220V, BMS y pasos de diagnóstico.",
+  "excerpt": "Guía práctica para diagnosticar si tu batería nueva comprada en Amazon EE. UU. cayó en descarga profunda durante el envío o si el problema es el transformador de 220V a 110V.",
+  "quickAnswer": "Al importar herramientas de Amazon EE. UU. a países de 220V como Perú, una batería que no carga suele deberse a dos causas: conectar el cargador de 120V sin transformador de 300 W, o una caída por debajo de 2,5 V/celda tras meses en tránsito aduanero. Verifica primero el voltaje de red y realiza una prueba de 15 minutos.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Eye-level realistic apartment DIY action photograph with authentic natural hands-on framing: close-up of a cordless drill lithium-ion battery pack, LED charge indicator and charger terminals on an oak workbench, on a minimalist home office desk installation with cable grommet and hex drivers, directional home workshop task lamp illumination with authentic contrast. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Por Qué el Cargador Rechaza una Batería Descargada por Debajo del Voltaje Mínimo y Qué Hacer al Comprar en Amazon EE. UU. desde Perú y Latinoamérica' (que hacer cuando una bateria descargada al cero no inicia carga cuando compras desde peru y latinoamerica) for arreglatudepa.com, featuring equipment in terracotta copper accent with matte slate body, in a clean modern garage or studio corner with slate flooring, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué el Cargador Rechaza una Batería Descargada por Debajo del Voltaje Mínimo y Qué Hacer al Comprar en Amazon EE. UU. desde Perú y Latinoamérica"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por Qué el Cargador Rechaza una Batería Descargada por Debajo del Voltaje Mínimo y Qué Hacer al Comprar en Amazon EE. UU. desde Perú y Latinoamérica** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre por qué el cargador rechaza una batería descargada por debajo del voltaje mínimo y qué hacer al comprar en amazon ee. uu. desde perú y latinoamérica, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Acabas de recibir tu kit **DEWALT 20V MAX**, **Bosch 12V Max** o **Makita 18V LXT** comprado en Amazon Estados Unidos desde Perú o Latinoamérica, conectas el cargador y la luz ni enciende, o parpadea en rojo rechazando la batería. Antes de abrir un reclamo de devolución internacional, conviene distinguir entre una **descarga profunda por tránsito** y un **conflicto eléctrico de voltaje doméstico**."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Por Qué el Cargador Rechaza una Batería Descargada por Debajo del Voltaje Mínimo y Qué Hacer al Comprar en Amazon EE. UU. desde Perú y Latinoamérica"
+      "text": "Doble trampa al importar herramientas: red de 220V y meses en tránsito"
     },
     {
       "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre por qué el cargador rechaza una batería descargada por debajo del voltaje mínimo y qué hacer al comprar en amazon ee. uu. desde perú y latinoamérica, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "text": "Los cargadores incluidos en Amazon EE. UU. están diseñados exclusivamente para **120 V / 60 Hz**. En países con red de **220 V** como Perú, Chile o Argentina, enchufarlos directo quema el varistor o el fusible primario en milisegundos, haciendo creer que la batería vino muerta. Por otro lado, si el paquete pasó **4 a 8 semanas** en almacenes aduaneros o carga marítima, las celdas de litio pudieron bajar del umbral de **2,5 V por celda**, activando el bloqueo del **BMS**. Revisa nuestra guía sobre [dejar la batería conectada al comprar desde Latinoamérica](/guia-de-compatibilidad-baterias-y-voltaje/se-puede-dejar-la-bateria-del-taladro-conectada-al-cargador-cuando-compras-desde-peru-y-latinoamerica/) para prevenir fallas posteriores."
     },
     {
       "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Por Qué el Cargador Rechaza una Batería Descargada por Debajo del Voltaje Mínimo y Qué Hacer al Comprar en Amazon EE. UU. desde Perú y Latinoamérica",
       "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
+        "Síntoma observado",
+        "Causa probable en importación",
+        "Prueba de verificación segura"
       ],
       "rows": [
         [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
+          "Cargador totalmente apagado sin batería puesta",
+          "Conexión previa a 220V sin transformador o fusible abierto",
+          "Verificar etiqueta 120V AC y probar con transformador 220V a 110V"
         ],
         [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
+          "LED de error inmediato al insertar la batería nueva",
+          "Voltaje bajo de fábrica tras largo almacenaje en tránsito",
+          "Dejar en cargador 15 min para ver si el BMS sale de reposo"
         ],
         [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
-        ],
-        [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
+          "Cargador rápido se apaga a los pocos minutos",
+          "Transformador reductor subdimensionado (menos de 150 W)",
+          "Cambiar a autotransformador de 300 W reales continuos"
         ]
-      ]
+      ],
+      "caption": "Diagnóstico rápido al recibir un kit de Amazon EE. UU. en Latinoamérica"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Por Qué el Cargador Rechaza una Batería Descargada por Debajo del Voltaje Mínimo y Qué Hacer al Comprar en Amazon EE. UU. desde Perú y Latinoamérica"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
-        },
-        {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre por qué el cargador rechaza una batería descargada por debajo del voltaje mínimo y qué hacer al comprar en amazon ee. uu. desde perú y latinoamérica, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
-        },
-        {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
+      "text": "Cómo actuar paso a paso antes de tramitar una garantía internacional"
     },
     {
       "type": "ul",
       "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
+        "**Confirma el voltaje de entrada del cargador**: lee la placa trasera; modelos como **DEWALT DCB112/DCB115**, **Makita DC18RC** y **Bosch GAL12V-20** de EE. UU. indican **120V ~ 60Hz** y requieren transformador de **300 W** en redes de **220 V**.",
+        "**Realiza dos ciclos de inserción limpia**: desliza la batería firme hasta escuchar el clic; los terminales nuevos a veces traen película antioxidante que impide el contacto en el primer intento.",
+        "**Evalúa un pack de repuesto local o certificado**: si el cargador funciona bien pero la batería sigue en error tras **30 minutos**, consulta el [hub de compatibilidad de baterías y voltaje](/guia-de-compatibilidad-baterias-y-voltaje/) para confirmar qué celdas originales encajan con tu taladro."
       ]
     },
     {
+      "type": "h2",
+      "text": "Por qué las baterías de repuesto oficiales son la vía más rápida en la región"
+    },
+    {
+      "type": "p",
+      "text": "Enviar una batería de litio de regreso a Estados Unidos suele ser complejo por las restricciones aéreas de mercancías peligrosas (**UN3481**). Si confirmas que el pack quedó por debajo de su voltaje mínimo tras un almacenaje prolongado, resulta más práctico adquirir una batería original con chip **BMS** térmico certificado y aprender [a qué porcentaje guardar tus packs Bosch 12V Max](/guia-de-compatibilidad-baterias-y-voltaje/a-que-porcentaje-guardar-las-baterias-si-no-usas-el-taladro-en-taladros-bosch-12v-max-compactos/) o [Makita 12V max CXT](/guia-de-compatibilidad-baterias-y-voltaje/a-que-porcentaje-guardar-las-baterias-si-no-usas-el-taladro-en-taladros-makita-12v-max-cxt/) para proteger tu inversión desde el primer día."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Un cargador rápido con ventilador como el Makita DC18RC consume alrededor de 240 W en pico: usar un convertidor electrónico barato de viaje o un transformador menor a 300 W provocará cortes falsos de carga.",
+      "title": "Dimensiona bien tu transformador en redes de 220V"
+    },
+    {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "¿Necesitas verificar si un cargador o batería de reemplazo es compatible con tu kit importado? Consulta al Asesor IA de arreglatudepa.com o revisa disponibilidad actual en las tarjetas de Amazon integradas en la página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Por Qué el Cargador Rechaza una Batería Descargada por Debajo del Voltaje Mínimo y Qué Hacer al Comprar en Amazon EE. UU. desde Perú y Latinoamérica?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Todos los cargadores de Amazon EE. UU. necesitan transformador en Perú?",
+      "a": "Sí, los kits de DEWALT, Bosch, Makita y BLACK+DECKER vendidos en Amazon EE. UU. traen cargadores de 120V. En Perú y países de 220V necesitas un autotransformador bobinado de al menos 300 W para cargadores rápidos, o 150 W para cargadores compactos de 12V."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Puede llegar una batería nueva descargada al cero desde Amazon?",
+      "a": "Las baterías de litio salen de fábrica al 30% o 40% de carga. Si el contenedor o almacén de courier retiene el pedido varios meses en climas cálidos, la autodescarga puede empujar las celdas por debajo de 2,5 V y activar el bloqueo del BMS."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Conviene devolver una batería dañada desde Perú a Estados Unidos?",
+      "a": "Por normativa aérea internacional (IATA), devolver baterías de litio sueltas desde Latinoamérica es costoso y restringido. Conviene contactar primero al soporte de Amazon con evidencia del error del cargador y verificar si el transformador funciona con otra batería compatible."
     }
   ],
   "related": [
-    "/guia-de-compatibilidad-baterias-y-voltaje/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/que-hacer-cuando-una-bateria-descargada-al-cero-no-inicia-carga-para-uso-ocasional-en-departamento/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/que-hacer-cuando-una-bateria-descargada-al-cero-no-inicia-carga-en-proyectos-intensivos-de-fin-de-semana/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/que-hacer-cuando-una-bateria-descargada-al-cero-no-inicia-carga-para-maximizar-los-anos-de-vida-util/"
+    "/guia-de-compatibilidad-baterias-y-voltaje/se-puede-dejar-la-bateria-del-taladro-conectada-al-cargador-cuando-compras-desde-peru-y-latinoamerica/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/se-puede-dejar-la-bateria-del-taladro-conectada-al-cargador-para-maximizar-los-anos-de-vida-util/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/a-que-porcentaje-guardar-las-baterias-si-no-usas-el-taladro-en-taladros-bosch-12v-max-compactos/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/a-que-porcentaje-guardar-las-baterias-si-no-usas-el-taladro-en-taladros-makita-12v-max-cxt/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-hacer-cuando-una-bateria-descargada-al-cero-no-inicia-carga-cuando-compras-desde-peru-y-latinoamerica.webp"
 }

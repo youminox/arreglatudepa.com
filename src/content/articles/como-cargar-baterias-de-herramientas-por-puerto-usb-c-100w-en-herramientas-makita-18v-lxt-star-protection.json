@@ -4,141 +4,110 @@
   "path": "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-herramientas-makita-18v-lxt-star-protection/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como cargar baterias de herramientas por puerto usb c 100w en herramientas makita 18v lxt star protection",
   "title": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en la Plataforma Makita 18V LXT Star Protection",
-  "seoTitle": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en la Plataforma Makita 18V LXT Star Protection | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en la Plataforma Makita 18V LXT Star Protection. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en la Plataforma Makita 18V LXT Star Protection: guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en la plataforma makita 18v lxt star protection, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en la Plataforma Makita 18V LXT Star Protection, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en la plataforma makita 18v lxt star protection, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
+  "seoTitle": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en la Plataforma Makita 18V LXT Star Protection | arreglatudepa.com",
+  "metaDescription": "Aprende cómo cargar baterías Makita 18V LXT Star Protection con USB-C PD de 100W (100V–240V) sin transformador y aprovecha su modo power bank.",
+  "excerpt": "Guía técnica para cargar baterías Makita 18V LXT Star Protection mediante USB-C PD de 100W en tomas de 100V–240V sin transformador, cuidando el chip BMS.",
+  "quickAnswer": "La carga bidireccional por USB-C PD de 100W permite alimentar packs Makita 18V LXT desde tomas de 100V–240V mediante un adaptador GaN y un módulo de riel compatible, prescindiendo del transformador de 220V a 110V. Además, convierte los 90 Wh de una batería de 5.0Ah en salida portátil de hasta 20V/5A.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Eye-level realistic apartment DIY action photograph with authentic natural hands-on framing: close-up of a cordless drill lithium-ion battery pack, LED charge indicator and charger terminals on an oak workbench, on a minimalist home office desk installation with cable grommet and hex drivers, directional home workshop task lamp illumination with authentic contrast. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en la Plataforma Makita 18V LXT Star Protection' (como cargar baterias de herramientas por puerto usb c 100w en herramientas makita 18v lxt star protection) for arreglatudepa.com, featuring equipment in deep navy blue with satin metallic trim, inside a bright contemporary apartment with minimalist decor, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en la Plataforma Makita 18V LXT Star Protection"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en la Plataforma Makita 18V LXT Star Protection** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en la plataforma makita 18v lxt star protection, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Quien adquiere un kit **Makita 18V LXT** en Amazon Estados Unidos suele encontrarse con un cargador rápido **DC18RC** limitado a **120V AC**. Si vives en un país con red doméstica de **220V**, recurrir a la carga bidireccional por **USB-C PD** de hasta **100W** con un bloque multivoltaje **100V–240V** evita cargar con transformadores de hierro pesados en el departamento."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en la Plataforma Makita 18V LXT Star Protection"
-    },
-    {
-      "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en la plataforma makita 18v lxt star protection, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "text": "Comunicación con el chip Star Protection durante la carga USB-C PD"
     },
     {
       "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en la Plataforma Makita 18V LXT Star Protection",
       "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
+        "Sistema utilizado",
+        "Rango de red AC",
+        "Perfil USB-C PD",
+        "Protección térmica"
       ],
       "rows": [
         [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
+          "Cargador Makita DC18RC (EE. UU.)",
+          "120V exclusivamente",
+          "No aplica",
+          "Ventilador forzado + pin amarillo"
         ],
         [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
+          "Adaptador bidireccional PD 100W",
+          "100V–240V vía fuente GaN",
+          "5V/9V/15V/20V hasta 5A",
+          "Corte BMS integrado en pack LXT"
         ],
         [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
-        ],
-        [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
+          "Adaptador Makita ADP05",
+          "Solo batería LXT 18V",
+          "Doble salida USB-A 5V/2.1A",
+          "Solo descarga controlada"
         ]
-      ]
+      ],
+      "caption": "Parámetros eléctricos de carga USB-C PD frente al cargador de riel tradicional Makita 18V LXT"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en la Plataforma Makita 18V LXT Star Protection"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
-        },
-        {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en la plataforma makita 18v lxt star protection, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
-        },
-        {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
+      "text": "Requisitos para una recarga estable en baterías BL1830B, BL1840B y BL1850B"
     },
     {
       "type": "ul",
       "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
+        "**Bloque GaN de 65W o 100W**: debe soportar entrada **100V–240V~ 50/60Hz** y entregar el perfil **20V DC** continuo para elevar el voltaje hacia los **18V nominales** del pack LXT.",
+        "**Cable USB-C certificado 5A**: indispensable para evitar caídas de tensión y sobrecalentamiento en los conectores cuando se superan los **60W**.",
+        "**Contactos Star Protection limpios**: las baterías con estrella amarilla o conector amarillo monitorean temperatura y descarga; mantén las ranuras libres de polvo de yeso o melamina.",
+        "**Enfriamiento previo**: tras atornillar en serie o perforar madera dura, deja reposar la batería **15 minutos** antes de conectarla al puerto USB-C."
       ]
     },
     {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "A diferencia del cargador rápido **DC18RC** que inyecta aire frío a través de las rejillas del pack, un adaptador USB-C PD carga de forma pasiva. Si el indicador parpadea o bloquea la entrada, revisa [el significado de las luces LED en cargadores Makita 18V LXT](/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-herramientas-makita-18v-lxt-star-protection/).",
+      "title": "Consideración térmica de la carga pasiva"
+    },
+    {
+      "type": "h2",
+      "text": "Salida de energía portátil y respaldo para herramientas compactas"
+    },
+    {
+      "type": "p",
+      "text": "Una batería **BL1850B de 5.0Ah** almacena **90 Wh** de energía útil, suficiente para recargar por completo una laptop de trabajo o un [destornillador eléctrico de 4V u 8V USB](/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-destornilladores-electricos-4v-y-8v-usb/) gracias al flujo bidireccional. Para mantener tus equipos al día entre proyectos, explora toda nuestra [sección de compatibilidad de baterías y voltajes](/guia-de-compatibilidad-baterias-y-voltaje/)."
+    },
+    {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "Verifica la disponibilidad y especificaciones vigentes de los kits Makita 18V LXT en las tarjetas de Amazon de esta página, o consulta al Asesor IA si necesitas confirmar compatibilidad de cargadores."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en la Plataforma Makita 18V LXT Star Protection?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Es seguro cargar una batería Makita BL1850B por USB-C PD sin el cargador DC18RC?",
+      "a": "Sí, siempre que utilices un adaptador bidireccional compatible con el riel LXT y un cargador GaN de 100V–240V. No obstante, el tiempo de carga será ligeramente mayor que en el cargador rápido con ventilador DC18RC."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Puedo usar mi batería Makita 18V LXT como power bank de alta capacidad?",
+      "a": "Sí. Una batería Makita de 18V 5.0Ah entrega hasta 90 Wh, permitiendo cargar teléfonos, routers o portátiles mediante el perfil Power Delivery de 20V cuando se usa un módulo bidireccional."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Qué ocurre si conecto el cargador Makita de Amazon EE. UU. a una toma de 220V?",
+      "a": "Si enchufas el cargador original estadounidense de 120V directamente a 220V sin transformador, el fusible térmico y el circuito primario se dañarán de inmediato. El método USB-C PD universal evita por completo ese problema."
     }
   ],
   "related": [
-    "/guia-de-compatibilidad-baterias-y-voltaje/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-taladros-makita-12v-max-cxt/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-equipos-black-decker-20v-powerconnect/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-destornilladores-electricos-4v-y-8v-usb/"
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-herramientas-makita-18v-lxt-star-protection/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-destornilladores-electricos-4v-y-8v-usb/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-proyectos-intensivos-de-fin-de-semana/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-saber-si-una-bateria-de-litio-esta-bloqueada-por-temperatura-en-herramientas-dewalt-12v-max-xtreme/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-herramientas-makita-18v-lxt-star-protection.webp"
 }

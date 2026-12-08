@@ -4,141 +4,110 @@
   "path": "/guia-de-compatibilidad-baterias-y-voltaje/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-en-destornilladores-electricos-4v-y-8v-usb/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuanto tiempo tarda en cargar cada bateria segun los amperios en destornilladores electricos 4v y 8v usb",
   "title": "Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Destornilladores Eléctricos de 4V y 8V",
-  "seoTitle": "Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Destornilladores Eléctricos de 4V y 8V | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Destornilladores Eléctricos de 4V y 8V. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Destornilladores Eléctricos de 4V y 8V: guía técnica y práctica sobre tabla de tiempos exactos de carga según la capacidad (ah) y los amperios del cargador en destornilladores eléctricos de 4v y 8v, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Destornilladores Eléctricos de 4V y 8V, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre tabla de tiempos exactos de carga según la capacidad (ah) y los amperios del cargador en destornilladores eléctricos de 4v y 8v, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "readingMinutes": 6,
+  "seoTitle": "Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Destornilladores Eléctricos de 4V y 8V | arreglatudepa.com",
+  "metaDescription": "Tiempos exactos de carga para destornilladores eléctricos 4V USB y 8V MAX según amperios (0.5A vs 2A), compatibilidad USB-C y cuidados de batería.",
+  "excerpt": "Descubre cuánto tarda en cargar un destornillador eléctrico de 4V USB-C o 8V MAX según uses un puerto de 0.5 A o un adaptador de 2.0 A, y qué cables evitar.",
+  "quickAnswer": "Un destornillador eléctrico de **4V** con batería de **1.5 Ah** tarda entre **60 y 80 minutos** usando un adaptador de **5V / 2A**, pero supera las **3 horas** en un puerto USB de **0.5 A**. En modelos de **8V MAX** con batería removible de **1.0 Ah**, la base dedicada completa la carga en **60 minutos**.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Overhead flat-lay knolling composition showcasing the tool, compatible battery and drill bits (35mm lens): close-up of a cordless drill lithium-ion battery pack, LED charge indicator and charger terminals on an oak workbench, on a birch plywood apartment workbench with a spirit level and brass screws, warm golden-hour afternoon sunlight streaming into a modern apartment. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Destornilladores Eléctricos de 4V y 8V' (cuanto tiempo tarda en cargar cada bateria segun los amperios en destornilladores electricos 4v y 8v usb) for arreglatudepa.com, featuring equipment in arctic white with warm stone-gray details, on a matte dark-gray technical mat with measuring tools nearby, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Destornilladores Eléctricos de 4V y 8V"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Destornilladores Eléctricos de 4V y 8V** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre tabla de tiempos exactos de carga según la capacidad (ah) y los amperios del cargador en destornilladores eléctricos de 4v y 8v, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Cuando armas docenas de tornillos en melamina, gabinetes, enchufes o gabinetes de computadora con un destornillador eléctrico de **4V** (como el **DEWALT DWHT66719** o el **Bosch GO**) o de **8V** giroscópico (como el **DEWALT DCF680**), la recarga suele hacerse mediante cable **USB-C**, **Micro-USB** o base dedicada. Aunque parecen dispositivos simples, conectarlos a un cargador de celular antiguo de **0.5 A** puede triplicar el tiempo de espera. Revisa primero cómo se comparan frente a sistemas mayores en nuestra [guía de compatibilidad de baterías y voltaje](/guia-de-compatibilidad-baterias-y-voltaje/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Destornilladores Eléctricos de 4V y 8V"
-    },
-    {
-      "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre tabla de tiempos exactos de carga según la capacidad (ah) y los amperios del cargador en destornilladores eléctricos de 4v y 8v, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "text": "Tiempos de carga según capacidad y amperaje del adaptador en 4V y 8V"
     },
     {
       "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Destornilladores Eléctricos de 4V y 8V",
       "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
+        "Tipo de destornillador",
+        "Capacidad típica",
+        "Puerto PC / Adaptador 0.5 A",
+        "Adaptador USB 1.5 A – 2.0 A / Base 8V"
       ],
       "rows": [
         [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
+          "4V USB-C / Micro-USB (1 celda)",
+          "1.5 Ah (1500 mAh)",
+          "190 – 210 min",
+          "60 – 80 min"
         ],
         [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
+          "4V USB-C Alta Capacidad",
+          "2.0 Ah (2000 mAh)",
+          "250 – 280 min",
+          "85 – 105 min"
         ],
         [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
-        ],
-        [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
+          "8V MAX Giroscópico (2 celdas)",
+          "1.0 Ah (DCB080)",
+          "No usa USB directo",
+          "60 min (con cargador DCB095)"
         ]
-      ]
+      ],
+      "caption": "Minutos aproximados hasta carga completa en destornilladores de 4V USB (batería integrada) y 8V MAX (batería removible)"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Destornilladores Eléctricos de 4V y 8V"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
-        },
-        {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre tabla de tiempos exactos de carga según la capacidad (ah) y los amperios del cargador en destornilladores eléctricos de 4v y 8v, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
-        },
-        {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
+      "text": "Reglas prácticas para cargar destornilladores USB sin dañar la celda integrada"
     },
     {
       "type": "ul",
       "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
+        "**Límite interno de entrada:** Aunque conectes un cargador **USB-C Power Delivery** de **65 W** de laptop, el circuito **BMS** del destornillador de **4V** suele limitar la absorción a **5 V / 1.5 A – 2.0 A** como máximo.",
+        "**Evita puertos USB de TV o PC:** Un puerto USB 2.0 estándar entrega solo **0.5 A**, lo que estira la carga de una celda de **2.0 Ah** por encima de las **4 horas**.",
+        "**Cable USB-C a USB-C vs. USB-A:** Algunos modelos económicos de **4V** solo negocian **5 V** correctamente usando un cable **USB-A a USB-C** conectado a un cubo de teléfono de **5V / 2A**.",
+        "**Cuidado en zonas húmedas:** El puerto USB descubierto junta polvo y humedad; protege tu herramienta igual que explicamos en [protección contra humedad en líneas compactas 12V MAX](/guia-de-compatibilidad-baterias-y-voltaje/que-significan-los-amperios-hora-ah-1-5ah-2ah-4ah-5ah-en-herramientas-dewalt-12v-max-xtreme/)."
       ]
     },
     {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "En los destornilladores de **4V** con batería interna no removible, nunca fuerces el trabajo hasta apagar por completo el equipo ni lo dejes descargado en un cajón durante meses: si la única celda **18650** cae por debajo de **2.5 V**, el puerto USB dejará de reconocerla.",
+      "title": "Protege la celda única de tu destornillador 4V"
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo pasar de un destornillador 4V/8V a una plataforma con cargador dedicado"
+    },
+    {
+      "type": "p",
+      "text": "Un modelo de **4V** con **1.5 Ah** rinde perfectamente para **150 a 200 tornillos** pequeños de muebles antes de pedir cable, y un cargador de celular de **5V / 2A** lo deja listo en poco más de una hora. Si tus proyectos empiezan a exigir perforación en madera gruesa o tornillos estructurales largos, conviene evaluar plataformas intercambiables como las revisadas en [qué significan los amperios-hora en Makita 18V LXT](/guia-de-compatibilidad-baterias-y-voltaje/que-significan-los-amperios-hora-ah-1-5ah-2ah-4ah-5ah-en-herramientas-makita-18v-lxt-star-protection/)."
+    },
+    {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "Explora los destornilladores eléctricos de **4V** y **8V** disponibles en las tarjetas de Amazon de esta página, o consulta al Asesor IA para elegir el modelo exacto para tus muebles."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Destornilladores Eléctricos de 4V y 8V?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Puedo cargar un destornillador 4V con el cargador rápido USB-C de mi celular o laptop?",
+      "a": "No se quema porque el chip interno del destornillador regula la entrada a **5 V** y máximo **1.5 A – 2.0 A**. Sin embargo, algunos modelos económicos no reconocen cargadores **USB-C Power Delivery** puros y requieren un adaptador **USB-A de 5V / 2A**."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Cuánto tarda en cargar la batería de un destornillador DEWALT 8V MAX giroscópico?",
+      "a": "La batería **DCB080 de 8V MAX (1.0 Ah)** tarda aproximadamente **60 minutos** en el cargador de base dedicado **DCB095**, ya que trabaja a **7.2 V nominales** y requiere carga balanceada por base, no por cable USB."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Por qué mi destornillador 4V USB-C no enciende el LED cuando uso un cable USB-C a USB-C?",
+      "a": "Significa que tu destornillador solo acepta negociación básica de **5 V** por pines USB-A clásicos. Usa el cable incluido conectado a un cubo cargador estándar de **5V / 2A** para completar la carga en **60 a 80 minutos**."
     }
   ],
   "related": [
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-afecta-la-humedad-de-ciudades-costeras-a-los-contactos-en-herramientas-makita-18v-lxt-star-protection/",
     "/guia-de-compatibilidad-baterias-y-voltaje/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-cuando-compras-desde-peru-y-latinoamerica/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-para-uso-ocasional-en-departamento/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-en-proyectos-intensivos-de-fin-de-semana/"
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-los-amperios-hora-ah-1-5ah-2ah-4ah-5ah-en-herramientas-dewalt-12v-max-xtreme/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-los-amperios-hora-ah-1-5ah-2ah-4ah-5ah-en-herramientas-makita-18v-lxt-star-protection/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-en-destornilladores-electricos-4v-y-8v-usb.webp"
 }

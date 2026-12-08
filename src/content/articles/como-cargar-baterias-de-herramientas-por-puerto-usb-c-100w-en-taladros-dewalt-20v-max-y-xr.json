@@ -4,141 +4,120 @@
   "path": "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-taladros-dewalt-20v-max-y-xr/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como cargar baterias de herramientas por puerto usb c 100w en taladros dewalt 20v max y xr",
   "title": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Taladros y Atornilladores DEWALT 20V MAX y XR",
-  "seoTitle": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Taladros y Atornilladores DEWALT 20V MAX y XR | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Taladros y Atornilladores DEWALT 20V MAX y XR. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Taladros y Atornilladores DEWALT 20V MAX y XR: guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en taladros y atornilladores dewalt 20v max y xr, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Taladros y Atornilladores DEWALT 20V MAX y XR, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en taladros y atornilladores dewalt 20v max y xr, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
+  "seoTitle": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Taladros y Atornilladores DEWALT 20V MAX y XR | arreglatudepa.com",
+  "metaDescription": "Cómo cargar baterías DEWALT 20V MAX y XR por USB-C PD 100W (100V–240V) sin transformador y usarlas como power bank bidireccional.",
+  "excerpt": "Aprende a cargar baterías DEWALT 20V MAX y XR por USB-C PD hasta 100W sin transformador usando fuentes universales 100V–240V y su función power bank.",
+  "quickAnswer": "La carga bidireccional por USB-C PD en DEWALT 20V MAX y XR funciona acoplando el adaptador DCB094K a la batería y conectándolo a un cargador USB-C PD universal (100V–240V) de hasta 100 W. Esto elimina el transformador en redes de 220 V y permite usar la batería para cargar laptops o celulares.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Oblique workshop tabletop photography with soft background bokeh and crisp tool textures: close-up of a cordless drill lithium-ion battery pack, LED charge indicator and charger terminals on an oak workbench, inside a white oak melamine kitchen cabinet installation with a 35mm hinge, directional home workshop task lamp illumination with authentic contrast. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Taladros y Atornilladores DEWALT 20V MAX y XR' (como cargar baterias de herramientas por puerto usb c 100w en taladros dewalt 20v max y xr) for arreglatudepa.com, featuring equipment in arctic white with warm stone-gray details, on a warm walnut table beside a sunlit window, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Taladros y Atornilladores DEWALT 20V MAX y XR"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Taladros y Atornilladores DEWALT 20V MAX y XR** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en taladros y atornilladores dewalt 20v max y xr, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Si compraste un kit **DEWALT 20V MAX** o **XR** en Amazon Estados Unidos (como el **DCD777D1** o el **DCD794D1**) y vives en un país con red eléctrica de **220 V**, sabes lo incómodo que es depender de un transformador pesado para enchufar el cargador tradicional de **120 V**. La carga bidireccional por **USB-C Power Delivery (PD)** resuelve ese problema de raíz usando un adaptador compacto conectado a cualquier cargador de pared universal **100V–240V**."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Taladros y Atornilladores DEWALT 20V MAX y XR"
+      "text": "Cómo opera el protocolo USB-C PD 100W en baterías DEWALT 20V MAX y XR"
     },
     {
       "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en taladros y atornilladores dewalt 20v max y xr, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
+      "text": "El accesorio clave dentro del ecosistema es el cargador portátil bidireccional **DEWALT DCB094K**, que se desliza directamente sobre cualquier batería **DEWALT 20V MAX**, **XR** o **FLEXVOLT**. A diferencia de un cable USB común de **5 V**, el protocolo **USB-C PD** negocia dinámicamente voltajes de **5 V, 9 V, 12 V, 15 V y 20 V** hasta **5 A** (**100 W** máximo). Para cargar la batería del taladro, enchufas un cargador de pared **GaN USB-C PD** (de **100V–240V** universales, como el de una laptop moderna) al puerto del **DCB094K**, que eleva y regula la corriente para llenar el pack de forma segura."
     },
     {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "type": "p",
+      "text": "En sentido inverso, ese mismo puerto **USB-C** entrega hasta **100 W** desde tu batería **20V MAX** hacia una computadora portátil, tablet o teléfono durante un apagón en el departamento. Si usas el cargador clásico de pared y ves parpadeos inusuales, consulta nuestra guía de [luces LED en cargadores DEWALT 20V MAX y XR](/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-taladros-dewalt-20v-max-y-xr/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Taladros y Atornilladores DEWALT 20V MAX y XR",
       "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
+        "Método de carga",
+        "Voltaje de entrada en pared",
+        "Potencia máxima USB-C PD",
+        "Ventaja principal en departamento / viaje"
       ],
       "rows": [
         [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
+          "Cargador estándar DEWALT (DCB112 / DCB115)",
+          "120 V ~ 60 Hz (versión EE. UU.)",
+          "No aplica (solo carga la batería)",
+          "Requiere transformador reductor en países de 220 V"
         ],
         [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
-        ],
-        [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
-        ],
-        [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
+          "Adaptador bidireccional DCB094K + cubo PD GaN",
+          "100V–240V (universal según el cubo USB-C)",
+          "Hasta 100 W de entrada y salida bidireccional",
+          "Elimina el transformador pesado y sirve de power bank para laptop"
         ]
-      ]
+      ],
+      "caption": "Comparativa entre cargador tradicional 120V y carga bidireccional USB-C PD 100W en DEWALT 20V MAX"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Taladros y Atornilladores DEWALT 20V MAX y XR"
+      "text": "Requisitos de potencia: por qué necesitas un cargador PD y cable certificados"
+    },
+    {
+      "type": "p",
+      "text": "Aunque el **DCB094K** acepta fuentes **USB-C PD** desde **18 W** o **30 W**, con un cubo pequeño la recarga de una batería **2.0 Ah** o **5.0 Ah** será lenta. Para aprovechar la velocidad completa de **100 W**, combina un cargador de pared **GaN USB-C PD** de **65 W** a **100 W** (**100V–240V**) con un cable **USB-C a USB-C** que integre chip **E-Marker** de **5 A** (**100 W**). Un cable genérico sin **E-Marker** quedará limitado a **60 W** (**20 V / 3 A**). Revisa más soluciones de compatibilidad eléctrica en el [hub de compatibilidad de baterías y voltaje](/guia-de-compatibilidad-baterias-y-voltaje/)."
+    },
+    {
+      "type": "h2",
+      "text": "Pasos para cargar tu batería DEWALT 20V MAX por USB-C sin transformador"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
+          "name": "Acopla el adaptador bidireccional",
+          "text": "Desliza el DEWALT DCB094K sobre tu batería 20V MAX o XR hasta escuchar el clic del seguro."
         },
         {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en taladros y atornilladores dewalt 20v max y xr, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
+          "name": "Conecta un cubo GaN 100V–240V",
+          "text": "Enchufa un cargador USB-C PD de 65 W a 100 W directo al tomacorriente (funciona en 110 V y 220 V sin adaptador de voltaje)."
         },
         {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
+          "name": "Verifica el cable E-Marker",
+          "text": "Usa un cable USB-C a USB-C certificado para 100 W y confirma que el indicador LED muestre el progreso de carga."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
-      ]
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Un adaptador de viaje simple (solo clavija física) NO convierte 220 V a 120 V para los cargadores tradicionales de caja comprados en Amazon EE. UU. En cambio, un cargador de pared USB-C PD moderno sí es multivoltaje real (100V–240V) de fábrica.",
+      "title": "Diferencia crítica entre adaptador físico y fuente 100V–240V"
     },
     {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "Revisa la disponibilidad del kit cargador USB-C PD para DEWALT 20V MAX y taladros compatibles en las tarjetas de Amazon de esta página, o consulta al Asesor IA para confirmar si tu fuente USB-C actual entrega el vataje adecuado."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Taladros y Atornilladores DEWALT 20V MAX y XR?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Puedo cargar una batería DEWALT 20V MAX en 220 V usando USB-C sin transformador?",
+      "a": "Sí, mediante el adaptador bidireccional DEWALT DCB094K combinado con un cargador de pared USB-C PD de 100V–240V, eliminando la necesidad de un transformador reductor 220V a 120V."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Qué significa que la carga por USB-C sea bidireccional de 100W?",
+      "a": "El estándar USB-C Power Delivery permite hasta 100 W tanto para recargar la batería DEWALT desde la pared como para alimentar laptops, tablets o teléfonos desde la batería en caso de corte eléctrico."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Necesito obligatoriamente un cargador de pared de 100 W o sirve uno de 65 W?",
+      "a": "También funciona con cargadores USB-C PD de 45 W o 65 W (e incluso 30 W), simplemente tardará un poco más en completar la carga respecto a un cargador de 100 W."
     }
   ],
   "related": [
-    "/guia-de-compatibilidad-baterias-y-voltaje/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-herramientas-dewalt-12v-max-xtreme/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-taladros-bosch-12v-max-compactos/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-equipos-bosch-18v-core18v-ampshare/"
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-taladros-dewalt-20v-max-y-xr/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-equipos-bosch-18v-core18v-ampshare/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-equipos-black-decker-20v-powerconnect/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-para-uso-ocasional-en-departamento/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-taladros-dewalt-20v-max-y-xr.webp"
 }

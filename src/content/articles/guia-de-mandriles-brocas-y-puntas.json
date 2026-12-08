@@ -3,163 +3,111 @@
   "pillar": "guia-de-mandriles-brocas-y-puntas",
   "path": "/guia-de-mandriles-brocas-y-puntas/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "guia de mandriles 3 8 vs 1 2 vastagos y medidas de brocas y puntas",
   "title": "Guía de Mandriles (3/8\" vs 1/2\" vs 1/4\" Hex), Vástagos y Medidas Exactas de Brocas y Puntas",
-  "seoTitle": "Guía de Mandriles (3/8\" vs 1/2\" vs 1/4\" Hex), Vástagos y Medidas Exactas de Brocas y Puntas | ArreglaTuDepa.com",
-  "metaDescription": "Guía completa sobre compatibilidad mecánica entre portabrocas sin llave de 3/8\" (10 mm), 1/2\" (13 mm), encastre hexagonal rápido 1/4\", SDS-Plus, diferencias entre PH2, PZ2 y Torx, y tablas de equivalencia broca-tarugo. Compara DEWALT, Bosch, Makita y BLACK+DECKER por presupuesto, trabajo y compatibilidad en Amazon EE. UU.",
-  "excerpt": "Explora las 200 guías sobre compatibilidad mecánica entre portabrocas sin llave de 3/8\" (10 mm), 1/2\" (13 mm), encastre hexagonal rápido 1/4\", SDS-Plus, diferencias entre PH2, PZ2 y Torx, y tablas de equivalencia broca-tarugo con tablas de baterías, cargadores, brocas y puntas compatibles.",
-  "quickAnswer": "En esta sección reunimos 200 guías especializadas sobre compatibilidad mecánica entre portabrocas sin llave de 3/8\" (10 mm), 1/2\" (13 mm), encastre hexagonal rápido 1/4\", SDS-Plus, diferencias entre PH2, PZ2 y Torx, y tablas de equivalencia broca-tarugo. Comparamos equipos de DEWALT, Bosch, Makita y BLACK+DECKER según presupuesto y tipo de trabajo, detallando qué baterías, cargadores, brocas y puntas son compatibles en Amazon Estados Unidos.",
-  "readingMinutes": 8,
+  "seoTitle": "Guía de Mandriles (3/8\" vs 1/2\" vs 1/4\" Hex), Vástagos y Medidas Exactas de Brocas y Puntas | arreglatudepa.com",
+  "metaDescription": "Guía de mandriles (3/8\" vs 1/2\" vs 1/4\" Hex), vástagos, equivalencias en pulgadas y milímetros y diferencias entre puntas PH2 y PZ2.",
+  "excerpt": "Domina las medidas de mandriles (3/8\", 1/2\" y 1/4\" hex), vástagos compatibles, equivalencias en pulgadas a milímetros y la diferencia crítica entre puntas PH2 y PZ2.",
+  "quickAnswer": "El mandril de 1/2\" (13 mm) admite brocas más gruesas y ofrece mejor agarre que el de 3/8\" (10 mm), mientras el encastre 1/4\" hexagonal permite cambio rápido de puntas. Verificar si un tornillo es PH2 o PZ2 y respetar la equivalencia exacta entre broca y tarugo evita daños y holguras.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Oblique workshop tabletop photography with soft background bokeh and crisp tool textures: extreme macro photograph of a brushed steel keyless 1/2-inch drill chuck clamping a flute drill bit next to 1/4-inch hex screwdriver bits on birch wood, inside a white oak melamine kitchen cabinet installation with a 35mm hinge, directional home workshop task lamp illumination with authentic contrast. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Dynamic action-ready placement on clean counter surface with subtle reflections: realistic scene illustrating 'Guía de Mandriles (3/8\" vs 1/2\" vs 1/4\" Hex), Vástagos y Medidas Exactas de Brocas y Puntas' (guia de mandriles 3 8 vs 1 2 vastagos y medidas de brocas y puntas) for arreglatudepa.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a clean stone countertop with neatly arranged accessories, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Guía de Mandriles (3/8\" vs 1/2\" vs 1/4\" Hex), Vástagos y Medidas Exactas de Brocas y Puntas"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub especializado de **Guía de Mandriles (3/8\" vs 1/2\" vs 1/4\" Hex), Vástagos y Medidas Exactas de Brocas y Puntas** en **ArreglaTuDepa.com**. Aquí agrupamos nuestras **200 guías verificadas** sobre **compatibilidad mecánica entre portabrocas sin llave de 3/8\" (10 mm), 1/2\" (13 mm), encastre hexagonal rápido 1/4\", SDS-Plus, diferencias entre PH2, PZ2 y Torx, y tablas de equivalencia broca-tarugo**, diseñadas bajo una arquitectura estricta sin canibalización para ayudarte a comprar con total seguridad en **Amazon Estados Unidos (`amazon.com`)** o **Amazon España (`amazon.es`)**."
-    },
-    {
-      "type": "p",
-      "text": "Tanto si buscas **[los mejores taladros inalámbricos para departamento y casa](/herramientas-por-presupuesto-y-trabajo/mejores-taladros-inalambricos-para-departamento-y-casa-amazon/)**, como si quieres comparar **[DEWALT vs Bosch vs Makita vs BLACK+DECKER](/comparativas-de-herramientas/dewalt-vs-bosch-vs-makita-vs-black-decker-cual-elegir/)**, revisar el **[DEWALT DCD777D1 20V MAX Brushless](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/)** o confirmar la **[tabla de baterías y cargadores compatibles](/baterias-y-cargadores-compatibles/tabla-compatibilidad-baterias-dewalt-20v-bosch-18v-makita-lxt/)**, cada página te indica presupuesto real, tipo de trabajo y consumibles exactos."
+      "text": "Comprar un set de brocas o puntas sin revisar el tamaño del mandril y el tipo de vástago termina en piezas que no entran en la boquilla o puntas que patinan destruyendo la ranura del tornillo. Dominar las medidas en pulgadas, milímetros y perfiles de encastre resuelve cualquier instalación doméstica a la primera."
     },
     {
       "type": "h2",
-      "text": "Qué analizamos en Guía de Mandriles"
-    },
-    {
-      "type": "p",
-      "text": "En cada una de las **200 guías** de este silo respondemos las cuatro dudas críticas antes de invertir tu dinero: **1) El rango de presupuesto en dólares en Amazon EE. UU.**; **2) El tipo de trabajo exacto** (armar muebles de melamina, drywall, ladrillo hueco o concreto armado); **3) La plataforma de batería y cargador compatible (`12V`, `18V LXT`, `18V CORE18V` o `20V MAX`)**; y **4) Las brocas, puntas `1/4\" Hex` y accesorios compatibles con su mandril**."
+      "text": "Diferencias entre mandriles de 3/8\", 1/2\" y encastre hexagonal 1/4\""
     },
     {
       "type": "table",
-      "caption": "Guías principales en Guía de Mandriles",
       "headers": [
-        "Guía Técnica / Comparativa de Herramientas",
-        "Enlace Directo"
+        "Tipo de mandril / boquilla",
+        "Apertura máxima (pulg. / mm)",
+        "Vástagos que acepta",
+        "Herramientas típicas"
       ],
       "rows": [
         [
-          "Mandril de 3/8\" (10 mm) vs 1/2\" (13 mm) vs 1/4\" Hex: Qué Brocas y Puntas Entran en Cada Uno",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/diferencia-mandril-3-8-vs-1-2-pulgada-y-1-4-hex-que-brocas-entran/)"
+          "Mandril sin llave 3/8\"",
+          "Hasta 3/8\" (10 mm)",
+          "Cilíndrico y hexagonal 1/4\"",
+          "Bosch 12V Max, BLACK+DECKER LDX120C"
         ],
         [
-          "Tabla Exacta de Equivalencias entre Broca, Tarugo y Tornillo (Pulgadas a Milímetros) en Taladros Compactos con Mandril de 3/8\" (10 mm)",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-en-taladros-compactos-de-3-8-pulgadas/)"
+          "Mandril sin llave 1/2\"",
+          "Hasta 1/2\" (13 mm)",
+          "Cilíndrico hasta 13 mm, 3 caras y 1/4\" hex",
+          "DEWALT 20V MAX, Makita 18V LXT"
         ],
         [
-          "Tabla Exacta de Equivalencias entre Broca, Tarugo y Tornillo (Pulgadas a Milímetros) en Taladros y Percutores con Mandril de 1/2\" (13 mm)",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-en-taladros-percutores-de-1-2-pulgada/)"
-        ],
-        [
-          "Tabla Exacta de Equivalencias entre Broca, Tarugo y Tornillo (Pulgadas a Milímetros) en Atornilladores de Impacto de 1/4\" Hexagonal",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-en-atornilladores-de-impacto-1-4-hex/)"
-        ],
-        [
-          "Tabla Exacta de Equivalencias entre Broca, Tarugo y Tornillo (Pulgadas a Milímetros) en Destornilladores Eléctricos de 4V y 8V",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-en-destornilladores-electricos-de-precision/)"
-        ],
-        [
-          "Tabla Exacta de Equivalencias entre Broca, Tarugo y Tornillo (Pulgadas a Milímetros) en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887)",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-en-modelos-dewalt-20v-y-12v/)"
-        ],
-        [
-          "Tabla Exacta de Equivalencias entre Broca, Tarugo y Tornillo (Pulgadas a Milímetros) en Taladros Bosch 12V Max, 18V y Sistema Flexiclick",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-en-modelos-bosch-12v-y-flexiclick/)"
-        ],
-        [
-          "Tabla Exacta de Equivalencias entre Broca, Tarugo y Tornillo (Pulgadas a Milímetros) en Taladros y Atornilladores Makita 18V LXT y 12V CXT",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-en-modelos-makita-18v-lxt-y-cxt/)"
-        ],
-        [
-          "Tabla Exacta de Equivalencias entre Broca, Tarugo y Tornillo (Pulgadas a Milímetros) en Equipos BLACK+DECKER 20V MAX y Cabezales MATRIX",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-en-taladros-black-decker-20v-y-matrix/)"
-        ],
-        [
-          "Tabla Exacta de Equivalencias entre Broca, Tarugo y Tornillo (Pulgadas a Milímetros) al Instalar Tarugos de 6 mm (1/4\"), 8 mm (5/16\") y 10 mm (3/8\")",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-para-tarugos-de-6mm-8mm-y-10mm/)"
-        ],
-        [
-          "Tabla Exacta de Equivalencias entre Broca, Tarugo y Tornillo (Pulgadas a Milímetros) al Perforar Perfiles de Aluminio, Fierro y Acero",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-al-perforar-acero-inoxidable-y-aluminio/)"
-        ],
-        [
-          "Tabla Exacta de Equivalencias entre Broca, Tarugo y Tornillo (Pulgadas a Milímetros) al Instalar Tornillos de Muebles, Melamina y Bisagras",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-al-armar-muebles-y-bisagras-europeas/)"
-        ],
-        [
-          "Tabla Exacta de Equivalencias entre Broca, Tarugo y Tornillo (Pulgadas a Milímetros) en tu Caja Básica de Herramientas para Departamento",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-para-arreglos-rapidos-en-departamento/)"
-        ],
-        [
-          "Diferencia entre Punta Phillips (PH2) y Pozidriv (PZ2): Por Qué Se Barren las Bisagras de Cocina en Taladros Compactos con Mandril de 3/8\" (10 mm)",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/diferencia-entre-punta-phillips-ph2-y-pozidriv-pz2-en-taladros-compactos-de-3-8-pulgadas/)"
-        ],
-        [
-          "Diferencia entre Punta Phillips (PH2) y Pozidriv (PZ2): Por Qué Se Barren las Bisagras de Cocina en Taladros y Percutores con Mandril de 1/2\" (13 mm)",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/diferencia-entre-punta-phillips-ph2-y-pozidriv-pz2-en-taladros-percutores-de-1-2-pulgada/)"
-        ],
-        [
-          "Diferencia entre Punta Phillips (PH2) y Pozidriv (PZ2): Por Qué Se Barren las Bisagras de Cocina en Atornilladores de Impacto de 1/4\" Hexagonal",
-          "[Ver guía completa](/guia-de-mandriles-brocas-y-puntas/diferencia-entre-punta-phillips-ph2-y-pozidriv-pz2-en-atornilladores-de-impacto-1-4-hex/)"
+          "Portapuntas hexagonal 1/4\" rápido",
+          "Fijo de 1/4\" (6.35 mm) hex",
+          "Solo vástago hexagonal 1/4\" con ranura de retención",
+          "Atornilladores de impacto y Flexiclick"
         ]
+      ],
+      "caption": "Comparativa de mandriles y boquillas más comunes en taladros y atornilladores"
+    },
+    {
+      "type": "h2",
+      "text": "Errores frecuentes con vástagos, brocas y puntas PH2 vs PZ2"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Confundir Phillips (PH2) con Pozidriv (PZ2)**: los tornillos europeos de bisagras de cocina y muebles en caja suelen ser **PZ2** (con cuatro nervios extra en cruz); usar una punta **PH2** los barre de inmediato, como detallamos en [diferencia entre PH2 y PZ2 en taladros compactos de 3/8\"](/guia-de-mandriles-brocas-y-puntas/diferencia-entre-punta-phillips-ph2-y-pozidriv-pz2-en-taladros-compactos-de-3-8-pulgadas/) y también en [modelos Makita 18V LXT y 12V CXT](/guia-de-mandriles-brocas-y-puntas/diferencia-entre-punta-phillips-ph2-y-pozidriv-pz2-en-modelos-makita-18v-lxt-y-cxt/).",
+        "**No centrar la broca entre las tres mordazas**: si una mordaza muerde la espiral en lugar del vástago liso, la broca gira descentrada y ensancha el agujero.",
+        "**Desconocer las equivalencias pulgadas-mm**: en Amazon EE. UU. muchas brocas vienen en fracciones (**1/8\"**, **3/16\"**, **1/4\"**, **5/16\"**), por lo que conviene consultar nuestra [tabla exacta de equivalencias entre broca, tarugo y tornillo](/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-al-perforar-acero-inoxidable-y-aluminio/).",
+        "**Forzar brocas cilíndricas en portapuntas hexagonales**: un atornillador de impacto de **1/4\" hex** solo admite brocas con base hexagonal **1/4\"**, nunca vástagos redondos lisos."
       ]
     },
     {
       "type": "callout",
-      "variant": "etiqueta",
-      "title": "Verificación de Compatibilidad y Códigos en Amazon EE. UU.",
-      "text": "Recuerda revisar siempre las letras finales del código en Amazon: los modelos terminados en 'B' (DEWALT/Bosch) o 'Z' (Makita) son 'Bare Tool' (solo herramienta sin batería ni cargador), mientras que las terminaciones C1, C2, D1, D2, P2 o R1 incluyen batería y cargador listos para trabajar."
+      "variant": "fabricante",
+      "text": "La mayoría de mandriles modernos de **1/2\"** sin llave incluyen función de **trinquete de bloqueo** (*ratcheting chuck*): tras girar el collar hasta cerrar las mordazas, da un último giro firme hasta escuchar dos o tres clics metálicos para evitar que la broca se suelte al trabajar en modo percutor.",
+      "title": "El clic de bloqueo en mandriles sin llave"
     },
     {
       "type": "h2",
-      "text": "Cómo acertar en tu compra en 3 pasos rápidos"
+      "text": "Cómo elegir medidas exactas para tarugos y herrajes comunes"
     },
     {
-      "type": "ol",
-      "items": [
-        "**Define la pared y los muebles de tu departamento:** para muebles de melamina, drywall y arreglos ligeros, un compacto de `12V` como el **[Bosch PS31-2A](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/)** o un destornillador **[DEWALT 8V DCF680N2](/resenas-taladros-y-atornilladores/dewalt-dcf680n2-destornillador-electrico-giroscopico-8v-resena/)** evita dañar tornillos. Si tus muros son de concreto o ladrillo, elige un taladro con **modo percutor** como el **[DEWALT DCD805D2](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)**.",
-        "**Elige una sola plataforma de baterías para ahorrar a futuro:** las baterías **NO son intercambiables entre DEWALT, Bosch, Makita y BLACK+DECKER**, ni entre `12V` y `20V`. Si empiezas con un kit `20V MAX` o `18V LXT`, tus siguientes herramientas podrán ser versión *Bare Tool* mucho más baratas.",
-        "**Suma un buen set de puntas de torsión y brocas:** cualquier mandril de `3/8\"` o `1/2\"` acepta sets universales como el **[DEWALT DWA2T40IR](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** y brocas de carburo para concreto."
-      ]
+      "type": "p",
+      "text": "Para fijar repisas o soportes en pared con tarugos estándar de **6 mm** (equivalente práctico a **15/64\"** o **1/4\"** según fabricante) y **8 mm** (**5/16\"**), asegúrate de que la broca coincida exactamente con el diámetro del cuerpo del tarugo, nunca con el de la aleta expandida. En aluminio y acero inoxidable, iniciar con una broca guía de **3 mm** (**1/8\"**) antes de pasar a la medida final mantiene la precisión milimétrica."
     },
     {
       "type": "cta",
-      "text": "¿No estás seguro de qué modelo, batería o broca es compatible con tu proyecto? Pregúntale ahora mismo a nuestro Asesor de Herramientas IA."
+      "text": "Revisa las tarjetas de Amazon integradas para comparar mandriles y juegos de puntas compatibles, o consulta al Asesor IA si necesitas confirmar una equivalencia exacta."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué marcas principales comparamos en Guía de Mandriles?",
-      "a": "Analizamos los modelos más vendidos y confiables de Amazon Estados Unidos en DEWALT (8V, 12V XTREME y 20V MAX / XR / ATOMIC), Bosch (3.6V USB, 12V Max y 18V CORE18V/AMPShare), Makita (12V max CXT y 18V LXT) y BLACK+DECKER (4V MAX y 20V MAX PowerConnect)."
+      "q": "¿Qué ventaja real tiene un mandril de 1/2\" frente a uno de 3/8\"?",
+      "a": "En un departamento, el mandril de 1/2\" permite usar brocas más gruesas para madera, concreto y sierras copa, además de sujetar con mayor firmeza. El de 3/8\" basta para tareas ligeras y mantiene el taladro más corto."
     },
     {
-      "q": "¿Las brocas y puntas de una marca le sirven al taladro de otra marca?",
-      "a": "Sí, al 100 %. A diferencia de las baterías (que son exclusivas de cada marca y voltaje), los vástagos hexagonales de 1/4\" (6.35 mm) y las brocas cilíndricas hasta 3/8\" (10 mm) o 1/2\" (13 mm) son universales: puedes usar puntas Makita Impact XPS o DEWALT FlexTorq en un taladro Bosch o BLACK+DECKER sin ningún adaptador especial."
+      "q": "¿Cómo reconozco visualmente si necesito una punta PH2 o una PZ2?",
+      "a": "La punta Pozidriv (PZ2) tiene cuatro estrías adicionales entre las aspas principales de la cruz y requiere tornillos con esas marcas grabadas. Usar PH2 en un tornillo PZ2 genera juego lateral y daña la cabeza."
     },
     {
-      "q": "¿Qué debo revisar en el cargador si compro un kit en Amazon Estados Unidos para usarlo en Perú o Latinoamérica?",
-      "a": "Los cargadores incluidos en kits de Amazon EE. UU. suelen venir para 110V–120V AC. Si en tu país la red eléctrica es de 220V (como en Perú, Chile o Argentina), debes conectarlo mediante un transformador reductor de 220V a 110V acorde a los watts del cargador, o utilizar un cargador USB-C multivoltaje universal (100V–240V) como el DEWALT DCB094K."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Best Sellers in Power Drills & Tool Combo Packs",
-      "url": "https://www.amazon.com/Best-Sellers-Tools-Home-Improvement-Power-Drills/zgbs/hi/552808"
-    },
-    {
-      "label": "Power Tool Institute – Cordless Tool & Battery Safety Standards",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿A cuántos milímetros equivalen las brocas de 1/4\" y 5/16\" que venden en Amazon EE. UU.?",
+      "a": "Una broca de 1/4\" equivale exactamente a 6.35 mm, muy cercana al tarugo de 6 mm (aunque puede quedar ligeramente holgada en ladrillo blando), y 5/16\" equivale a 7.94 mm, equivalente práctico al tarugo de 8 mm."
     }
   ],
   "related": [
-    "/guia-de-mandriles-brocas-y-puntas/diferencia-mandril-3-8-vs-1-2-pulgada-y-1-4-hex-que-brocas-entran/",
-    "/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-en-taladros-compactos-de-3-8-pulgadas/",
-    "/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-en-taladros-percutores-de-1-2-pulgada/",
-    "/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-en-atornilladores-de-impacto-1-4-hex/"
+    "/guia-de-mandriles-brocas-y-puntas/tabla-equivalencia-broca-tarugo-y-tornillo-pulgadas-milimetros-al-perforar-acero-inoxidable-y-aluminio/",
+    "/guia-de-mandriles-brocas-y-puntas/diferencia-entre-punta-phillips-ph2-y-pozidriv-pz2-en-taladros-compactos-de-3-8-pulgadas/",
+    "/guia-de-mandriles-brocas-y-puntas/diferencia-entre-punta-phillips-ph2-y-pozidriv-pz2-en-destornilladores-electricos-de-precision/",
+    "/guia-de-mandriles-brocas-y-puntas/diferencia-entre-punta-phillips-ph2-y-pozidriv-pz2-en-modelos-makita-18v-lxt-y-cxt/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": "/img/ambiente/cat-guia-de-mandriles-brocas-y-puntas.webp"
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/guia-de-mandriles-brocas-y-puntas.webp"
 }

@@ -3,142 +3,121 @@
   "pillar": "armado-de-muebles-madera-y-melamina",
   "path": "/armado-de-muebles-madera-y-melamina/velocidad-1-vs-velocidad-2-al-atornillar-vs-perforar-madera-usando-puntas-pz2-ph2-y-allen-hexagonales/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "velocidad 1 vs velocidad 2 al atornillar vs perforar madera usando puntas pz2 ph2 y allen hexagonales",
   "title": "Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas eligiendo la Punta Exacta (PH2, PZ2 o Hexagonal Allen 4 mm)",
-  "seoTitle": "Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas eligiendo la Punta Exacta (PH2, PZ2 o Hexagonal Allen 4 mm) | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas eligiendo la Punta Exacta (PH2, PZ2 o Hexagonal Allen 4 mm). Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas eligiendo la Punta Exacta (PH2, PZ2 o Hexagonal Allen 4 mm): guía técnica y práctica sobre por qué siempre debes poner velocidad 1 para atornillar muebles y velocidad 2 para brocas finas eligiendo la punta exacta (ph2, pz2 o hexagonal allen 4 mm), explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas eligiendo la Punta Exacta (PH2, PZ2 o Hexagonal Allen 4 mm), comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre por qué siempre debes poner velocidad 1 para atornillar muebles y velocidad 2 para brocas finas eligiendo la punta exacta (ph2, pz2 o hexagonal allen 4 mm), explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
+  "seoTitle": "Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas eligiendo la Punta Exacta (PH2, PZ2 o Hexagonal Allen 4 mm) | arreglatudepa.com",
+  "metaDescription": "Guía técnica para usar velocidad 1 con puntas PH2, PZ2 y Allen 4 mm al armar muebles y velocidad 2 con brocas finas sin barrer tornillos.",
+  "excerpt": "Aprende por qué las puntas PH2, PZ2 y Allen 4 mm requieren velocidad 1 para atornillar sin barrer cabezas, reservando la velocidad 2 para brocas finas de guía.",
+  "quickAnswer": "Usa siempre **velocidad 1** (0–450 RPM) con puntas **PH2**, **PZ2** y **Allen de 4 mm** para evitar el deslizamiento (*cam-out*) y no redondear la huella del tornillo. Cambia a **velocidad 2** (1.500+ RPM) únicamente cuando montes brocas finas de **2,5 a 5 mm** para abrir agujeros guía limpios.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Eye-level realistic apartment DIY action photograph with authentic natural hands-on framing: sunlit apartment floor scene assembling a wooden and melamine desk with a compact cordless screwdriver, hex bits and corner clamp, on a minimalist home office desk installation with cable grommet and hex drivers, directional home workshop task lamp illumination with authentic contrast. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas eligiendo la Punta Exacta (PH2, PZ2 o Hexagonal Allen 4 mm)' (velocidad 1 vs velocidad 2 al atornillar vs perforar madera usando puntas pz2 ph2 y allen hexagonales) for arreglatudepa.com, featuring equipment in arctic white with warm stone-gray details, on a solid oak workbench in a tidy modern home space, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas eligiendo la Punta Exacta (PH2, PZ2 o Hexagonal Allen 4 mm)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas eligiendo la Punta Exacta (PH2, PZ2 o Hexagonal Allen 4 mm)** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre por qué siempre debes poner velocidad 1 para atornillar muebles y velocidad 2 para brocas finas eligiendo la punta exacta (ph2, pz2 o hexagonal allen 4 mm), explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Basta un segundo en **velocidad 2** con la punta equivocada para redondear la huella de un tornillo europeo o partir el encastre de un perno Confirmat. Cuando armas muebles listos para ensamblar con tornillería **PH2**, **PZ2** y **Allen hexagonal de 4 mm**, la combinación entre la marcha mecánica del taladro y la geometría exacta de la punta determina si el ensamble queda firme o inutilizable."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas eligiendo la Punta Exacta (PH2, PZ2 o Hexagonal Allen 4 mm)"
+      "text": "Por qué PH2, PZ2 y Allen de 4 mm exigen velocidad 1"
     },
     {
       "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre por qué siempre debes poner velocidad 1 para atornillar muebles y velocidad 2 para brocas finas eligiendo la punta exacta (ph2, pz2 o hexagonal allen 4 mm), explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "text": "Las puntas **PH2** (Phillips #2) tienen flancos ligeramente cónicos diseñados para expulsar la punta cuando el par sube, un fenómeno llamado *cam-out*. Si las giras en **velocidad 2** a **1.600 RPM**, la punta patina y destruye la cruz en dos vueltas. Las puntas **PZ2** (Pozidriv #2), reconocibles por sus cuatro nervaduras extra a 45°, encajan con mayor profundidad en tornillos europeos, pero en velocidad 2 golpean el laminado antes de que puedas soltar el gatillo. Con la punta **Allen hexagonal de 4 mm** para tornillos Confirmat, el **torque bajo en velocidad 1** evita retorcer el vástago o barrer el hexágono interno."
     },
     {
       "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas eligiendo la Punta Exacta (PH2, PZ2 o Hexagonal Allen 4 mm)",
       "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
+        "Punta exacta",
+        "Tornillo típico en mueble",
+        "Velocidad obligatoria",
+        "Nivel de embrague sugerido"
       ],
       "rows": [
         [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
+          "PZ2 (Pozidriv #2)",
+          "Tornillos de bisagras y correderas europeas",
+          "Velocidad 1",
+          "Nivel 3 a 5"
         ],
         [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
+          "PH2 (Phillips #2)",
+          "Tornillos aglomerado 3,5 x 30 mm o 4 x 40 mm",
+          "Velocidad 1",
+          "Nivel 5 a 8"
         ],
         [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
+          "Hexagonal Allen 4 mm",
+          "Tornillos Confirmat de 5 x 50 mm o 7 x 50 mm",
+          "Velocidad 1",
+          "Nivel 7 a 10"
         ],
         [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
+          "Broca brad-point 2,5 - 5 mm",
+          "Agujero guía previo al atornillado",
+          "Velocidad 2",
+          "Modo broca (sin embrague)"
         ]
-      ]
+      ],
+      "caption": "Emparejamiento de puntas, velocidades y tornillería de muebles"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas eligiendo la Punta Exacta (PH2, PZ2 o Hexagonal Allen 4 mm)"
+      "text": "El rol de la velocidad 2 al preparar orificios con brocas finas"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
-        },
-        {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre por qué siempre debes poner velocidad 1 para atornillar muebles y velocidad 2 para brocas finas eligiendo la punta exacta (ph2, pz2 o hexagonal allen 4 mm), explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
-        },
-        {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
-        }
-      ]
+      "type": "p",
+      "text": "Antes de insertar un tornillo Confirmat con punta **Allen de 4 mm** o un tirafondo largo con **PH2**, la madera o melamina necesita un agujero guía preciso. Aquí es donde la **velocidad 2** resulta insustituible: al girar entre **1.500 y 1.750 RPM** en equipos como el **Makita 18V LXT XFD131** o el **DEWALT DCD794D1**, una broca fina de **3 mm** o **5 mm** evacua la viruta rápido y evita que el tablero se abra como cuña. Luego, al cambiar a la punta de atornillar, recuerda también cómo [apretar excéntricas Minifix usando la punta exacta PZ2 o PH2](/armado-de-muebles-madera-y-melamina/como-ajustar-exc-ntricas-minifix-y-tarugos-de-madera-usando-puntas-pz2-ph2-y-allen-hexagonales/)."
+    },
+    {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Nunca uses una punta PH2 en un tornillo Pozidriv (PZ): aunque parecen iguales, el ángulo de las alas es distinto. Si el tornillo trae dos rayas cruzadas entre la cruz principal, exige punta PZ2 y velocidad 1.",
+      "title": "No confundas PH2 con PZ2 en herrajes europeos"
     },
     {
       "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
+      "text": "Checklist rápido antes de apretar el gatillo"
     },
     {
       "type": "ul",
       "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
+        "Verifica visualmente la cabeza del tornillo: cruz simple (**PH2**), doble cruz (**PZ2**) o hexágono interno (**Allen 4 mm**).",
+        "Inserta la punta en un portapuntas magnético de **vástago universal 1/4\"** para ganar visibilidad y alineación recta.",
+        "Perfora los agujeros guía con broca fina en **velocidad 2** y cambia inmediatamente a **velocidad 1** antes de colocar la punta.",
+        "Si trabajas con un equipo potente, aplica los consejos sobre [usar un taladro de 20V MAX en torque bajo](/armado-de-muebles-madera-y-melamina/como-cortar-o-rebajar-un-liston-de-madera-en-departamento-con-un-taladro-de-20v-max-en-torque-bajo/) o explora más guías en el [hub de armado de muebles](/armado-de-muebles-madera-y-melamina/)."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "Para encontrar juegos de puntas PH2, PZ2 y Allen de 4 mm compatibles con tu taladro, consulta al Asesor IA de arreglatudepa.com o revisa las opciones y disponibilidad actual en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas eligiendo la Punta Exacta (PH2, PZ2 o Hexagonal Allen 4 mm)?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Qué juego de puntas necesito para cubrir tornillos PH2, PZ2 y Allen 4 mm?",
+      "a": "Los juegos de puntas DEWALT, Bosch o Makita con vástago hexagonal de 1/4\" incluyen PH2, PZ2 y llaves Allen de 4 mm en acero S2 endurecido, evitando el desgaste prematuro en melamina."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Puedo usar velocidad 1 con un taladro de 18V o 20V MAX sin partir tornillos?",
+      "a": "Sí, en taladros como el Makita XFD131 (440 in-lbs) la velocidad 1 permite dosificar la fuerza desde el gatillo y el embrague sin que la punta Allen redondee el tornillo Confirmat."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Cómo diferencio a simple vista un tornillo PH2 de un PZ2?",
+      "a": "La PH2 tiene cuatro ranuras simples; la PZ2 añade cuatro muescas finas en diagonal para evitar que la punta resbale, algo clave en bisagras y correderas europeas."
     }
   ],
   "related": [
-    "/armado-de-muebles-madera-y-melamina/",
-    "/armado-de-muebles-madera-y-melamina/como-hacer-perforacion-guia-pilot-hole-en-melamina-18mm-en-alacenas-y-muebles-bajos-de-cocina/",
-    "/armado-de-muebles-madera-y-melamina/como-hacer-perforacion-guia-pilot-hole-en-melamina-18mm-en-camas-tarimas-y-cabeceras-de-madera/",
-    "/armado-de-muebles-madera-y-melamina/como-hacer-perforacion-guia-pilot-hole-en-melamina-18mm-en-repisas-y-organizadores-de-bano/"
+    "/armado-de-muebles-madera-y-melamina/como-ajustar-exc-ntricas-minifix-y-tarugos-de-madera-usando-puntas-pz2-ph2-y-allen-hexagonales/",
+    "/armado-de-muebles-madera-y-melamina/como-ajustar-exc-ntricas-minifix-y-tarugos-de-madera-cuidando-las-munecas-y-el-acabado-del-tablero/",
+    "/armado-de-muebles-madera-y-melamina/como-cortar-o-rebajar-un-liston-de-madera-en-departamento-con-un-taladro-de-20v-max-en-torque-bajo/",
+    "/armado-de-muebles-madera-y-melamina/como-cortar-o-rebajar-un-liston-de-madera-en-departamento-en-alacenas-y-muebles-bajos-de-cocina/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/velocidad-1-vs-velocidad-2-al-atornillar-vs-perforar-madera-usando-puntas-pz2-ph2-y-allen-hexagonales.webp"
 }

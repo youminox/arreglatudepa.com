@@ -3,142 +3,129 @@
   "pillar": "armado-de-muebles-madera-y-melamina",
   "path": "/armado-de-muebles-madera-y-melamina/velocidad-1-vs-velocidad-2-al-atornillar-vs-perforar-madera-en-repisas-y-organizadores-de-bano/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "velocidad 1 vs velocidad 2 al atornillar vs perforar madera en repisas y organizadores de bano",
   "title": "Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas en Muebles Resistentes a la Humedad",
-  "seoTitle": "Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas en Muebles Resistentes a la Humedad | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas en Muebles Resistentes a la Humedad. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas en Muebles Resistentes a la Humedad: guía técnica y práctica sobre por qué siempre debes poner velocidad 1 para atornillar muebles y velocidad 2 para brocas finas en muebles resistentes a la humedad, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas en Muebles Resistentes a la Humedad, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre por qué siempre debes poner velocidad 1 para atornillar muebles y velocidad 2 para brocas finas en muebles resistentes a la humedad, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
+  "seoTitle": "Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas en Muebles Resistentes a la Humedad | arreglatudepa.com",
+  "metaDescription": "Descubre por qué usar velocidad 1 al atornillar y velocidad 2 con brocas finas en muebles de baño de melamina hidrófuga sin fisurar el tablero.",
+  "excerpt": "Aprende a alternar entre velocidad 1 para atornillar y velocidad 2 para brocas finas sin fisurar tableros RH ni perder el sello impermeable en muebles de baño.",
+  "quickAnswer": "Debes usar **velocidad 1** (0–450 RPM) con embrague bajo para atornillar en muebles de baño porque entrega alto torque controlado sin barrer la cabeza ni fisurar el tablero hidrófugo. Reserva la **velocidad 2** (1.500+ RPM) exclusivamente para brocas finas de **2,5 a 3 mm** que corten el laminado limpio antes de insertar el tornillo.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Overhead flat-lay knolling composition showcasing the tool, compatible battery and drill bits (35mm lens): sunlit apartment floor scene assembling a wooden and melamine desk with a compact cordless screwdriver, hex bits and corner clamp, beside a textured gray concrete apartment wall with masonry drill bits and nylon anchors, warm golden-hour afternoon sunlight streaming into a modern apartment. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas en Muebles Resistentes a la Humedad' (velocidad 1 vs velocidad 2 al atornillar vs perforar madera en repisas y organizadores de bano) for arreglatudepa.com, featuring equipment in arctic white with warm stone-gray details, on a warm walnut table beside a sunlit window, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas en Muebles Resistentes a la Humedad"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas en Muebles Resistentes a la Humedad** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre por qué siempre debes poner velocidad 1 para atornillar muebles y velocidad 2 para brocas finas en muebles resistentes a la humedad, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Al armar un mueble de baño en melamina hidrófuga (tablero RH verde) o MDF resistente a la humedad, el primer tornillo decide si el sellado perimetral queda intacto o se fisura. Si dejas el selector superior de tu taladro en **velocidad 2** por descuido, el giro supera las **1.500 RPM** y la cabeza del tornillo destroza la película impermeable en una fracción de segundo, abriendo paso al vapor de la ducha."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas en Muebles Resistentes a la Humedad"
+      "text": "Qué cambia dentro de la caja de engranajes al mover el selector 1 y 2"
     },
     {
       "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre por qué siempre debes poner velocidad 1 para atornillar muebles y velocidad 2 para brocas finas en muebles resistentes a la humedad, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "text": "El interruptor deslizante superior de modelos como el **DEWALT DCD777D1** o el **Bosch 12V Max 3/8\"** no limita solo el gatillo: cambia la relación mecánica de los engranajes planetarios. En **velocidad 1** (entre **0 y 450 RPM**), el motor entrega su par máximo con avance lento, ideal para que el hilo del tornillo talle la resina densa del tablero hidrófugo sin recalentarla. En **velocidad 2** (entre **1.500 y 1.750 RPM**), el torque cae a la mitad pero la velocidad tangencial de la broca se multiplica para cortar fibras limpias."
     },
     {
       "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas en Muebles Resistentes a la Humedad",
       "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
+        "Operación en el mueble",
+        "Velocidad del selector",
+        "Rango aproximado (RPM)",
+        "Embrague / Modo"
       ],
       "rows": [
         [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
+          "Agujero guía con broca de 2,5 mm o 3 mm",
+          "Velocidad 2",
+          "1.500 - 1.750 RPM",
+          "Modo broca (ícono taladro)"
         ],
         [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
+          "Tornillo para madera 4 x 40 mm en canto RH",
+          "Velocidad 1",
+          "0 - 450 RPM",
+          "Embrague nivel 5 a 8"
         ],
         [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
+          "Fijación de bisagra cazoleta con tornillo 3,5 x 15 mm",
+          "Velocidad 1",
+          "0 - 400 RPM",
+          "Embrague nivel 3 a 5"
         ],
         [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
+          "Perforación para tarugo de 8 mm en repisa flotante",
+          "Velocidad 2",
+          "1.400 - 1.650 RPM",
+          "Modo broca sin percutor"
         ]
-      ]
+      ],
+      "caption": "Configuración mecánica recomendada para tableros hidrófugos en baño"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas en Muebles Resistentes a la Humedad"
+      "text": "Cuándo exigir velocidad 2 para brocas finas en repisas de baño"
+    },
+    {
+      "type": "p",
+      "text": "La melamina hidrófuga y los tableros laminados de baño son más compactos que el aglomerado estándar. Si intentas perforar un agujero guía con una broca de **2,5 mm** o **3 mm** en velocidad 1, los filos de la broca avanzan despacio y arrancan astillas del laminado antes de cortar. Al pasar a **velocidad 2**, la punta centradora tipo brad-point corta el recubrimiento de resina al instante, dejando un orificio circular limpio que evita que el tornillo posterior abra grietas microscópicas por donde entra la humedad. Para la unión de módulos, conviene revisar cómo [apretar conectores Minifix sin partir el zamak en muebles de baño](/armado-de-muebles-madera-y-melamina/como-ajustar-exc-ntricas-minifix-y-tarugos-de-madera-en-repisas-y-organizadores-de-bano/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "El tablero RH resiste la humedad ambiental, pero no el agua estancada dentro de una grieta. Usa siempre broca guía en velocidad 2 antes de meter tornillos cerca de los cantos de PVC y sella la cabeza si queda expuesta bajo el lavabo.",
+      "title": "Protege el sello impermeable del tablero RH"
+    },
+    {
+      "type": "h2",
+      "text": "Secuencia segura para armar organizadores y gabinetes húmedos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
+          "name": "Perfora en velocidad 2 con broca fina",
+          "text": "Coloca el selector en 2 y el collarín en el símbolo de broca. Haz el agujero guía de 2,5 mm a 3 mm manteniendo el taladro perpendicular al canto del tablero hidrófugo."
         },
         {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre por qué siempre debes poner velocidad 1 para atornillar muebles y velocidad 2 para brocas finas en muebles resistentes a la humedad, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
+          "name": "Cambia a velocidad 1 y ajusta el embrague",
+          "text": "Desliza el interruptor superior a 1 y baja el anillo de torque entre los niveles 4 y 7 en un Bosch 12V Max 3/8\" o DEWALT 20V MAX. Así el embrague patina antes de hundir la cabeza."
         },
         {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
+          "name": "Asienta el tornillo sin presionar de más",
+          "text": "Aplica presión axial moderada y suelta el gatillo apenas escuches el primer clic del embrague; luego puedes seguir con otras tareas del [hub de armado de muebles en madera y melamina](/armado-de-muebles-madera-y-melamina/) o pasar a [cortar y atornillar listones en clósets y cómodas](/armado-de-muebles-madera-y-melamina/como-cortar-o-rebajar-un-liston-de-madera-en-departamento-en-roperos-closets-y-comodas-de-dormitorio/)."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "Si quieres confirmar qué taladro compacto ofrece mejor control de embrague para muebles de baño, consulta al Asesor IA de arreglatudepa.com o revisa las especificaciones y disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Por Qué Siempre Debes Poner Velocidad 1 para Atornillar Muebles y Velocidad 2 para Brocas Finas en Muebles Resistentes a la Humedad?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Por qué se daña la melamina hidrófuga si atornillo en velocidad 2?",
+      "a": "Porque en velocidad 2 el mandril gira por encima de 1.500 RPM y el par de apriete es menor, lo que provoca que la punta salte fuera del tornillo y que la cabeza rompa el laminado impermeable en milisegundos."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Qué taladro del catálogo controla mejor el apriete en muebles de baño?",
+      "a": "El Bosch 12V Max 3/8\" con sus 20+1 niveles de embrague y menos de 1 kg de peso ofrece una dosificación muy suave, mientras que el DEWALT DCD777D1 en velocidad 1 y torque bajo también brinda excelente control."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Qué diámetro de broca fina conviene usar en velocidad 2 para agujeros guía?",
+      "a": "Para tornillos de 3,5 mm o 4 mm en tablero RH denso, usa una broca para madera de 2,5 mm o 3 mm en velocidad 2, deteniéndote unos milímetros antes de atravesar la cara opuesta."
     }
   ],
   "related": [
-    "/armado-de-muebles-madera-y-melamina/",
-    "/armado-de-muebles-madera-y-melamina/como-hacer-perforacion-guia-pilot-hole-en-melamina-18mm-en-roperos-closets-y-comodas-de-dormitorio/",
-    "/armado-de-muebles-madera-y-melamina/como-hacer-perforacion-guia-pilot-hole-en-melamina-18mm-en-alacenas-y-muebles-bajos-de-cocina/",
-    "/armado-de-muebles-madera-y-melamina/como-hacer-perforacion-guia-pilot-hole-en-melamina-18mm-en-camas-tarimas-y-cabeceras-de-madera/"
+    "/armado-de-muebles-madera-y-melamina/como-ajustar-exc-ntricas-minifix-y-tarugos-de-madera-en-repisas-y-organizadores-de-bano/",
+    "/armado-de-muebles-madera-y-melamina/como-ajustar-exc-ntricas-minifix-y-tarugos-de-madera-para-desarmar-y-volver-a-armar-en-mudanza/",
+    "/armado-de-muebles-madera-y-melamina/como-cortar-o-rebajar-un-liston-de-madera-en-departamento-con-un-destornillador-electrico-de-4v-u-8v/",
+    "/armado-de-muebles-madera-y-melamina/como-cortar-o-rebajar-un-liston-de-madera-en-departamento-en-roperos-closets-y-comodas-de-dormitorio/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/velocidad-1-vs-velocidad-2-al-atornillar-vs-perforar-madera-en-repisas-y-organizadores-de-bano.webp"
 }

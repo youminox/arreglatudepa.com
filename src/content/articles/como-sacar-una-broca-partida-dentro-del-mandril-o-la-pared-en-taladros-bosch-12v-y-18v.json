@@ -4,141 +4,122 @@
   "path": "/mantenimiento-seguridad-y-solucion-de-fallas/como-sacar-una-broca-partida-dentro-del-mandril-o-la-pared-en-taladros-bosch-12v-y-18v/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como sacar una broca partida dentro del mandril o la pared en taladros bosch 12v y 18v",
   "title": "Cómo Extraer con Seguridad un Trozo de Broca Quebrada en el Portabrocas o en Madera en Herramientas Bosch 12V Max y 18V",
-  "seoTitle": "Cómo Extraer con Seguridad un Trozo de Broca Quebrada en el Portabrocas o en Madera en Herramientas Bosch 12V Max y 18V | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Cómo Extraer con Seguridad un Trozo de Broca Quebrada en el Portabrocas o en Madera en Herramientas Bosch 12V Max y 18V. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Cómo Extraer con Seguridad un Trozo de Broca Quebrada en el Portabrocas o en Madera en Herramientas Bosch 12V Max y 18V: guía técnica y práctica sobre cómo extraer con seguridad un trozo de broca quebrada en el portabrocas o en madera en herramientas bosch 12v max y 18v, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Cómo Extraer con Seguridad un Trozo de Broca Quebrada en el Portabrocas o en Madera en Herramientas Bosch 12V Max y 18V, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre cómo extraer con seguridad un trozo de broca quebrada en el portabrocas o en madera en herramientas bosch 12v max y 18v, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
+  "seoTitle": "Cómo Extraer con Seguridad un Trozo de Broca Quebrada en el Portabrocas o en Madera en Herramientas Bosch 12V Max y 18V | arreglatudepa.com",
+  "metaDescription": "Guía paso a paso para extraer una broca partida del mandril o de la madera en taladros Bosch 12V Max y 18V sin dañar el cabezal ni el motor.",
+  "excerpt": "Aprende a extraer brocas partidas del mandril Auto-Lock o Flexiclick en taladros Bosch 12V Max y 18V, y a rescatar fragmentos clavados en madera o melamina sin rayar piezas.",
+  "quickAnswer": "Para sacar una broca partida en un taladro **Bosch 12V Max** o **18V**, retira primero la batería, desmonta el cabezal si usas un **Flexiclick** (**GSR12V-140FCB22** / **GSR12V-300FCB22**) y abre las mordazas **Auto-Lock** girando el anillo en sentido antihorario. Sujeta el resto con alicate de punta fina en línea recta; si quedó en madera, usa pinza de presión o una corona fina alrededor.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): well-lit home repair bench showing safety glasses, cleaning brush, microfiber cloth and a cordless drill ready for maintenance, beside a textured gray concrete apartment wall with masonry drill bits and nylon anchors, warm golden-hour afternoon sunlight streaming into a modern apartment. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Cómo Extraer con Seguridad un Trozo de Broca Quebrada en el Portabrocas o en Madera en Herramientas Bosch 12V Max y 18V' (como sacar una broca partida dentro del mandril o la pared en taladros bosch 12v y 18v) for arreglatudepa.com, featuring equipment in deep navy blue with satin metallic trim, on a warm walnut table beside a sunlit window, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Extraer con Seguridad un Trozo de Broca Quebrada en el Portabrocas o en Madera en Herramientas Bosch 12V Max y 18V"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo Extraer con Seguridad un Trozo de Broca Quebrada en el Portabrocas o en Madera en Herramientas Bosch 12V Max y 18V** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre cómo extraer con seguridad un trozo de broca quebrada en el portabrocas o en madera en herramientas bosch 12v max y 18v, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Una broca de **3 mm** que se parte al ras de las mordazas en un **Bosch 12V Max Flexiclick** (**GSR12V-140FCB22** o **GSR12V-300FCB22**) o en un mandril **18V** de **1/2 pulgada** suele bloquear el giro del anillo y arruinar la jornada de armado. Antes de forzar el collarín con pinzas grandes o golpear el cabezal intercambiable, conviene distinguir si el fragmento quedó atrapado dentro del acople **3/8\"** o incrustado en una tabla de pino o melamina. Puedes revisar otras soluciones de emergencia en el [hub de mantenimiento, seguridad y solución de fallas](/mantenimiento-seguridad-y-solucion-de-fallas/)."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Cómo Extraer con Seguridad un Trozo de Broca Quebrada en el Portabrocas o en Madera en Herramientas Bosch 12V Max y 18V"
-    },
-    {
-      "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre cómo extraer con seguridad un trozo de broca quebrada en el portabrocas o en madera en herramientas bosch 12v max y 18v, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
-    },
-    {
-      "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Cómo Extraer con Seguridad un Trozo de Broca Quebrada en el Portabrocas o en Madera en Herramientas Bosch 12V Max y 18V",
-      "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
-      ],
-      "rows": [
-        [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
-        ],
-        [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
-        ],
-        [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
-        ],
-        [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Procedimiento paso a paso: Cómo Extraer con Seguridad un Trozo de Broca Quebrada en el Portabrocas o en Madera en Herramientas Bosch 12V Max y 18V"
+      "text": "Extracción en el mandril Auto-Lock de Bosch 12V Max y 18V"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
+          "name": "Retira la batería y el cabezal si es Flexiclick",
+          "text": "Extrae el pack de **12V** o **18V** por seguridad. Si usas el sistema **Flexiclick**, gira el anillo de bloqueo y desmonta el cabezal portabrocas **GFA12-B** para trabajar cómodamente sobre una mesa firme."
         },
         {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre cómo extraer con seguridad un trozo de broca quebrada en el portabrocas o en madera en herramientas bosch 12v max y 18v, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
+          "name": "Libera la tensión inversa de las tres mordazas",
+          "text": "Sujeta el anillo trasero con una mano y gira el manguito delantero en sentido antihorario. Si el muelle interno se trabó por virutas de acero, aplica un toque breve de aire comprimido seco y golpea suavemente la base del adaptador contra madera."
         },
         {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
+          "name": "Sujeta el muñón con alicate de punta aguja estriada",
+          "text": "Cuando las mordazas abran **1 o 2 mm**, toma el vástago partido con un alicate de punta fina de acero cromo-vanadio y tira en línea recta sin palanquear hacia los lados para no descentrar los rodamientos del cabezal."
+        },
+        {
+          "name": "Empuja desde el orificio trasero si el adaptador es desmontable",
+          "text": "En el mandril desmontable de **3/8\"** del **GSR12V-300FCB22**, introduce un punzón de **2 mm** por la parte posterior para expulsar restos cortos que hayan caído al fondo del alojamiento."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
+      "text": "Métodos seguros cuando la punta queda dentro de madera o melamina"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
-      ]
+      "type": "table",
+      "headers": [
+        "Escenario de rotura",
+        "Herramienta recomendada",
+        "Criterio técnico para no dañar la pieza"
+      ],
+      "rows": [
+        [
+          "Sobresale más de 4 mm en madera maciza",
+          "Pinza de presión (Vise-Grip) pequeña",
+          "Muerde firme en paralelo y gira en reversa manual sin doblar el muñón."
+        ],
+        [
+          "Al ras en melamina o MDF",
+          "Fresadora manual con broca hueca o tubo de latón",
+          "Corta un anillo mínimo de **1 mm** alrededor para agarrar y luego resana con masilla."
+        ],
+        [
+          "Fragmento hundido dentro del mandril Bosch 18V",
+          "Imán de neodimio y alicate de punta curva",
+          "Abre las mordazas al máximo (**13 mm**) y extrae en eje axial con la batería desconectada."
+        ]
+      ],
+      "caption": "Opciones de rescate según cuánto sobresale la broca partida en madera y portabrocas Bosch"
+    },
+    {
+      "type": "p",
+      "text": "Nunca uses otro taladro en reversa sujetando el muñón partido directamente con un segundo mandril si no están perfectamente alineados: el mínimo cabeceo fractura de nuevo el acero templado y raya las mordazas **Auto-Lock** de tu equipo Bosch. Si durante el atasco notaste olor extraño o calor excesivo, revisa nuestra guía sobre [qué hacer si el taladro Bosch 12V o 18V huele a barniz caliente](/mantenimiento-seguridad-y-solucion-de-fallas/por-que-huele-a-quemado-el-motor-del-taladro-y-como-enfriarlo-en-taladros-bosch-12v-y-18v/)."
+    },
+    {
+      "type": "h2",
+      "text": "Protege el mecanismo Flexiclick y el bloqueo del eje"
+    },
+    {
+      "type": "p",
+      "text": "Los cabezales intercambiables **Bosch 12V Max** poseen un encastre hexagonal y balines de retención de precisión. Jamás golpees el portabrocas montado sobre el cuerpo del taladro ni apliques aceites espesos que atraigan aserrín; limpia las mordazas con cepillo seco y revisa [la rutina rápida de enfriamiento y cuidado tras cada proyecto](/mantenimiento-seguridad-y-solucion-de-fallas/por-que-huele-a-quemado-el-motor-del-taladro-y-como-enfriarlo-para-alargar-la-vida-util-por-mas-de-10-anos/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si una broca helicoidal de acero rápido (**HSS**) se partió por sobrecalentamiento al perforar madera dura, deja enfriar tanto el mandril como la pieza durante **5 minutos** antes de intentar extraerla; el metal dilatado aumenta la fricción interna hasta en un **30 %**.",
+      "title": "Regla térmica antes de abrir las mordazas"
     },
     {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "¿Necesitas un mandril de repuesto, brocas con vástago hexagonal anti-giro o un kit **Bosch 12V Max Flexiclick**? Consulta disponibilidad y opciones compatibles en las tarjetas de Amazon de esta página o pregúntale al Asesor IA de arreglatudepa.com."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Cómo Extraer con Seguridad un Trozo de Broca Quebrada en el Portabrocas o en Madera en Herramientas Bosch 12V Max y 18V?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Puedo abrir un mandril Bosch Flexiclick atascado con un trozo de broca usando pinzas?",
+      "a": "Sí, pero solo si retiras el cabezal portabrocas de 3/8\" del cuerpo del GSR12V-140FCB22 o GSR12V-300FCB22 y sujetas el manguito firme. Evita golpear el eje principal del motor para no descalibrar los engranajes planetarios ni dañar el freno electrónico."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Por qué se parte la broca justo en el borde del mandril al perforar madera?",
+      "a": "Ocurre por trabajar en velocidad 2 con demasiada presión lateral o por encontrar un nudo denso en madera sin haber marcado un punto guía. También influye usar brocas HSS sin filo o con vástago cilíndrico mal centrado entre las tres mordazas."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Cómo saco la punta de una broca que quedó completamente al ras en un mueble de melamina?",
+      "a": "Si queda al ras, evita cavar con destornillador. Usa una mecha saca-bocados fina o un tubito metálico dentado alrededor del resto partido para extraer un pequeño cilindro y luego tapa el orificio con tarugo de madera y cola blanca."
     }
   ],
   "related": [
-    "/mantenimiento-seguridad-y-solucion-de-fallas/",
-    "/mantenimiento-seguridad-y-solucion-de-fallas/que-hacer-cuando-el-gatillo-falla-o-la-luz-solo-parpadea-cuando-la-herramienta-estuvo-guardada-mucho-tiempo/",
-    "/mantenimiento-seguridad-y-solucion-de-fallas/que-hacer-cuando-el-gatillo-falla-o-la-luz-solo-parpadea-en-atornilladores-de-impacto-con-collarin-1-4/",
-    "/mantenimiento-seguridad-y-solucion-de-fallas/que-hacer-cuando-el-gatillo-falla-o-la-luz-solo-parpadea-paso-a-paso-con-herramientas-caseras/"
+    "/mantenimiento-seguridad-y-solucion-de-fallas/por-que-huele-a-quemado-el-motor-del-taladro-y-como-enfriarlo-en-taladros-bosch-12v-y-18v/",
+    "/mantenimiento-seguridad-y-solucion-de-fallas/por-que-huele-a-quemado-el-motor-del-taladro-y-como-enfriarlo-despues-de-perforar-techo-o-concreto/",
+    "/mantenimiento-seguridad-y-solucion-de-fallas/por-que-huele-a-quemado-el-motor-del-taladro-y-como-enfriarlo-para-alargar-la-vida-util-por-mas-de-10-anos/",
+    "/mantenimiento-seguridad-y-solucion-de-fallas/por-que-huele-a-quemado-el-motor-del-taladro-y-como-enfriarlo-paso-a-paso-con-herramientas-caseras/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-sacar-una-broca-partida-dentro-del-mandril-o-la-pared-en-taladros-bosch-12v-y-18v.webp"
 }

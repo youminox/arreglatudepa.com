@@ -4,141 +4,114 @@
   "path": "/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-en-taladros-makita-12v-max-cxt/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como medir el estado de salud de una bateria con multimetro en taladros makita 12v max cxt",
   "title": "Cómo Comprobar el Voltaje Real de tu Batería de Taladro en Casa con un Multímetro en Taladros Deslizantes Makita 12V max CXT",
-  "seoTitle": "Cómo Comprobar el Voltaje Real de tu Batería de Taladro en Casa con un Multímetro en Taladros Deslizantes Makita 12V max CXT | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Cómo Comprobar el Voltaje Real de tu Batería de Taladro en Casa con un Multímetro en Taladros Deslizantes Makita 12V max CXT. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Cómo Comprobar el Voltaje Real de tu Batería de Taladro en Casa con un Multímetro en Taladros Deslizantes Makita 12V max CXT: guía técnica y práctica sobre cómo comprobar el voltaje real de tu batería de taladro en casa con un multímetro en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Cómo Comprobar el Voltaje Real de tu Batería de Taladro en Casa con un Multímetro en Taladros Deslizantes Makita 12V max CXT, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre cómo comprobar el voltaje real de tu batería de taladro en casa con un multímetro en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo Comprobar el Voltaje Real de tu Batería de Taladro en Casa con un Multímetro en Taladros Deslizantes Makita 12V max CXT | arreglatudepa.com",
+  "metaDescription": "Mide el estado de salud de tu batería Makita 12V max CXT con un multímetro: ubica los pines + y -, interpreta lecturas de 8.1V a 12.6V y detecta celdas…",
+  "excerpt": "Aprende a comprobar el voltaje real de tu batería Makita 12V max CXT (BL1021B y BL1041B) con multímetro: pines + y -, valores entre 8.1V y 12.6V y prevención de fallas.",
+  "quickAnswer": "Para medir una batería **Makita 12V max CXT (3S)**, pon tu multímetro en **20 V DC** y toca las ranuras exteriores **+** y **-** del riel deslizante. Una batería cargada y sana marca **12.4 V a 12.6 V**; al descargarse desciende a **9.0 V–9.6 V**, y menos de **8.1 V** señala descarga profunda o celda dañada.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Side-profile studio shot highlighting metal keyless chuck, torque clutch ring and ergonomic grip: close-up of a cordless drill lithium-ion battery pack, LED charge indicator and charger terminals on an oak workbench, on a dark slate rubberized tool mat alongside a digital caliper and tape measure, warm golden-hour afternoon sunlight streaming into a modern apartment. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'Cómo Comprobar el Voltaje Real de tu Batería de Taladro en Casa con un Multímetro en Taladros Deslizantes Makita 12V max CXT' (como medir el estado de salud de una bateria con multimetro en taladros makita 12v max cxt) for arreglatudepa.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a well-organized domestic utility area with natural plants nearby, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Comprobar el Voltaje Real de tu Batería de Taladro en Casa con un Multímetro en Taladros Deslizantes Makita 12V max CXT"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo Comprobar el Voltaje Real de tu Batería de Taladro en Casa con un Multímetro en Taladros Deslizantes Makita 12V max CXT** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre cómo comprobar el voltaje real de tu batería de taladro en casa con un multímetro en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Los taladros deslizantes **Makita 12V max CXT** (como los paquetes **BL1021B** de **2.0Ah** o **BL1041B** de **4.0Ah**) ofrecen una base plana muy cómoda para apoyar el taladro sobre la mesa mientras armas muebles. Si notas que la autonomía cayó drásticamente, medir la tensión en sus pines te dirá si el problema es de carga o de desgaste."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Cómo Comprobar el Voltaje Real de tu Batería de Taladro en Casa con un Multímetro en Taladros Deslizantes Makita 12V max CXT"
+      "text": "Anatomía de los terminales en packs deslizantes Makita 12V max CXT"
     },
     {
       "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre cómo comprobar el voltaje real de tu batería de taladro en casa con un multímetro en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "text": "A diferencia de la antigua línea 10.8V de cartucho cilíndrico, la plataforma **Makita 12V max CXT** usa un riel deslizante compacto con símbolos **+** y **-** moldeados en los extremos y contactos **T** e **ID** en el centro. Selecciona **20 V DC** en tu multímetro y mide entre **+** y **-**: como sistema de tres celdas en serie (**3S**), entrega **10.8 V** nominales y **12.6 V** máximos sin carga, según explicamos en el [hub de compatibilidad de baterías y voltaje](/guia-de-compatibilidad-baterias-y-voltaje/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Cómo Comprobar el Voltaje Real de tu Batería de Taladro en Casa con un Multímetro en Taladros Deslizantes Makita 12V max CXT",
       "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
+        "Lectura en V DC",
+        "Equivalente por celda (3S)",
+        "Estado diagnóstico"
       ],
       "rows": [
         [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
+          "12.4 V - 12.6 V",
+          "4.13 V - 4.20 V",
+          "Carga completa; lista para usar"
         ],
         [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
+          "11.0 V - 11.4 V",
+          "3.66 V - 3.80 V",
+          "Carga media / ideal para guardar"
         ],
         [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
+          "9.0 V - 9.6 V",
+          "3.00 V - 3.20 V",
+          "Descargada; recargar pronto"
         ],
         [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
+          "Debajo de 8.1 V",
+          "< 2.70 V por celda",
+          "Descarga profunda o celda dañada"
         ]
-      ]
+      ],
+      "caption": "Referencia de voltaje real para baterías Makita 12V max CXT (BL1021B / BL1041B)"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Cómo Comprobar el Voltaje Real de tu Batería de Taladro en Casa con un Multímetro en Taladros Deslizantes Makita 12V max CXT"
+      "text": "Cómo distinguir una falla del cargador DC10WD o DC10SB"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
-        },
-        {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre cómo comprobar el voltaje real de tu batería de taladro en casa con un multímetro en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
-        },
-        {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
-        }
-      ]
+      "type": "p",
+      "text": "Cuando conectas un paquete **BL1021B** al cargador **DC10SB** o **DC10WD** y la luz indica error, mide el voltaje del pack: si está entre **9.5 V y 12.5 V**, conserva tensión viable y conviene limpiar los pines antes de culpar a las celdas. Compara cuánto tarda la recarga en la tabla de [tiempos de carga en taladros Makita 12V max CXT](/guia-de-compatibilidad-baterias-y-voltaje/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-en-taladros-makita-12v-max-cxt/) y revisa buenas prácticas de reposo en nuestra guía sobre [dejar la batería en el cargador en Bosch 12V Max](/guia-de-compatibilidad-baterias-y-voltaje/se-puede-dejar-la-bateria-del-taladro-conectada-al-cargador-en-taladros-bosch-12v-max-compactos/)."
     },
     {
       "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
+      "text": "Lista de verificación rápida en casa para packs CXT"
     },
     {
       "type": "ul",
       "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
+        "Ajusta el multímetro en **20 V DC** y confirma que las puntas estén bien conectadas en **COM** y **VΩ**.",
+        "Mide en los extremos **+** y **-** del riel CXT sin presionar el botón del indicador LED al mismo tiempo.",
+        "Si la batería de **4.0Ah** marca **12.5 V** pero se apaga en segundos al atornillar, realiza la prueba de retención tras **24 horas** de reposo."
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Las baterías Makita 12V max CXT cuentan con circuito de protección contra sobredescarga integrado. Si dejas el pack en el fondo de un cajón durante más de 6 meses casi vacío, el consumo parásito del circuito puede llevarlo por debajo de 8.0 V.",
+      "title": "Cuidado con el almacenamiento prolongado en 0 %"
+    },
+    {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "Si tu batería **Makita CXT** ya no supera los **11 V** tras una carga completa, consulta las tarjetas de Amazon integradas en esta página para revisar disponibilidad de packs **BL1021B** o **BL1041B**, o pregunta al Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Cómo Comprobar el Voltaje Real de tu Batería de Taladro en Casa con un Multímetro en Taladros Deslizantes Makita 12V max CXT?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Las baterías Makita 12V max CXT sirven en taladros Makita antiguos de 10.8V tipo cartucho?",
+      "a": "No son compatibles físicamente. Las baterías CXT tienen un riel deslizante y terminal plano, mientras que las antiguas 10.8V de Makita eran tipo cartucho cilíndrico; sin embargo, ambas operan con tres celdas en serie (12.6 V máximo)."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Cuál es el voltaje ideal para guardar una batería Makita 12V max CXT si no la usaré en meses?",
+      "a": "Alrededor de 11.1 V a 11.4 V (aproximadamente 3.7V a 3.8V por celda). Guardar una batería de litio completamente llena o completamente vacía por muchos meses acelera su degradación química."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Por qué mi batería Makita CXT marca 12.4 V pero el taladro se detiene al primer tornillo?",
+      "a": "Si tu pack CXT tiene menos de un año y cae bajo carga, verifica primero que no sea suciedad en las láminas del taladro. Si persiste por debajo de 9.0 V tras cargar, las celdas están agotadas."
     }
   ],
   "related": [
-    "/guia-de-compatibilidad-baterias-y-voltaje/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-en-equipos-black-decker-20v-powerconnect/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-en-destornilladores-electricos-4v-y-8v-usb/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-cuando-compras-desde-peru-y-latinoamerica/"
+    "/guia-de-compatibilidad-baterias-y-voltaje/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-en-taladros-makita-12v-max-cxt/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-cuando-compras-desde-peru-y-latinoamerica/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-para-maximizar-los-anos-de-vida-util/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/se-puede-dejar-la-bateria-del-taladro-conectada-al-cargador-en-taladros-bosch-12v-max-compactos/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-en-taladros-makita-12v-max-cxt.webp"
 }

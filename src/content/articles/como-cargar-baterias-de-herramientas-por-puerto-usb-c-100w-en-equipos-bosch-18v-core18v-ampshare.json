@@ -4,141 +4,122 @@
   "path": "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-equipos-bosch-18v-core18v-ampshare/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como cargar baterias de herramientas por puerto usb c 100w en equipos bosch 18v core18v ampshare",
   "title": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Equipos Bosch 18V CORE18V y Alianza AMPShare",
-  "seoTitle": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Equipos Bosch 18V CORE18V y Alianza AMPShare | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Equipos Bosch 18V CORE18V y Alianza AMPShare. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Equipos Bosch 18V CORE18V y Alianza AMPShare: guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en equipos bosch 18v core18v y alianza ampshare, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Equipos Bosch 18V CORE18V y Alianza AMPShare, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en equipos bosch 18v core18v y alianza ampshare, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
+  "seoTitle": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Equipos Bosch 18V CORE18V y Alianza AMPShare | arreglatudepa.com",
+  "metaDescription": "Aprende cómo funciona la carga bidireccional USB-C PD de 100W (100V–240V) en baterías Bosch 18V CORE18V y AMPShare sin usar transformador.",
+  "excerpt": "Descubre cómo cargar baterías Bosch 18V CORE18V y AMPShare mediante USB-C PD de 100W a 220V sin transformador, y aprovecha su salida bidireccional para emergencias.",
+  "quickAnswer": "La carga bidireccional por USB-C PD de 100W permite recargar baterías Bosch 18V CORE18V y AMPShare desde cualquier toma de 100V a 240V usando un cargador GaN y un adaptador compatible, evitando el transformador reductor. Además, invierte el flujo a 20V/5A para alimentar laptops o luces en el departamento.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Overhead flat-lay knolling composition showcasing the tool, compatible battery and drill bits (35mm lens): close-up of a cordless drill lithium-ion battery pack, LED charge indicator and charger terminals on an oak workbench, beside a textured gray concrete apartment wall with masonry drill bits and nylon anchors, warm golden-hour afternoon sunlight streaming into a modern apartment. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Equipos Bosch 18V CORE18V y Alianza AMPShare' (como cargar baterias de herramientas por puerto usb c 100w en equipos bosch 18v core18v ampshare) for arreglatudepa.com, featuring equipment in arctic white with warm stone-gray details, beside a neat storage shelf in a sunlit modern room, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Equipos Bosch 18V CORE18V y Alianza AMPShare"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Equipos Bosch 18V CORE18V y Alianza AMPShare** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en equipos bosch 18v core18v y alianza ampshare, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Cuando compras un taladro Bosch en Amazon EE. UU. e intentas enchufar su cargador **GAL18V-40** en un departamento de Lima o Bogotá a **220V**, el varistor de entrada puede quemarse al instante. La carga bidireccional por **USB-C Power Delivery (PD)** de hasta **100W** elimina ese riesgo porque funciona con fuentes **GaN** universales de **100V–240V**, sin transformador pesado."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Equipos Bosch 18V CORE18V y Alianza AMPShare"
-    },
-    {
-      "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en equipos bosch 18v core18v y alianza ampshare, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "text": "Arquitectura CORE18V y AMPShare frente al estándar USB-C PD de 100W"
     },
     {
       "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Equipos Bosch 18V CORE18V y Alianza AMPShare",
       "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
+        "Método de carga",
+        "Entrada eléctrica",
+        "Potencia máxima",
+        "Bidireccionalidad"
       ],
       "rows": [
         [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
+          "Cargador US GAL18V-40",
+          "Solo 120V AC / 60Hz",
+          "72W aprox. (4A)",
+          "No (solo carga)"
         ],
         [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
+          "Adaptador USB-C PD + Fuente GaN",
+          "100V–240V AC (50/60Hz)",
+          "Hasta 100W (20V / 5A)",
+          "Sí (entrada y salida)"
         ],
         [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
-        ],
-        [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
+          "Adaptador Bosch GAA18V-48",
+          "Batería Bosch 18V",
+          "12W por USB-A (2.4A)",
+          "Solo salida hacia móvil"
         ]
-      ]
+      ],
+      "caption": "Comparativa técnica de carga para baterías Bosch 18V CORE18V y AMPShare en redes de 100V–240V"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Equipos Bosch 18V CORE18V y Alianza AMPShare"
+      "text": "Pasos para recargar baterías Bosch 18V sin transformador reductor"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
+          "name": "Verifica la fuente GaN universal",
+          "text": "Usa un cargador de pared USB-C PD certificado para 100V–240V y al menos 65W o 100W (perfil 20V/3.25A o 20V/5A)."
         },
         {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en equipos bosch 18v core18v y alianza ampshare, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
+          "name": "Conecta el módulo bidireccional al riel AMPShare",
+          "text": "Desliza el adaptador USB-C PD compatible sobre los rieles de tu batería CORE18V de 4.0Ah u 8.0Ah hasta escuchar el clic del pestillo."
         },
         {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
+          "name": "Emplea un cable E-Marker de 100W",
+          "text": "Un cable USB-C estándar limita la corriente a 60W; para sostener 20V y 5A constantes necesitas un cable con chip E-Marker integrado."
+        },
+        {
+          "name": "Supervisa el ciclo mediante el indicador del pack",
+          "text": "Las luces verdes de la batería mostrarán el avance y el corte automático al completar el balanceo de las celdas 21700."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Los cargadores originales estadounidenses de Bosch no incluyen fuente conmutada multivoltaje. Antes de enchufar cualquier accesorio o revisar [las luces LED del cargador en equipos Bosch 18V](/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-equipos-bosch-18v-core18v-ampshare/), confirma que tu bloque USB-C indique exactamente **Input: 100–240V~ 50/60Hz** en su serigrafía.",
+      "title": "Revisa la etiqueta antes de conectar a 220V"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
-      ]
+      "type": "h2",
+      "text": "Flujo inverso para alimentar laptops y evitar bloqueos térmicos"
+    },
+    {
+      "type": "p",
+      "text": "Además de recargar el pack, la electrónica bidireccional convierte los **18V nominales** de tu batería **CORE18V** en una estación portátil de hasta **100W** para cargar una laptop o nivel láser durante cortes de luz. Si notas que la carga se detiene tras perforar concreto, revisa nuestra [guía general de baterías y voltajes](/guia-de-compatibilidad-baterias-y-voltaje/) o verifica si el pack entró en protección térmica como ocurre también en [taladros DEWALT 20V MAX por temperatura](/guia-de-compatibilidad-baterias-y-voltaje/como-saber-si-una-bateria-de-litio-esta-bloqueada-por-temperatura-en-taladros-dewalt-20v-max-y-xr/)."
     },
     {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "Consulta los kits Bosch 18V CORE18V y adaptadores compatibles con disponibilidad actualizada en las tarjetas de Amazon integradas, o pídele al Asesor IA del sitio que valide tu cargador antes de comprar."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Equipos Bosch 18V CORE18V y Alianza AMPShare?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Las baterías Bosch 18V CORE18V traen puerto USB-C directo en el cuerpo?",
+      "a": "Los packs CORE18V de 4.0Ah y 8.0Ah no traen puerto USB-C integrado en la carcasa. Necesitas acoplar un adaptador bidireccional sobre el riel AMPShare conectado a un cargador de pared USB-C PD universal de 100V–240V."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Cuánto tarda en cargar una batería CORE18V 4.0Ah usando USB-C PD de 100W?",
+      "a": "Con un bloque GaN de 100W (20V/5A) y cable E-Marker, una batería de 4.0Ah recupera su carga completa en aproximadamente 55 a 70 minutos, regulando la corriente cuando alcanza el 80 % para proteger las celdas."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Puedo usar una batería Bosch 18V con adaptador USB-C PD para cargar una laptop?",
+      "a": "Sí. El protocolo Power Delivery negocia automáticamente el voltaje seguro (5V, 9V, 15V o 20V) con el dispositivo conectado, permitiendo alimentar teléfonos, tabletas y laptops modernas sin dañar la electrónica."
     }
   ],
   "related": [
-    "/guia-de-compatibilidad-baterias-y-voltaje/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-herramientas-makita-18v-lxt-star-protection/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-taladros-makita-12v-max-cxt/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-equipos-black-decker-20v-powerconnect/"
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-equipos-bosch-18v-core18v-ampshare/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-equipos-black-decker-20v-powerconnect/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-para-uso-ocasional-en-departamento/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-saber-si-una-bateria-de-litio-esta-bloqueada-por-temperatura-en-taladros-dewalt-20v-max-y-xr/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-equipos-bosch-18v-core18v-ampshare.webp"
 }

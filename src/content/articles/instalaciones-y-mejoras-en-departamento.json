@@ -3,163 +3,137 @@
   "pillar": "instalaciones-y-mejoras-en-departamento",
   "path": "/instalaciones-y-mejoras-en-departamento/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "instalaciones en departamento soportes de tv cortinas roller y repisas",
   "title": "Instalaciones y Mejoras en Departamento: Soportes de TV, Cortinas Roller, Repisas Flotantes y Baño",
-  "seoTitle": "Instalaciones y Mejoras en Departamento: Soportes de TV, Cortinas Roller, Repisas Flotantes y Baño | ArreglaTuDepa.com",
-  "metaDescription": "Guía completa sobre proyectos domésticos completos indicando qué taladro o destornillador eléctrico, qué broca, qué punta y qué anclaje usar para instalar televisores, cortinas, espejos, racks de bicicleta y accesorios. Compara DEWALT, Bosch, Makita y BLACK+DECKER por presupuesto, trabajo y compatibilidad en Amazon EE. UU.",
-  "excerpt": "Explora las 190 guías sobre proyectos domésticos completos indicando qué taladro o destornillador eléctrico, qué broca, qué punta y qué anclaje usar para instalar televisores, cortinas, espejos, racks de bicicleta y accesorios con tablas de baterías, cargadores, brocas y puntas compatibles.",
-  "quickAnswer": "En esta sección reunimos 190 guías especializadas sobre proyectos domésticos completos indicando qué taladro o destornillador eléctrico, qué broca, qué punta y qué anclaje usar para instalar televisores, cortinas, espejos, racks de bicicleta y accesorios. Comparamos equipos de DEWALT, Bosch, Makita y BLACK+DECKER según presupuesto y tipo de trabajo, detallando qué baterías, cargadores, brocas y puntas son compatibles en Amazon Estados Unidos.",
-  "readingMinutes": 8,
+  "seoTitle": "Instalaciones y Mejoras en Departamento: Soportes de TV, Cortinas Roller, Repisas Flotantes y Baño | arreglatudepa.com",
+  "metaDescription": "Guía técnica para instalar soportes de TV, cortinas roller, repisas y accesorios de baño en concreto, ladrillo o drywall sin dañar las paredes de tu…",
+  "excerpt": "Aprende a identificar muros de concreto, ladrillo y drywall para instalar soportes de TV, cortinas roller, repisas flotantes y accesorios de baño sin dañar tu departamento.",
+  "quickAnswer": "Para instalar soportes de TV, cortinas roller y repisas en un departamento sin dañar la pared, primero identifica el sustrato: usa broca de carburo de tungsteno y modo percutor en concreto armado, rotación pura con anclajes tipo mariposa en drywall y broca diamantada húmeda a bajas RPM en porcelanato de baño. Limpia siempre el polvo del orificio antes de insertar el taquete.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Overhead flat-lay knolling composition showcasing the tool, compatible battery and drill bits (35mm lens): modern apartment living room installation scene with a laser level projecting a green line on the wall, a TV wall mount bracket and a cordless drill on a side table, beside a textured gray concrete apartment wall with masonry drill bits and nylon anchors, warm golden-hour afternoon sunlight streaming into a modern apartment. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Eye-level 35mm editorial documentary photograph: realistic scene illustrating 'Instalaciones y Mejoras en Departamento: Soportes de TV, Cortinas Roller, Repisas Flotantes y Baño' (instalaciones en departamento soportes de tv cortinas roller y repisas) for arreglatudepa.com, featuring equipment in deep navy blue with satin metallic trim, inside a bright contemporary apartment with minimalist decor, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Instalaciones y Mejoras en Departamento: Soportes de TV, Cortinas Roller, Repisas Flotantes y Baño"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub especializado de **Instalaciones y Mejoras en Departamento: Soportes de TV, Cortinas Roller, Repisas Flotantes y Baño** en **ArreglaTuDepa.com**. Aquí agrupamos nuestras **190 guías verificadas** sobre **proyectos domésticos completos indicando qué taladro o destornillador eléctrico, qué broca, qué punta y qué anclaje usar para instalar televisores, cortinas, espejos, racks de bicicleta y accesorios**, diseñadas bajo una arquitectura estricta sin canibalización para ayudarte a comprar con total seguridad en **Amazon Estados Unidos (`amazon.com`)** o **Amazon España (`amazon.es`)**."
-    },
-    {
-      "type": "p",
-      "text": "Tanto si buscas **[los mejores taladros inalámbricos para departamento y casa](/herramientas-por-presupuesto-y-trabajo/mejores-taladros-inalambricos-para-departamento-y-casa-amazon/)**, como si quieres comparar **[DEWALT vs Bosch vs Makita vs BLACK+DECKER](/comparativas-de-herramientas/dewalt-vs-bosch-vs-makita-vs-black-decker-cual-elegir/)**, revisar el **[DEWALT DCD777D1 20V MAX Brushless](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/)** o confirmar la **[tabla de baterías y cargadores compatibles](/baterias-y-cargadores-compatibles/tabla-compatibilidad-baterias-dewalt-20v-bosch-18v-makita-lxt/)**, cada página te indica presupuesto real, tipo de trabajo y consumibles exactos."
+      "text": "Colgar un televisor de 65 pulgadas en una pared de concreto armado o fijar una repisa flotante sobre tabiquería de drywall exige leer el muro antes de apretar el gatillo. En un departamento moderno conviven tabiques huecos, placas de yeso, ladrillo pandereta y vigas estructurales, y elegir mal el anclaje o la broca termina en tarugos que giran en falso o revoque despostillado."
     },
     {
       "type": "h2",
-      "text": "Qué analizamos en Instalaciones y Mejoras en Departamento"
+      "text": "Diagnóstico del muro: concreto, ladrillo o drywall"
     },
     {
       "type": "p",
-      "text": "En cada una de las **190 guías** de este silo respondemos las cuatro dudas críticas antes de invertir tu dinero: **1) El rango de presupuesto en dólares en Amazon EE. UU.**; **2) El tipo de trabajo exacto** (armar muebles de melamina, drywall, ladrillo hueco o concreto armado); **3) La plataforma de batería y cargador compatible (`12V`, `18V LXT`, `18V CORE18V` o `20V MAX`)**; y **4) Las brocas, puntas `1/4\" Hex` y accesorios compatibles con su mandril**."
+      "text": "Antes de taladrar, golpea la superficie con los nudillos y pasa un detector electrónico para ubicar parantes metálicos, tuberías de agua y cables con corriente. Un sonido hueco indica **drywall** (placa de yeso de **12,7 mm**), donde nunca debes usar taquetes plásticos comunes para cargas pesadas. En muros sólidos de **concreto o ladrillo macizo**, necesitas activar el modo percutor; si vas a colocar cortineros cerca del techo, revisa nuestra guía sobre [fijar barras de cortina en concreto sin despostillar el dintel](/instalaciones-y-mejoras-en-departamento/como-colocar-barras-de-cortina-tradicionales-sin-que-se-caigan-en-pared-de-concreto-con-taladro-percutor/)."
     },
     {
       "type": "table",
-      "caption": "Guías principales en Instalaciones y Mejoras en Departamento: Soportes de TV, Cortinas Roller, Repisas Flotantes y Baño",
       "headers": [
-        "Guía Técnica / Comparativa de Herramientas",
-        "Enlace Directo"
+        "Tipo de pared",
+        "Broca recomendada",
+        "Anclaje / Taquete",
+        "Modo del taladro"
       ],
       "rows": [
         [
-          "Cómo Instalar un Soporte de TV en Pared (Fijo o Articulado): Qué Taladro, Broca, Dado y Tarugo Necesitas",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-instalar-un-soporte-de-tv-en-pared-que-taladro-y-broca-usar/)"
+          "Concreto armado",
+          "Carburo de tungsteno (6 a 10 mm)",
+          "Taquete expansivo nylon o perno metálico",
+          "Percutor (ej. 34.000 BPM)"
         ],
         [
-          "Cómo Instalar Cortinas Roller (Blackout y Dúo) en Techo o Pared de Concreto y Drywall en Pared de Concreto usando Taladro Percutor",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-en-pared-de-concreto-con-taladro-percutor/)"
+          "Ladrillo hueco / pandereta",
+          "Carburo sin percusión al inicio",
+          "Taquete de expansión en 4 direcciones",
+          "Rotación pura y luego percutor suave"
         ],
         [
-          "Cómo Instalar Cortinas Roller (Blackout y Dúo) en Techo o Pared de Concreto y Drywall en Pared de Drywall usando Tarugos Metálicos o Toggle",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-en-pared-de-drywall-con-anclajes-mariposa-molly/)"
+          "Drywall / Tabiquería",
+          "HSS o punta de flecha 1/4\"",
+          "Anclaje tipo mariposa o espiral metálico",
+          "Rotación pura + embrague bajo"
         ],
         [
-          "Cómo Instalar Cortinas Roller (Blackout y Dúo) en Techo o Pared de Concreto y Drywall en Muros de Ladrillo Hueco o Pandereta",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-en-ladrillo-hueco-sin-aflojar-el-soporte/)"
-        ],
-        [
-          "Cómo Instalar Cortinas Roller (Blackout y Dúo) en Techo o Pared de Concreto y Drywall con Taladro y Puntas DEWALT 20V MAX",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-con-herramientas-dewalt-20v-max/)"
-        ],
-        [
-          "Cómo Instalar Cortinas Roller (Blackout y Dúo) en Techo o Pared de Concreto y Drywall con Taladro Bosch y Nivel Láser",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-con-herramientas-bosch-12v-y-18v/)"
-        ],
-        [
-          "Cómo Instalar Cortinas Roller (Blackout y Dúo) en Techo o Pared de Concreto y Drywall con Equipos Inalámbricos Makita 18V LXT",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-con-herramientas-makita-18v-lxt/)"
-        ],
-        [
-          "Cómo Instalar Cortinas Roller (Blackout y Dúo) en Techo o Pared de Concreto y Drywall usando un Kit Doméstico BLACK+DECKER 20V",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-con-un-kit-basico-black-decker-20v/)"
-        ],
-        [
-          "Cómo Instalar Cortinas Roller (Blackout y Dúo) en Techo o Pared de Concreto y Drywall con Medidas Estándar de Altura y Ergonomía",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-midiendo-altura-y-distancia-paso-a-paso/)"
-        ],
-        [
-          "Cómo Instalar Cortinas Roller (Blackout y Dúo) en Techo o Pared de Concreto y Drywall Trucos para Hacer la Instalación Tú Solo en 20 Minutos",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-sin-ayuda-de-otra-persona-en-casa/)"
-        ],
-        [
-          "Cómo Instalar Cortinas Roller (Blackout y Dúo) en Techo o Pared de Concreto y Drywall Evitando los 5 Errores Típicos que Dañan la Pared",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-evitando-los-errores-mas-comunes-de-principiantes/)"
-        ],
-        [
-          "Cómo Instalar Cortinas Roller (Blackout y Dúo) en Techo o Pared de Concreto y Drywall Lista Exacta de Brocas, Puntas y Tornillos Necesarios",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-eligiendo-los-tornillos-y-brocas-exactas/)"
-        ],
-        [
-          "Cómo Instalar Cortinas Roller (Blackout y Dúo) en Techo o Pared de Concreto y Drywall Manteniendo Limpio tu Departamento Durante el Trabajo",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-sin-ensuciar-la-sala-ni-el-dormitorio/)"
-        ],
-        [
-          "Cómo Fijar Soportes de Barras de Cortina Pesadas cerca del Borde del Dintel sin Despostillar en Pared de Concreto usando Taladro Percutor",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-colocar-barras-de-cortina-tradicionales-sin-que-se-caigan-en-pared-de-concreto-con-taladro-percutor/)"
-        ],
-        [
-          "Cómo Fijar Soportes de Barras de Cortina Pesadas cerca del Borde del Dintel sin Despostillar en Pared de Drywall usando Tarugos Metálicos o Toggle",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-colocar-barras-de-cortina-tradicionales-sin-que-se-caigan-en-pared-de-drywall-con-anclajes-mariposa-molly/)"
-        ],
-        [
-          "Cómo Fijar Soportes de Barras de Cortina Pesadas cerca del Borde del Dintel sin Despostillar en Muros de Ladrillo Hueco o Pandereta",
-          "[Ver guía completa](/instalaciones-y-mejoras-en-departamento/como-colocar-barras-de-cortina-tradicionales-sin-que-se-caigan-en-ladrillo-hueco-sin-aflojar-el-soporte/)"
+          "Porcelanato de baño",
+          "Punta de diamante refrigerada con agua",
+          "Taquete de nylon largo hasta el muro base",
+          "Rotación baja sin percutor"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Verificación de Compatibilidad y Códigos en Amazon EE. UU.",
-      "text": "Recuerda revisar siempre las letras finales del código en Amazon: los modelos terminados en 'B' (DEWALT/Bosch) o 'Z' (Makita) son 'Bare Tool' (solo herramienta sin batería ni cargador), mientras que las terminaciones C1, C2, D1, D2, P2 o R1 incluyen batería y cargador listos para trabajar."
+      ],
+      "caption": "Guía rápida de brocas, taquetes y modo de taladro según el muro del departamento"
     },
     {
       "type": "h2",
-      "text": "Cómo acertar en tu compra en 3 pasos rápidos"
+      "text": "Soportes de TV, cortinas roller y muebles de baño"
     },
     {
-      "type": "ol",
+      "type": "p",
+      "text": "Para un brazo articulado de TV de **55 a 65 pulgadas**, los pernos deben anclarse en el muro estructural o en los montantes internos, empleando un taladro percutor como el **DEWALT DCD805D2** (**34.000 BPM**) con broca de mampostería de **8 mm o 10 mm**. En cortinas roller o rieles livianos, un equipo compacto como el **DEWALT DCD777D1** o un juego con [taladro y puntas DEWALT 20V MAX](/instalaciones-y-mejoras-en-departamento/como-colocar-barras-de-cortina-tradicionales-sin-que-se-caigan-con-herramientas-dewalt-20v-max/) ofrece control estable sin fatigar los brazos al trabajar por encima de los hombros."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Nunca actives el modo percutor sobre azulejos o porcelanato esmaltado: el impacto fractura la baldosa al instante. Marca el punto con cinta de enmascarar para evitar que la broca patine, perfora el esmalte a bajas RPM sin percusión y activa el percutor solo cuando la punta alcance el ladrillo o cemento posterior.",
+      "title": "Cuidado con la cerámica y el porcelanato del baño"
+    },
+    {
+      "type": "h2",
+      "text": "Secuencia técnica para una fijación limpia y nivelada"
+    },
+    {
+      "type": "steps",
       "items": [
-        "**Define la pared y los muebles de tu departamento:** para muebles de melamina, drywall y arreglos ligeros, un compacto de `12V` como el **[Bosch PS31-2A](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/)** o un destornillador **[DEWALT 8V DCF680N2](/resenas-taladros-y-atornilladores/dewalt-dcf680n2-destornillador-electrico-giroscopico-8v-resena/)** evita dañar tornillos. Si tus muros son de concreto o ladrillo, elige un taladro con **modo percutor** como el **[DEWALT DCD805D2](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)**.",
-        "**Elige una sola plataforma de baterías para ahorrar a futuro:** las baterías **NO son intercambiables entre DEWALT, Bosch, Makita y BLACK+DECKER**, ni entre `12V` y `20V`. Si empiezas con un kit `20V MAX` o `18V LXT`, tus siguientes herramientas podrán ser versión *Bare Tool* mucho más baratas.",
-        "**Suma un buen set de puntas de torsión y brocas:** cualquier mandril de `3/8\"` o `1/2\"` acepta sets universales como el **[DEWALT DWA2T40IR](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** y brocas de carburo para concreto."
+        {
+          "name": "Escaneo y nivelación láser o de burbuja",
+          "text": "Verifica que no existan ductos eléctricos verticales sobre interruptores o tomas de corriente y marca los centros a nivel."
+        },
+        {
+          "name": "Agujero piloto progresivo",
+          "text": "En concreto duro, inicia con una broca de 4 mm y amplía luego al diámetro exacto del taquete (6 mm u 8 mm) para evitar desviaciones."
+        },
+        {
+          "name": "Limpieza del polvillo interior",
+          "text": "Aspira o sopla el polvo del orificio antes de insertar el taquete; el residuo suelto reduce la fricción de agarre hasta en un 40 %."
+        },
+        {
+          "name": "Apriete con embrague controlado",
+          "text": "Ajusta el collarín de torque en un nivel medio para asentar el tornillo al ras sin fisurar el taquete ni doblar la pletina."
+        }
       ]
     },
     {
+      "type": "p",
+      "text": "Si es tu primer proyecto en casa, repasa [los errores típicos de principiantes que dañan la pared](/instalaciones-y-mejoras-en-departamento/como-colocar-barras-de-cortina-tradicionales-sin-que-se-caigan-evitando-los-errores-mas-comunes-de-principiantes/) antes de perforar la sala o el dormitorio."
+    },
+    {
       "type": "cta",
-      "text": "¿No estás seguro de qué modelo, batería o broca es compatible con tu proyecto? Pregúntale ahora mismo a nuestro Asesor de Herramientas IA."
+      "text": "¿Dudas entre un taladro percutor o uno compacto para tus paredes? Consulta a nuestro Asesor IA en esta página o revisa las tarjetas de Amazon integradas para ver disponibilidad actual."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué marcas principales comparamos en Instalaciones y Mejoras en Departamento: Soportes de TV, Cortinas Roller, Repisas Flotantes y Baño?",
-      "a": "Analizamos los modelos más vendidos y confiables de Amazon Estados Unidos en DEWALT (8V, 12V XTREME y 20V MAX / XR / ATOMIC), Bosch (3.6V USB, 12V Max y 18V CORE18V/AMPShare), Makita (12V max CXT y 18V LXT) y BLACK+DECKER (4V MAX y 20V MAX PowerConnect)."
+      "q": "¿Qué taquete soporta mejor una repisa en pared de drywall?",
+      "a": "Para drywall de 12,7 mm evita los taquetes plásticos comunes. Usa anclajes metálicos tipo mariposa (toggle bolt) si superan los 10 kg o anclajes autoperforantes de zinc para cuadros y repisas livianas de hasta 8 kg. Si instalas un televisor pesado, busca los parantes metálicos o de madera internos."
     },
     {
-      "q": "¿Las brocas y puntas de una marca le sirven al taladro de otra marca?",
-      "a": "Sí, al 100 %. A diferencia de las baterías (que son exclusivas de cada marca y voltaje), los vástagos hexagonales de 1/4\" (6.35 mm) y las brocas cilíndricas hasta 3/8\" (10 mm) o 1/2\" (13 mm) son universales: puedes usar puntas Makita Impact XPS o DEWALT FlexTorq en un taladro Bosch o BLACK+DECKER sin ningún adaptador especial."
+      "q": "¿Puedo instalar un soporte de TV con un taladro sin percutor?",
+      "a": "Solo si las paredes son de drywall, madera o ladrillo muy blando. En departamentos con muros de concreto armado o ladrillo macizo, un taladro rotativo sin percusión quema la broca por fricción y no logra profundizar más de unos milímetros, haciendo indispensable un modelo percutor."
     },
     {
-      "q": "¿Qué debo revisar en el cargador si compro un kit en Amazon Estados Unidos para usarlo en Perú o Latinoamérica?",
-      "a": "Los cargadores incluidos en kits de Amazon EE. UU. suelen venir para 110V–120V AC. Si en tu país la red eléctrica es de 220V (como en Perú, Chile o Argentina), debes conectarlo mediante un transformador reductor de 220V a 110V acorde a los watts del cargador, o utilizar un cargador USB-C multivoltaje universal (100V–240V) como el DEWALT DCB094K."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Best Sellers in Power Drills & Tool Combo Packs",
-      "url": "https://www.amazon.com/Best-Sellers-Tools-Home-Improvement-Power-Drills/zgbs/hi/552808"
-    },
-    {
-      "label": "Power Tool Institute – Cordless Tool & Battery Safety Standards",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Cómo evitar que el porcelanato del baño se raje al perforar?",
+      "a": "Marca el centro con cinta masking tape, apóyate en una broca punta de diamante o lanza para vidrio/cerámica a menos de 400 RPM, mantén la punta húmeda con un atomizador de agua y jamás enciendas el percutor hasta atravesar por completo el espesor de la loseta."
     }
   ],
   "related": [
-    "/instalaciones-y-mejoras-en-departamento/como-instalar-un-soporte-de-tv-en-pared-que-taladro-y-broca-usar/",
-    "/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-en-pared-de-concreto-con-taladro-percutor/",
-    "/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-en-pared-de-drywall-con-anclajes-mariposa-molly/",
-    "/instalaciones-y-mejoras-en-departamento/como-instalar-cortinas-roller-blackout-y-duo-en-ventana-en-ladrillo-hueco-sin-aflojar-el-soporte/"
+    "/instalaciones-y-mejoras-en-departamento/como-colocar-barras-de-cortina-tradicionales-sin-que-se-caigan-en-pared-de-concreto-con-taladro-percutor/",
+    "/instalaciones-y-mejoras-en-departamento/como-colocar-barras-de-cortina-tradicionales-sin-que-se-caigan-con-herramientas-dewalt-20v-max/",
+    "/instalaciones-y-mejoras-en-departamento/como-colocar-barras-de-cortina-tradicionales-sin-que-se-caigan-con-un-kit-basico-black-decker-20v/",
+    "/instalaciones-y-mejoras-en-departamento/como-colocar-barras-de-cortina-tradicionales-sin-que-se-caigan-evitando-los-errores-mas-comunes-de-principiantes/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": "/img/ambiente/cat-instalaciones-y-mejoras-en-departamento.webp"
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/instalaciones-y-mejoras-en-departamento.webp"
 }

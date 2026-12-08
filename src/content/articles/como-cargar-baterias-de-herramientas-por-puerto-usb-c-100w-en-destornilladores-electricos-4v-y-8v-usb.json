@@ -4,141 +4,109 @@
   "path": "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-destornilladores-electricos-4v-y-8v-usb/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como cargar baterias de herramientas por puerto usb c 100w en destornilladores electricos 4v y 8v usb",
   "title": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Destornilladores Eléctricos de 4V y 8V",
-  "seoTitle": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Destornilladores Eléctricos de 4V y 8V | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Destornilladores Eléctricos de 4V y 8V. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Destornilladores Eléctricos de 4V y 8V: guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en destornilladores eléctricos de 4v y 8v, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Destornilladores Eléctricos de 4V y 8V, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en destornilladores eléctricos de 4v y 8v, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Destornilladores Eléctricos de 4V y 8V | arreglatudepa.com",
+  "metaDescription": "Aprende cómo funciona la carga USB-C PD de 100W (100V–240V) en destornilladores eléctricos de 4V y 8V sin quemar la batería ni usar transformador.",
+  "excerpt": "Descubre si puedes conectar destornilladores eléctricos de 4V y 8V a un cargador USB-C PD de 100W (100V–240V) sin dañarlos y por qué importa el cable.",
+  "quickAnswer": "Conectar un destornillador eléctrico de 4V u 8V a un cargador USB-C PD de 100W (100V–240V) es seguro porque el protocolo Power Delivery negocia únicamente 5V o 9V según la capacidad del equipo. Solo debes verificar si el puerto del destornillador acepta cable USB-C a USB-C o requiere USB-A a USB-C.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Wide editorial interior view of a bright modern apartment renovation corner: close-up of a cordless drill lithium-ion battery pack, LED charge indicator and charger terminals on an oak workbench, on a birch plywood apartment workbench with a spirit level and brass screws, warm golden-hour afternoon sunlight streaming into a modern apartment. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Destornilladores Eléctricos de 4V y 8V' (como cargar baterias de herramientas por puerto usb c 100w en destornilladores electricos 4v y 8v usb) for arreglatudepa.com, featuring equipment in arctic white with warm stone-gray details, in a clean modern garage or studio corner with slate flooring, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Destornilladores Eléctricos de 4V y 8V"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Destornilladores Eléctricos de 4V y 8V** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en destornilladores eléctricos de 4v y 8v, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Los destornilladores eléctricos compactos de **4V** (3.6V nominales) y **8V** (7.2V nominales), como los usados para armar muebles en melamina, placas eléctricas y gabinetes, suelen conectarse al mismo cargador **USB-C PD de 100W** de tu laptop. Mucha gente teme quemarlos al enchufarlos a un bloque tan potente, pero la negociación digital **Power Delivery** impide cualquier sobrecarga."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Destornilladores Eléctricos de 4V y 8V"
+      "text": "Cómo negocia un destornillador de 4V u 8V con un cargador PD de 100W"
     },
     {
-      "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en destornilladores eléctricos de 4v y 8v, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
+      "type": "table",
+      "headers": [
+        "Categoría del equipo",
+        "Voltaje nominal interno",
+        "Perfil negociado con fuente 100W",
+        "Potencia real transferida"
+      ],
+      "rows": [
+        [
+          "Destornillador 4V MAX USB-C",
+          "3.6V – 4.2V (1 celda)",
+          "5V / 2A o 5V / 3A",
+          "10W a 15W máximo"
+        ],
+        [
+          "Destornillador 8V MAX USB-C",
+          "7.2V – 8.4V (2 celdas)",
+          "9V / 2A o 12V / 1.5A",
+          "15W a 18W máximo"
+        ],
+        [
+          "Power bank bidireccional 4V/8V",
+          "3.6V o 7.2V con elevador DC",
+          "Salida 5V / 2.4A – 3A",
+          "12W a 15W hacia móvil"
+        ]
+      ],
+      "caption": "Negociación de voltaje y corriente entre una fuente USB-C PD de 100W y destornilladores compactos"
+    },
+    {
+      "type": "h2",
+      "text": "Buenas prácticas para cargar destornilladores USB en cualquier país (100V–240V)"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Verifica el protocolo USB-C real**: algunos modelos económicos de **4V** solo cargan con cables **USB-A a USB-C** porque carecen de resistencias de detección **CC1/CC2** para cargadores **USB-C a USB-C**.",
+        "**Aprovecha la fuente de tu laptop**: cualquier bloque **GaN** de **65W o 100W** con entrada **100V–240V** funciona directo en tomas de 110V y 220V sin transformador.",
+        "**Evita trabajar conectado**: aunque el puerto sea USB-C, no uses el destornillador mientras carga para no forzar el circuito regulador interno."
+      ]
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
+      "text": "Si conectas un cable **USB-C a USB-C** desde un cargador de **100W** y el LED del destornillador no enciende, prueba un cable **USB-A a USB-C**. Algunos fabricantes omiten las dos resistencias de **5.1 kΩ** necesarias para activar la salida de **5V** en puertos Power Delivery puros. Para diagnosticar parpadeos, revisa [luces LED en destornilladores eléctricos de 4V y 8V](/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-destornilladores-electricos-4v-y-8v-usb/).",
+      "title": "Por qué a veces falla el cable USB-C a USB-C"
     },
     {
       "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "text": "Uso bidireccional de emergencia y cuidado en jornadas largas"
     },
     {
-      "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Destornilladores Eléctricos de 4V y 8V",
-      "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
-      ],
-      "rows": [
-        [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
-        ],
-        [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
-        ],
-        [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
-        ],
-        [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Procedimiento paso a paso: Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Destornilladores Eléctricos de 4V y 8V"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
-        },
-        {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre cómo funciona la carga bidireccional por usb-c pd (100v–240v universal) sin transformador en destornilladores eléctricos de 4v y 8v, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
-        },
-        {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
-      ]
+      "type": "p",
+      "text": "Ciertos modelos de **4V** y **8V** con batería extraíble incorporan salida **USB-A** o **USB-C** bidireccional para dar una carga de rescate al celular mientras armas muebles. Si trabajas en [proyectos intensivos de fin de semana](/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-proyectos-intensivos-de-fin-de-semana/) o alternas con herramientas como la línea [DEWALT 12V MAX XTREME](/guia-de-compatibilidad-baterias-y-voltaje/como-saber-si-una-bateria-de-litio-esta-bloqueada-por-temperatura-en-herramientas-dewalt-12v-max-xtreme/), recuerda dejar enfriar el mango antes de recargar."
     },
     {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "Consulta los destornilladores eléctricos compactos disponibles en las tarjetas de Amazon integradas en esta página, o pregúntale al Asesor IA cuál se adapta mejor a tus muebles."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Cómo Funciona la Carga Bidireccional por USB-C PD (100V–240V Universal) sin Transformador en Destornilladores Eléctricos de 4V y 8V?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Se quema un destornillador de 4V si lo conecto al cargador USB-C de 100W de mi laptop?",
+      "a": "No. Un cargador USB-C PD de 100W entrega 5V por defecto y solo sube a 9V, 15V o 20V si el destornillador lo solicita digitalmente. El equipo absorberá únicamente los 10W a 18W que soporta su batería."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Por qué mi destornillador de 4V solo carga con cable USB-A a USB-C?",
+      "a": "Ocurre cuando el destornillador no incluye las resistencias de detección CC de 5.1 kΩ en su puerto USB-C. En ese caso, un cable USB-A a USB-C conectado a un puerto estándar lo cargará sin problemas."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Necesito transformador para cargar un destornillador USB-C comprado en Amazon EE. UU.?",
+      "a": "Sí, siempre que el cargador de pared indique entrada 100V–240V. No necesitas ningún transformador ni convertidor de voltaje para usarlo en Perú, Chile, Colombia o México."
     }
   ],
   "related": [
-    "/guia-de-compatibilidad-baterias-y-voltaje/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-cuando-compras-desde-peru-y-latinoamerica/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-para-uso-ocasional-en-departamento/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-proyectos-intensivos-de-fin-de-semana/"
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-destornilladores-electricos-4v-y-8v-usb/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-proyectos-intensivos-de-fin-de-semana/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-saber-si-una-bateria-de-litio-esta-bloqueada-por-temperatura-en-herramientas-dewalt-12v-max-xtreme/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-saber-si-una-bateria-de-litio-esta-bloqueada-por-temperatura-en-herramientas-makita-18v-lxt-star-protection/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-cargar-baterias-de-herramientas-por-puerto-usb-c-100w-en-destornilladores-electricos-4v-y-8v-usb.webp"
 }

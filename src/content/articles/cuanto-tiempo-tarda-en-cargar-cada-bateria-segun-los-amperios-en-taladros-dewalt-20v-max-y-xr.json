@@ -4,141 +4,124 @@
   "path": "/guia-de-compatibilidad-baterias-y-voltaje/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-en-taladros-dewalt-20v-max-y-xr/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "cuanto tiempo tarda en cargar cada bateria segun los amperios en taladros dewalt 20v max y xr",
   "title": "Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Taladros y Atornilladores DEWALT 20V MAX y XR",
-  "seoTitle": "Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Taladros y Atornilladores DEWALT 20V MAX y XR | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Taladros y Atornilladores DEWALT 20V MAX y XR. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Taladros y Atornilladores DEWALT 20V MAX y XR: guía técnica y práctica sobre tabla de tiempos exactos de carga según la capacidad (ah) y los amperios del cargador en taladros y atornilladores dewalt 20v max y xr, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Taladros y Atornilladores DEWALT 20V MAX y XR, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre tabla de tiempos exactos de carga según la capacidad (ah) y los amperios del cargador en taladros y atornilladores dewalt 20v max y xr, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
+  "seoTitle": "Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Taladros y Atornilladores DEWALT 20V MAX y XR | arreglatudepa.com",
+  "metaDescription": "Tabla exacta de tiempos de carga DEWALT 20V MAX y XR según Ah (1.5Ah a 5.0Ah) y amperaje del cargador (DCB107, DCB112, DCB115, DCB118).",
+  "excerpt": "Consulta la tabla de tiempos exactos de carga para baterías DEWALT 20V MAX y XR (1.5Ah a 5.0Ah) según el amperaje del cargador (DCB107, DCB112, DCB115 y DCB118) y elige el ideal para tu hogar.",
+  "quickAnswer": "En DEWALT 20V MAX y XR, una batería de 2.0Ah (DCB203) tarda unos 95 minutos en un cargador DCB107 (1.25A), 60 minutos en un DCB112 (2.0A) y 30–35 minutos en un DCB115 (4.0A). Para baterías XR de 5.0Ah (DCB205), el tiempo baja de casi 4 horas en 1.25A a unos 45–55 minutos en el DCB118 (8.0A).",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Eye-level realistic apartment DIY action photograph with authentic natural hands-on framing: close-up of a cordless drill lithium-ion battery pack, LED charge indicator and charger terminals on an oak workbench, inside a white oak melamine kitchen cabinet installation with a 35mm hinge, directional home workshop task lamp illumination with authentic contrast. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Taladros y Atornilladores DEWALT 20V MAX y XR' (cuanto tiempo tarda en cargar cada bateria segun los amperios en taladros dewalt 20v max y xr) for arreglatudepa.com, featuring equipment in warm sand beige with matte black hardware, on a matte dark-gray technical mat with measuring tools nearby, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Taladros y Atornilladores DEWALT 20V MAX y XR"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Taladros y Atornilladores DEWALT 20V MAX y XR** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre tabla de tiempos exactos de carga según la capacidad (ah) y los amperios del cargador en taladros y atornilladores dewalt 20v max y xr, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Compras un kit **DEWALT DCD777D1** o **DCD794D1** con batería **2.0Ah** y cargador **DCB107**, y te preguntas si vale la pena adquirir luego un cargador **DCB115** o **DCB118** para cargar baterías de **4.0Ah o 5.0Ah**. La respuesta está en dividir la capacidad de la batería (**Ah**) entre la corriente de salida del cargador (**Amperios**), sumando el tramo final de balanceo de voltaje constante (**CV**)."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Taladros y Atornilladores DEWALT 20V MAX y XR"
+      "text": "Cómo influyen los amperios del cargador DEWALT en el tiempo real de carga"
     },
     {
       "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre tabla de tiempos exactos de carga según la capacidad (ah) y los amperios del cargador en taladros y atornilladores dewalt 20v max y xr, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
+      "text": "Todos los cargadores **DEWALT 20V MAX** (desde el compacto **DCB107 de 1.25A** hasta el rápido **DCB118 de 8.0A** con ventilador) son compatibles con cualquier batería **20V MAX** y **XR**, incluidas las compactas **DCB203 (2.0Ah)**, las estándar **DCB204 (4.0Ah)** y **DCB205 (5.0Ah)**, y las **POWERSTACK**. La diferencia radica en la velocidad de entrega durante la fase de corriente constante (hasta el **80 %** de carga) y el enfriamiento activo. Si aún evalúas qué capacidad necesitas en casa, revisa cuándo basta [12V o 20V para uso ocasional en departamento](/guia-de-compatibilidad-baterias-y-voltaje/diferencia-entre-voltaje-12v-y-20v-para-trabajos-domesticos-para-uso-ocasional-en-departamento/)."
     },
     {
       "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "text": "Tabla de tiempos exactos según batería (Ah) y modelo de cargador DEWALT 20V MAX"
     },
     {
       "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Taladros y Atornilladores DEWALT 20V MAX y XR",
       "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
+        "Batería DEWALT 20V MAX",
+        "DCB107 (1.25A)",
+        "DCB112 (2.0A) / DCB1102",
+        "DCB115 (4.0A) / DCB1104",
+        "DCB118 (8.0A ventilador)"
       ],
       "rows": [
         [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
+          "DCB201 (1.5Ah)",
+          "70 a 80 min",
+          "45 a 50 min",
+          "25 a 30 min",
+          "22 a 25 min"
         ],
         [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
+          "DCB203 (2.0Ah)",
+          "90 a 105 min",
+          "60 a 65 min",
+          "30 a 35 min",
+          "25 a 30 min"
         ],
         [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
+          "DCB204 (4.0Ah)",
+          "180 a 200 min",
+          "120 a 130 min",
+          "60 a 70 min",
+          "35 a 45 min"
         ],
         [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
+          "DCB205 (5.0Ah XR)",
+          "230 a 250 min",
+          "150 a 160 min",
+          "75 a 85 min",
+          "45 a 55 min"
         ]
-      ]
+      ],
+      "caption": "Tiempos aproximados de carga completa (0 % a 100 %) a temperatura ambiente de 20 °C–25 °C"
+    },
+    {
+      "type": "p",
+      "text": "Observa que en packs pequeños como el **DCB203 de 2.0Ah**, saltar del cargador **DCB115 (4.0A)** al **DCB118 (8.0A)** apenas recorta unos minutos porque el propio **BMS** limita la corriente máxima aceptada por una sola fila de celdas. En cambio, en baterías **4.0Ah y 5.0Ah XR**, el cargador de **8.0A** reduce el tiempo a menos de la mitad. Para mantener esa velocidad sin fallos de contacto, sigue las pautas de [protección frente a humedad en taladros DEWALT 20V MAX y XR](/guia-de-compatibilidad-baterias-y-voltaje/como-afecta-la-humedad-de-ciudades-costeras-a-los-contactos-en-taladros-dewalt-20v-max-y-xr/)."
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Taladros y Atornilladores DEWALT 20V MAX y XR"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
-        },
-        {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre tabla de tiempos exactos de carga según la capacidad (ah) y los amperios del cargador en taladros y atornilladores dewalt 20v max y xr, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
-        },
-        {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
+      "text": "Qué cargador elegir según tu kit y ritmo de trabajo en departamento"
     },
     {
       "type": "ul",
       "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
+        "**Si tienes una sola batería de 2.0Ah para arreglos puntuales**: el **DCB112 (2.0A)** incluido en kits recientes o el **DCB107 (1.25A)** cumplen bien si cargas al terminar el proyecto.",
+        "**Si trabajas con baterías XR de 4.0Ah o 5.0Ah**: el **DCB115 / DCB1104 (4.0A)** ofrece el mejor equilibrio entre tamaño compacto para guardar en cajones y carga en alrededor de **1 hora**.",
+        "**Si alternas perforación en concreto con varias baterías grandes**: el **DCB118 (8.0A)** con ventilador mantiene el ritmo sin esperas largas. Puedes revisar compatibilidades cruzadas en el [hub de baterías y voltaje](/guia-de-compatibilidad-baterias-y-voltaje/)."
       ]
     },
     {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Los tiempos de la tabla corresponden a temperatura ambiente estable (**20 °C a 25 °C**). Si la batería acaba de salir de una perforación exigente y supera los **40 °C**, el cargador añadirá una pausa inicial por **Hot Pack Delay** que puede sumar **15 a 30 minutos** al reloj total.",
+      "title": "Por qué el tiempo real puede variar frente a la etiqueta"
+    },
+    {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "¿Quieres saber qué cargador rápido o batería XR compatible con tu DEWALT 20V MAX tiene stock hoy en Amazon? Revisa las tarjetas integradas en esta página o consulta al Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Tabla de Tiempos Exactos de Carga según la Capacidad (Ah) y los Amperios del Cargador en Taladros y Atornilladores DEWALT 20V MAX y XR?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Cargar una batería DEWALT de 2.0Ah en un cargador de 8.0A (DCB118) la daña?",
+      "a": "No. Tanto el cargador lento DCB107 (1.25A) como el rápido DCB115 (4.0A) o DCB118 (8.0A) se comunican con el BMS de la batería DEWALT y reducen automáticamente la corriente en packs pequeños de 1.5Ah o 2.0Ah para proteger las celdas."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Puedo usar mi cargador DEWALT 20V MAX para cargar baterías de 12V MAX?",
+      "a": "Sí. Todos los cargadores mencionados tienen doble riel compatible con baterías deslizantes DEWALT 12V MAX XTREME y 20V MAX, aunque no son compatibles con las antiguas baterías de poste NiCd de 18V."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Qué amperaje de cargador DEWALT conviene más para un departamento?",
+      "a": "Para uso doméstico con una batería de 2.0Ah o 4.0Ah, el cargador de 4.0A (DCB115 / DCB1104) ofrece la mejor relación entre velocidad (35 a 70 minutos), tamaño compacto y menor ruido, ya que no lleva ventilador."
     }
   ],
   "related": [
-    "/guia-de-compatibilidad-baterias-y-voltaje/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-en-herramientas-dewalt-12v-max-xtreme/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-en-taladros-bosch-12v-max-compactos/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-en-equipos-bosch-18v-core18v-ampshare/"
+    "/guia-de-compatibilidad-baterias-y-voltaje/diferencia-entre-voltaje-12v-y-20v-para-trabajos-domesticos-para-uso-ocasional-en-departamento/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-afecta-la-humedad-de-ciudades-costeras-a-los-contactos-en-taladros-dewalt-20v-max-y-xr/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-afecta-la-humedad-de-ciudades-costeras-a-los-contactos-en-equipos-bosch-18v-core18v-ampshare/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-afecta-la-humedad-de-ciudades-costeras-a-los-contactos-en-equipos-black-decker-20v-powerconnect/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cuanto-tiempo-tarda-en-cargar-cada-bateria-segun-los-amperios-en-taladros-dewalt-20v-max-y-xr.webp"
 }

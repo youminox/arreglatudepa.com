@@ -4,141 +4,122 @@
   "path": "/guia-de-mandriles-brocas-y-puntas/puedo-usar-brocas-sds-plus-en-un-taladro-normal-en-modelos-dewalt-20v-y-12v/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "puedo usar brocas sds plus en un taladro normal en modelos dewalt 20v y 12v",
   "title": "¿Entra una Broca SDS-Plus en un Taladro Normal de 1/2\"? Diferencias de Encastre en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887)",
-  "seoTitle": "¿Entra una Broca SDS-Plus en un Taladro Normal de 1/2\"? Diferencias de Encastre en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887) | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre ¿Entra una Broca SDS-Plus en un Taladro Normal de 1/2\"? Diferencias de Encastre en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887). Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre ¿Entra una Broca SDS-Plus en un Taladro Normal de 1/2\"? Diferencias de Encastre en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887): guía técnica y práctica sobre ¿entra una broca sds-plus en un taladro normal de 1/2\"? diferencias de encastre en equipos dewalt (dcd771, dcd777, dcd805 y dcf887), explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente ¿Entra una Broca SDS-Plus en un Taladro Normal de 1/2\"? Diferencias de Encastre en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887), comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre ¿entra una broca sds-plus en un taladro normal de 1/2\"? diferencias de encastre en equipos dewalt (dcd771, dcd777, dcd805 y dcf887), explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
+  "seoTitle": "¿Entra una Broca SDS-Plus en un Taladro Normal de 1/2\"? Diferencias de Encastre en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887) | arreglatudepa.com",
+  "metaDescription": "¿Entran brocas SDS-Plus en DEWALT DCD771, DCD777, DCD805 o DCF887? Guía de encastres reales y brocas compatibles para tu departamento.",
+  "excerpt": "Descubre por qué los modelos DEWALT DCD771, DCD777, DCD805 y DCF887 no aceptan brocas SDS-Plus, y qué vástagos de broca debes elegir para perforar concreto, madera o metal.",
+  "quickAnswer": "Ninguno de los modelos DEWALT DCD771, DCD777, DCD805 ni DCF887 acepta brocas SDS-Plus. Los tres primeros llevan mandriles de 1/2\" (13 mm) para vástagos cilíndricos o de tres caras, y el DCF887 usa encastre hexagonal de 1/4\". Para concreto con el DCD805 debes usar brocas de carburo cilíndricas o de tres caras.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Oblique workshop tabletop photography with soft background bokeh and crisp tool textures: macro studio shot of drill chucks, hex bit holders, carbide masonry bits and torsion screwdriver bits on birch wood, inside a white oak melamine kitchen cabinet installation with a 35mm hinge, directional home workshop task lamp illumination with authentic contrast. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating '¿Entra una Broca SDS-Plus en un Taladro Normal de 1/2\"? Diferencias de Encastre en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887)' (puedo usar brocas sds plus en un taladro normal en modelos dewalt 20v y 12v) for arreglatudepa.com, featuring equipment in graphite gray with subtle amber indicator details, on a solid oak workbench in a tidy modern home space, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "¿Entra una Broca SDS-Plus en un Taladro Normal de 1/2\"? Diferencias de Encastre en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **¿Entra una Broca SDS-Plus en un Taladro Normal de 1/2\"? Diferencias de Encastre en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887)** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre ¿entra una broca sds-plus en un taladro normal de 1/2\"? diferencias de encastre en equipos dewalt (dcd771, dcd777, dcd805 y dcf887), explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Dentro de la familia **DEWALT 20V MAX**, es habitual confundir los nombres: el **DCD771**, el **DCD777**, el percutor **DCD805** y el atornillador de impacto **DCF887** comparten baterías de litio, pero ninguno acepta brocas **SDS-Plus**. Si acabas de comprar uno de estos kits para tu departamento y tienes brocas SDS-Plus de otra obra, conviene entender exactamente qué encastre lleva cada modelo antes de dañar el mandril."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: ¿Entra una Broca SDS-Plus en un Taladro Normal de 1/2\"? Diferencias de Encastre en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887)"
+      "text": "Radiografía de encastres en DCD771, DCD777, DCD805 y DCF887"
     },
     {
       "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre ¿entra una broca sds-plus en un taladro normal de 1/2\"? diferencias de encastre en equipos dewalt (dcd771, dcd777, dcd805 y dcf887), explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
+      "text": "Los taladros atornilladores **DEWALT DCD771** y **DCD777D1** (sin escobillas, **340 UWO**, cabezal de **19 cm**) montan un **mandril de 1/2\" (13 mm) de tres mordazas** sin modo percutor. El **DEWALT DCD805** (gama **XR Brushless**) también usa un **mandril metálico de 1/2\" (13 mm)**, pero suma **modo percutor de hasta 34.000 BPM** para ladrillo y concreto. Por último, el **DCF887** es un atornillador de impacto con **collarín rápido hexagonal de 1/4\" (6,35 mm)**. En DEWALT, las brocas **SDS-Plus** quedan reservadas exclusivamente para sus rotomartillos dedicados de la serie **DCH** (como el DCH133 o DCH273). Para aprovechar al máximo tu equipo con vasos y accesorios, revisa nuestra guía de [adaptadores de hexágono 1/4\" en modelos DEWALT](/guia-de-mandriles-brocas-y-puntas/adaptador-para-usar-vasos-de-1-4-3-8-y-1-2-en-taladro-en-modelos-dewalt-20v-y-12v/)."
     },
     {
       "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "text": "Qué brocas de concreto usar en cada equipo DEWALT de departamento"
+    },
+    {
+      "type": "p",
+      "text": "Si necesitas perforar concreto armado para un televisor de **65\"** con un **DCD805**, usa **brocas de carburo de tungsteno con vástago cilíndrico o de tres caras planas** (de **6 mm, 8 mm o 10 mm**). Si tu equipo es un **DCD777**, enfócalo en madera, melamina, metal y drywall —puedes ver detalles sobre [adaptadores y sujeción al armar muebles y bisagras europeas](/guia-de-mandriles-brocas-y-puntas/adaptador-para-usar-vasos-de-1-4-3-8-y-1-2-en-taladro-al-armar-muebles-y-bisagras-europeas/)—, ya que forzar concreto duro sin modo percutor quema el filo de la broca. En cuanto al **DCF887**, úsalo para tornillería pesada y nunca le fuerces un encastre SDS-Plus."
     },
     {
       "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a ¿Entra una Broca SDS-Plus en un Taladro Normal de 1/2\"? Diferencias de Encastre en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887)",
       "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
+        "Modelo DEWALT",
+        "Encastre de fábrica",
+        "Modo percutor / impacto",
+        "¿Acepta SDS-Plus? / Qué usar en su lugar"
       ],
       "rows": [
         [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
+          "DCD771 / DCD777D1",
+          "Mandril 1/2\" (13 mm) 3 mordazas",
+          "Solo rotación + embrague",
+          "No. Usa vástago cilíndrico, 3 caras o hex 1/4\" en madera/metal"
         ],
         [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
+          "DCD805 XR Brushless",
+          "Mandril metálico 1/2\" (13 mm)",
+          "Percutor axial (34.000 BPM)",
+          "No. Usa brocas de carburo cilíndricas o 3 caras en concreto"
         ],
         [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
-        ],
-        [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
+          "DCF887 XR Impacto",
+          "Hexagonal rápido 1/4\" (6,35 mm)",
+          "Impacto tangencial rotacional",
+          "No. Usa puntas Impact-Ready y brocas hex 1/4\" ligeras"
         ]
-      ]
+      ],
+      "caption": "Compatibilidad real de encastres en los modelos DEWALT más populares en Amazon EE. UU."
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: ¿Entra una Broca SDS-Plus en un Taladro Normal de 1/2\"? Diferencias de Encastre en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887)"
+      "text": "Pasos para evitar que la broca patine en mandriles DEWALT de 1/2\""
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
+          "name": "Usa el trinquete del mandril (ratchet lock)",
+          "text": "En el **DCD805** y **DCD777**, tras cerrar el mandril a mano, gira un cuarto de vuelta extra hasta escuchar los clics metálicos que bloquean las mordazas."
         },
         {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre ¿entra una broca sds-plus en un taladro normal de 1/2\"? diferencias de encastre en equipos dewalt (dcd771, dcd777, dcd805 y dcf887), explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
+          "name": "Prefiere vástago de tres caras en 8 mm y 10 mm",
+          "text": "Para anclajes en muro, las brocas de carburo con **tres caras planas** encajan con las mordazas del mandril DEWALT y evitan el deslizamiento."
         },
         {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
+          "name": "Verifica la compatibilidad en nuestro hub técnico",
+          "text": "Consulta otras combinaciones de portabrocas en la [guía de mandriles, brocas y puntas](/guia-de-mandriles-brocas-y-puntas/)."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
-      ]
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "El **DCD805** tiene fuerza suficiente para perforar losas y columnas de departamento con brocas de **6 mm y 8 mm**; pero si alguna vez colocas una broca **SDS-Plus** dentro de su mandril de **1/2\"**, las ranuras del vástago mellarán los dientes templados de las mordazas desde el primer agujero.",
+      "title": "Protege el mandril metálico de tu DCD805"
     },
     {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "Revisa la disponibilidad actual de los kits DEWALT DCD777D1, DCD805 y juegos de brocas de carburo compatibles en las tarjetas de Amazon integradas en esta página, o consulta al Asesor IA del sitio para elegir tu equipo."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar ¿Entra una Broca SDS-Plus en un Taladro Normal de 1/2\"? Diferencias de Encastre en Equipos DEWALT (DCD771, DCD777, DCD805 y DCF887)?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿El DEWALT DCD805 percutor acepta brocas SDS-Plus?",
+      "a": "No. El DCD805 es un taladro percutor con mandril convencional de 1/2\" (13 mm) de tres mordazas y mecanismo de discos dentados (34.000 BPM). Solo acepta brocas de vástago cilíndrico, tres caras o hexagonal de 1/4\", nunca SDS-Plus."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Necesito un rotomartillo SDS-Plus si ya tengo el DEWALT DCD805?",
+      "a": "Para paredes de concreto armado en un departamento sí es suficiente usando brocas de carburo de 6 mm a 10 mm. Si vas a perforar docenas de agujeros de 12 mm o más, ahí recién conviene un rotomartillo SDS-Plus dedicado como el DEWALT DCH133."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Puedo perforar concreto armado con el DEWALT DCD777D1?",
+      "a": "No, porque el DCD777 es un taladro atornillador sin modo percutor, pensado para madera, melamina, metal y drywall. En concreto armado requiere mucho esfuerzo y quema las brocas rápido; para pared sólida es mejor el DCD805."
     }
   ],
   "related": [
-    "/guia-de-mandriles-brocas-y-puntas/",
-    "/guia-de-mandriles-brocas-y-puntas/puedo-usar-brocas-sds-plus-en-un-taladro-normal-en-modelos-bosch-12v-y-flexiclick/",
-    "/guia-de-mandriles-brocas-y-puntas/puedo-usar-brocas-sds-plus-en-un-taladro-normal-en-modelos-makita-18v-lxt-y-cxt/",
-    "/guia-de-mandriles-brocas-y-puntas/puedo-usar-brocas-sds-plus-en-un-taladro-normal-en-taladros-black-decker-20v-y-matrix/"
+    "/guia-de-mandriles-brocas-y-puntas/adaptador-para-usar-vasos-de-1-4-3-8-y-1-2-en-taladro-en-taladros-percutores-de-1-2-pulgada/",
+    "/guia-de-mandriles-brocas-y-puntas/adaptador-para-usar-vasos-de-1-4-3-8-y-1-2-en-taladro-en-modelos-dewalt-20v-y-12v/",
+    "/guia-de-mandriles-brocas-y-puntas/adaptador-para-usar-vasos-de-1-4-3-8-y-1-2-en-taladro-en-taladros-black-decker-20v-y-matrix/",
+    "/guia-de-mandriles-brocas-y-puntas/adaptador-para-usar-vasos-de-1-4-3-8-y-1-2-en-taladro-al-armar-muebles-y-bisagras-europeas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/puedo-usar-brocas-sds-plus-en-un-taladro-normal-en-modelos-dewalt-20v-y-12v.webp"
 }

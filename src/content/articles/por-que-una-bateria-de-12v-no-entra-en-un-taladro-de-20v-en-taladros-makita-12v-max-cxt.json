@@ -4,141 +4,114 @@
   "path": "/guia-de-compatibilidad-baterias-y-voltaje/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-en-taladros-makita-12v-max-cxt/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "por que una bateria de 12v no entra en un taladro de 20v en taladros makita 12v max cxt",
   "title": "Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Taladros Deslizantes Makita 12V max CXT",
-  "seoTitle": "Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Taladros Deslizantes Makita 12V max CXT | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Taladros Deslizantes Makita 12V max CXT. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Taladros Deslizantes Makita 12V max CXT: guía técnica y práctica sobre por qué las baterías de 12v no encajan en herramientas de 18v/20v aunque usen el mismo cargador en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Taladros Deslizantes Makita 12V max CXT, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre por qué las baterías de 12v no encajan en herramientas de 18v/20v aunque usen el mismo cargador en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "readingMinutes": 6,
+  "seoTitle": "Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Taladros Deslizantes Makita 12V max CXT | arreglatudepa.com",
+  "metaDescription": "Por qué una batería deslizante Makita 12V max CXT no entra en un taladro de 18V LXT aunque existan cargadores duales para ambas líneas.",
+  "excerpt": "Explicamos por qué las baterías deslizantes Makita 12V max CXT no encajan en taladros de 18V LXT y cómo aprovechar su tamaño compacto en trabajos de departamento.",
+  "quickAnswer": "Las baterías deslizantes **Makita 12V max CXT** (**3 celdas, 10,8V nominal**) tienen rieles más estrechos y trabas frontales distintas a las de **18V LXT** (**5 celdas**). Aunque el cargador dual **DC18RE** admite ambas mediante puertos separados, las herramientas bloquean el acople cruzado para evitar fallos del variador y sobrecargas térmicas.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Side-profile studio shot highlighting metal keyless chuck, torque clutch ring and ergonomic grip: close-up of a cordless drill lithium-ion battery pack, LED charge indicator and charger terminals on an oak workbench, on a dark slate rubberized tool mat alongside a digital caliper and tape measure, warm golden-hour afternoon sunlight streaming into a modern apartment. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Taladros Deslizantes Makita 12V max CXT' (por que una bateria de 12v no entra en un taladro de 20v en taladros makita 12v max cxt) for arreglatudepa.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a solid oak workbench in a tidy modern home space, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Taladros Deslizantes Makita 12V max CXT"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Taladros Deslizantes Makita 12V max CXT** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre por qué las baterías de 12v no encajan en herramientas de 18v/20v aunque usen el mismo cargador en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Cuando Makita reemplazó sus antiguas baterías cilíndricas de 12V por el sistema deslizante **12V max CXT (BL1016, BL1021B, BL1041B)**, el cambio dio mucha más estabilidad al taladro sobre la mesa. Sin embargo, su parecido con la línea mayor **18V LXT** lleva a muchos usuarios a creer que, si comparten un cargador dual como el **Makita DC18RE**, la batería **CXT** también servirá en herramientas grandes de **18V**."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Taladros Deslizantes Makita 12V max CXT"
+      "text": "Diferencias milimétricas en el riel CXT que evitan errores costosos"
     },
     {
       "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre por qué las baterías de 12v no encajan en herramientas de 18v/20v aunque usen el mismo cargador en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "text": "En el sistema **Makita 12V max CXT**, la batería alberga **3 celdas 18650 en serie** (**10,8V nominal**, **12V máximo** al terminar la carga). Para evitar que alguien la inserte por accidente en una herramienta **18V LXT**, Makita diseñó el patín **CXT** con una distancia entre rieles más angosta y una pestaña de traba frontal de menor altura. Incluso si intentaras lijar el plástico para forzarla, el zócalo de la herramienta **18V** tiene separadores entre contactos que no coinciden con las láminas de la batería **CXT**. Así, tanto el taladro **12V CXT** como el **18V LXT** quedan protegidos de voltajes erróneos. Explora más detalles en nuestro [hub de compatibilidad de baterías y voltaje](/guia-de-compatibilidad-baterias-y-voltaje/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Taladros Deslizantes Makita 12V max CXT",
       "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
+        "Criterio técnico",
+        "Makita 12V max CXT (BL10xx)",
+        "Makita 18V LXT (BL18xx)"
       ],
       "rows": [
         [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
+          "Celdas en serie",
+          "3 celdas (10,8V – 12,0V)",
+          "5 celdas (18,0V – 20,0V)"
         ],
         [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
+          "Cargador exclusivo / dual",
+          "DC10WD / DC10SB (o puerto CXT del DC18RE)",
+          "DC18RC / DC18SD (o puerto LXT del DC18RE)"
         ],
         [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
+          "Peso aproximado con pack 2.0Ah",
+          "~1,0 – 1,1 kg con taladro compacto",
+          "~1,5 – 1,8 kg con taladro brushless"
         ],
         [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
+          "Uso recomendado en departamento",
+          "Armado de muebles, melamina, gabinetes",
+          "Perforación de concreto, mampostería, tirafondos largos"
         ]
-      ]
+      ],
+      "caption": "Comparación física y eléctrica de los packs Makita 12V max CXT frente a 18V LXT"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Taladros Deslizantes Makita 12V max CXT"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
-        },
-        {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre por qué las baterías de 12v no encajan en herramientas de 18v/20v aunque usen el mismo cargador en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
-        },
-        {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
+      "text": "Por qué el sistema CXT de 12V no puede alimentar un motor de 18V"
     },
     {
       "type": "ul",
       "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
+        "**Tensión insuficiente para el variador:** El circuito inversor de un motor brushless **18V LXT** requiere al menos **15V** para conmutar las fases; con **12V** ni siquiera iniciaría el giro.",
+        "**Sobrecarga de descarga en packs 2.0Ah:** Una batería **BL1021B (2.0Ah)** está calibrada para corrientes de taladros compactos; la demanda de un percutor 18V activaría su corte térmico de inmediato.",
+        "**Ventajas reales del formato CXT:** Su menor ancho permite trabajar dentro de cajones estrechos o alacenas donde una batería **18V LXT** chocaría con las paredes laterales."
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si ya invertiste en taladros **Makita 12V max CXT** y quieres más tiempo de trabajo sin pasar a 18V, busca la batería **BL1041B (4.0Ah CXT)**: mantiene el mismo riel deslizante CXT, duplica la autonomía y aporta una base plana más estable para apoyar el taladro en vertical.",
+      "title": "Cómo ganar fuerza y autonomía sin salir de Makita 12V CXT"
+    },
+    {
+      "type": "h2",
+      "text": "Control del voltaje en baterías Makita 12V max CXT recién importadas"
+    },
+    {
+      "type": "p",
+      "text": "Si compraste tu kit **Makita 12V max CXT** en Amazon EE. UU. y estuvo almacenado varios meses antes del envío internacional, conviene medir sus terminales antes de exigirle trabajo pesado. Sigue paso a paso nuestra guía para [comprobar el voltaje real con multímetro en taladros Makita 12V max CXT](/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-en-taladros-makita-12v-max-cxt/), y ten a mano cómo [diagnosticar baterías desde Perú y Latinoamérica](/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-cuando-compras-desde-peru-y-latinoamerica/) para asegurar que supere los **10,5V** de fábrica."
+    },
+    {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "Revisa las baterías Makita 12V max CXT de 2.0Ah y 4.0Ah en las tarjetas de Amazon integradas o consulta a nuestro Asesor IA para confirmar compatibilidad."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Por Qué las Baterías de 12V No Encajan en Herramientas de 18V/20V Aunque Usen el Mismo Cargador en Taladros Deslizantes Makita 12V max CXT?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Puedo usar una batería Makita 12V CXT en una herramienta 18V LXT?",
+      "a": "No. Las baterías Makita 12V max CXT tienen rieles más angostos y 3 celdas (10,8V nominal), por lo que están bloqueadas mecánicamente para no entrar en herramientas 18V LXT de 5 celdas."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Qué significa CXT en los taladros Makita 12V?",
+      "a": "La sigla CXT (Compact eXtreme Technology) identifica la línea deslizante moderna de 12V de Makita, sucesora de las antiguas baterías cilíndricas de 12V que iban dentro del mango."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Alcanza un taladro Makita 12V max CXT para armar muebles y trabajos de departamento?",
+      "a": "Con una batería BL1021B (2.0Ah) o BL1041B (4.0Ah) en modo atornillador suave, un taladro CXT arma muebles de melamina, coloca bisagras, cortinas y cuadros con total soltura y mucho menor peso en la muñeca."
     }
   ],
   "related": [
-    "/guia-de-compatibilidad-baterias-y-voltaje/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-en-equipos-black-decker-20v-powerconnect/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-en-destornilladores-electricos-4v-y-8v-usb/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-cuando-compras-desde-peru-y-latinoamerica/"
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-en-taladros-bosch-12v-max-compactos/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-en-taladros-makita-12v-max-cxt/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-cuando-compras-desde-peru-y-latinoamerica/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/como-medir-el-estado-de-salud-de-una-bateria-con-multimetro-para-maximizar-los-anos-de-vida-util/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-en-taladros-makita-12v-max-cxt.webp"
 }

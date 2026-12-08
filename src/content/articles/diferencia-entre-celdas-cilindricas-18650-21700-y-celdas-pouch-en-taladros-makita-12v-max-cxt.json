@@ -4,141 +4,121 @@
   "path": "/guia-de-compatibilidad-baterias-y-voltaje/diferencia-entre-celdas-cilindricas-18650-21700-y-celdas-pouch-en-taladros-makita-12v-max-cxt/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "diferencia entre celdas cilindricas 18650 21700 y celdas pouch en taladros makita 12v max cxt",
   "title": "Diferencia entre Baterías de Celdas Cilíndricas (18650 / 21700) y Celdas Planas Pouch en Taladros Deslizantes Makita 12V max CXT",
-  "seoTitle": "Diferencia entre Baterías de Celdas Cilíndricas (18650 / 21700) y Celdas Planas Pouch en Taladros Deslizantes Makita 12V max CXT | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Diferencia entre Baterías de Celdas Cilíndricas (18650 / 21700) y Celdas Planas Pouch en Taladros Deslizantes Makita 12V max CXT. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Diferencia entre Baterías de Celdas Cilíndricas (18650 / 21700) y Celdas Planas Pouch en Taladros Deslizantes Makita 12V max CXT: guía técnica y práctica sobre diferencia entre baterías de celdas cilíndricas (18650 / 21700) y celdas planas pouch en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Diferencia entre Baterías de Celdas Cilíndricas (18650 / 21700) y Celdas Planas Pouch en Taladros Deslizantes Makita 12V max CXT, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre diferencia entre baterías de celdas cilíndricas (18650 / 21700) y celdas planas pouch en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
+  "seoTitle": "Diferencia entre Baterías de Celdas Cilíndricas (18650 / 21700) y Celdas Planas Pouch en Taladros Deslizantes Makita 12V max CXT | arreglatudepa.com",
+  "metaDescription": "Descubre la diferencia entre celdas 18650, 21700 y pouch en taladros Makita 12V max CXT y por qué su formato define peso, calor y vida útil.",
+  "excerpt": "Analizamos por qué Makita 12V max CXT usa celdas cilíndricas 18650 en lugar de 21700 o pouch, y cómo influye en peso, calor y durabilidad en departamento.",
+  "quickAnswer": "Los taladros deslizantes Makita 12V max CXT utilizan exclusivamente celdas cilíndricas 18650 (18 x 65 mm) en arreglos 3S1P (2.0 Ah) o 3S2P (4.0 Ah). Frente a las 21700 (más voluminosas) y las celdas pouch (flexibles pero sensibles a golpes), la 18650 ofrece el mejor balance entre ligereza, disipación térmica y resistencia mecánica para departamento.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): close-up of a cordless drill lithium-ion battery pack, LED charge indicator and charger terminals on an oak workbench, beside a textured gray concrete apartment wall with masonry drill bits and nylon anchors, warm golden-hour afternoon sunlight streaming into a modern apartment. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'Diferencia entre Baterías de Celdas Cilíndricas (18650 / 21700) y Celdas Planas Pouch en Taladros Deslizantes Makita 12V max CXT' (diferencia entre celdas cilindricas 18650 21700 y celdas pouch en taladros makita 12v max cxt) for arreglatudepa.com, featuring equipment in olive sage green with anodized silver accents, on a matte dark-gray technical mat with measuring tools nearby, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Diferencia entre Baterías de Celdas Cilíndricas (18650 / 21700) y Celdas Planas Pouch en Taladros Deslizantes Makita 12V max CXT"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Diferencia entre Baterías de Celdas Cilíndricas (18650 / 21700) y Celdas Planas Pouch en Taladros Deslizantes Makita 12V max CXT** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre diferencia entre baterías de celdas cilíndricas (18650 / 21700) y celdas planas pouch en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Cuando sacas la batería deslizante **BL1021B** de tu taladro **Makita 12V max CXT** para cambiar de broca, sostienes un bloque compacto de **2.0 Ah** que cabe en la palma de la mano. A diferencia de otras marcas que han migrado a celdas **21700** o paquetes planos **pouch**, Makita mantiene en su serie CXT una arquitectura basada estrictamente en celdas cilíndricas **18650** de **18 mm** de diámetro por **65 mm** de alto."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Diferencia entre Baterías de Celdas Cilíndricas (18650 / 21700) y Celdas Planas Pouch en Taladros Deslizantes Makita 12V max CXT"
+      "text": "Por qué Makita 12V max CXT mantiene celdas 18650 en lugar de 21700 o pouch"
     },
     {
       "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre diferencia entre baterías de celdas cilíndricas (18650 / 21700) y celdas planas pouch en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
+      "text": "Un pack CXT de **10.8 V nominales** (**12 V max** en vacío) conecta tres celdas en serie (**3S**). Usar celdas **18650** permite que la base deslizante conserve un perfil delgado y estable bajo la empuñadura de modelos compactos como el **FD05** o **FD07**, evitando que el taladro cabecee al trabajar dentro de gabinetes de melamina. Si Makita empleara celdas **21700** (**21 mm x 70 mm**), la carcasa ganaría volumen y peso innecesarios para un equipo ligero de departamento."
     },
     {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
+      "type": "p",
+      "text": "Por otro lado, las celdas **pouch** (bolsa laminar de polímero de litio) ofrecen menor resistencia interna y formas flexibles, pero carecen de la coraza metálica cilíndrica de una **18650**. En un taladro que suele caerse de una escalera o golpearse contra muros de concreto, esa carcasa de acero marca la diferencia frente a perforaciones accidentales o hinchamiento por calor. Si dudas sobre la compatibilidad entre líneas, revisa [por qué las baterías de 12V no encajan en herramientas de 18V/20V en Makita CXT](/guia-de-compatibilidad-baterias-y-voltaje/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-en-taladros-makita-12v-max-cxt/)."
     },
     {
       "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Diferencia entre Baterías de Celdas Cilíndricas (18650 / 21700) y Celdas Planas Pouch en Taladros Deslizantes Makita 12V max CXT",
       "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
+        "Formato de celda",
+        "Dimensiones / Carcasa",
+        "Uso en Makita 12V max CXT",
+        "Ventaja principal en departamento"
       ],
       "rows": [
         [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
+          "Cilíndrica 18650",
+          "18 x 65 mm / Acero rígido",
+          "Estándar en BL1016, BL1021B (3S) y BL1041B (3S2P)",
+          "Equilibrio entre peso ligero y resistencia a golpes"
         ],
         [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
+          "Cilíndrica 21700",
+          "21 x 70 mm / Acero rígido",
+          "No utilizada en CXT (reservada a plataformas mayores)",
+          "Mayor capacidad por celda, pero demasiado voluminosa para 12V"
         ],
         [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
-        ],
-        [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
+          "Plana Pouch (Li-Po)",
+          "Flexible / Laminado aluminio-polímero",
+          "No utilizada en packs deslizantes Makita CXT",
+          "Alta descarga puntual, pero más sensible a impactos y compresión"
         ]
-      ]
+      ],
+      "caption": "Comparativa técnica de formatos de celda frente a la plataforma Makita 12V max CXT"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Diferencia entre Baterías de Celdas Cilíndricas (18650 / 21700) y Celdas Planas Pouch en Taladros Deslizantes Makita 12V max CXT"
+      "text": "Impacto térmico, autonomía y peso en packs BL1021B y BL1041B"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
-        },
-        {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre diferencia entre baterías de celdas cilíndricas (18650 / 21700) y celdas planas pouch en taladros deslizantes makita 12v max cxt, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
-        },
-        {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
-        }
-      ]
+      "type": "p",
+      "text": "En configuración **3S1P** (**BL1021B** de **2.0 Ah**), tres celdas **18650** entregan suficiente corriente para atornillar docenas de bisagras sin superar los **350 gramos** adicionales. Cuando pasas al pack **BL1041B** de **4.0 Ah** (**3S2P**, seis celdas **18650** en paralelo doble), la corriente se reparte entre dos ramas, reduciendo el calentamiento interno al perforar madera dura o ladrillo ligero."
+    },
+    {
+      "type": "p",
+      "text": "Además, el espacio curvo que queda entre los cilindros **18650** dentro de la carcasa facilita la circulación de aire cuando conectas la batería al cargador rápido **DC10WD**. Puedes profundizar sobre el cuidado térmico de tus packs en nuestra [guía de compatibilidad de baterías y voltaje](/guia-de-compatibilidad-baterias-y-voltaje/) y aprender [cómo duplicar los años de vida útil del pack](/guia-de-compatibilidad-baterias-y-voltaje/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-para-maximizar-los-anos-de-vida-util/)."
     },
     {
       "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
+      "text": "Criterios prácticos antes de comprar repuestos CXT en Amazon EE. UU."
     },
     {
       "type": "ul",
       "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
+        "Verifica que el código impreso sea **BL1016**, **BL1021B** o **BL1041B** originales con chip de protección contra sobrecarga y sobredescarga.",
+        "Evita paquetes genéricos que prometen capacidades irreales en el tamaño de una **18650** estándar: suelen usar celdas recicladas sin balanceo térmico.",
+        "Usa la batería **2.0 Ah** para trabajos sobre la cabeza (cortinas o lámparas) y reserva la **4.0 Ah** para armar muebles completos en melamina."
       ]
     },
     {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Nunca fuerces ni perfores una batería si notas que el taladro cayó de gran altura. Aunque las celdas **18650** de Makita tienen tubo de acero, un cortocircuito en las lengüetas de níquel internas puede activar el bloqueo permanente del BMS.",
+      "title": "Seguridad mecánica del pack cilíndrico"
+    },
+    {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "Consulta la disponibilidad y especificaciones actualizadas de las baterías Makita 12V max CXT en las tarjetas de Amazon integradas en esta página, o pregúntale a nuestro Asesor IA qué kit CXT se ajusta mejor a las reparaciones de tu departamento."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Diferencia entre Baterías de Celdas Cilíndricas (18650 / 21700) y Celdas Planas Pouch en Taladros Deslizantes Makita 12V max CXT?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Existen baterías Makita 12V max CXT con celdas 21700 o pouch de fábrica?",
+      "a": "No. Las baterías deslizantes Makita 12V max CXT como la BL1021B y BL1041B están diseñadas exclusivamente alrededor de celdas cilíndricas 18650 en arreglos 3S1P o 3S2P para mantener la ergonomía compacta del equipo."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Qué ventaja real tiene una celda 18650 frente a una pouch en un taladro doméstico?",
+      "a": "La carcasa rígida de acero de la 18650 soporta mejor las caídas y golpes frecuentes en reparaciones caseras, mientras que una celda pouch puede abollarse o hincharse con mayor facilidad si sufre compresión térmica."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Cuántas celdas 18650 lleva una batería Makita CXT de 2.0 Ah frente a una de 4.0 Ah?",
+      "a": "El modelo BL1021B (2.0 Ah) usa 3 celdas 18650 y resulta más ligero para trabajar en altura. El BL1041B (4.0 Ah) usa 6 celdas 18650, duplica la autonomía y se calienta menos en jornadas largas."
     }
   ],
   "related": [
-    "/guia-de-compatibilidad-baterias-y-voltaje/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/diferencia-entre-celdas-cilindricas-18650-21700-y-celdas-pouch-en-equipos-black-decker-20v-powerconnect/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/diferencia-entre-celdas-cilindricas-18650-21700-y-celdas-pouch-en-destornilladores-electricos-4v-y-8v-usb/",
-    "/guia-de-compatibilidad-baterias-y-voltaje/diferencia-entre-celdas-cilindricas-18650-21700-y-celdas-pouch-cuando-compras-desde-peru-y-latinoamerica/"
+    "/guia-de-compatibilidad-baterias-y-voltaje/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-en-taladros-makita-12v-max-cxt/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-cuando-compras-desde-peru-y-latinoamerica/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/por-que-una-bateria-de-12v-no-entra-en-un-taladro-de-20v-para-maximizar-los-anos-de-vida-util/",
+    "/guia-de-compatibilidad-baterias-y-voltaje/que-significan-las-luces-led-parpadeantes-en-el-cargador-en-taladros-bosch-12v-max-compactos/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/diferencia-entre-celdas-cilindricas-18650-21700-y-celdas-pouch-en-taladros-makita-12v-max-cxt.webp"
 }

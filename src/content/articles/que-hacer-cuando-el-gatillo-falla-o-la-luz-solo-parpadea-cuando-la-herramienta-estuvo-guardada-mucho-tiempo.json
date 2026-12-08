@@ -4,141 +4,110 @@
   "path": "/mantenimiento-seguridad-y-solucion-de-fallas/que-hacer-cuando-el-gatillo-falla-o-la-luz-solo-parpadea-cuando-la-herramienta-estuvo-guardada-mucho-tiempo/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "que hacer cuando el gatillo falla o la luz solo parpadea cuando la herramienta estuvo guardada mucho tiempo",
   "title": "Diagnóstico Cuando Presionas el Gatillo, Prende el LED pero el Motor No Gira al Volver a Usar un Taladro Guardado por Más de un Año",
-  "seoTitle": "Diagnóstico Cuando Presionas el Gatillo, Prende el LED pero el Motor No Gira al Volver a Usar un Taladro Guardado por Más de un Año | ArreglaTuDepa.com",
-  "metaDescription": "Guía técnica paso a paso sobre Diagnóstico Cuando Presionas el Gatillo, Prende el LED pero el Motor No Gira al Volver a Usar un Taladro Guardado por Más de un Año. Compatibilidad y consejos en DEWALT, Bosch, Makita y BLACK+DECKER.",
-  "excerpt": "Tutorial práctico sobre Diagnóstico Cuando Presionas el Gatillo, Prende el LED pero el Motor No Gira al Volver a Usar un Taladro Guardado por Más de un Año: guía técnica y práctica sobre diagnóstico cuando presionas el gatillo, prende el led pero el motor no gira al volver a usar un taladro guardado por más de un año, explicando compatibilidad real y pasos seguros.",
-  "quickAnswer": "Para resolver correctamente Diagnóstico Cuando Presionas el Gatillo, Prende el LED pero el Motor No Gira al Volver a Usar un Taladro Guardado por Más de un Año, comprueba primero el voltaje de tu plataforma (12V vs 18V/20V MAX), la capacidad del mandril (3/8\", 1/2\" o 1/4\" Hex) y el material de tu departamento. Siguiendo esta guía técnica y práctica sobre diagnóstico cuando presionas el gatillo, prende el led pero el motor no gira al volver a usar un taladro guardado por más de un año, explicando compatibilidad real y pasos seguros, protegerás tus muebles, paredes y baterías en equipos DEWALT, Bosch, Makita y BLACK+DECKER.",
+  "seoTitle": "Diagnóstico Cuando Presionas el Gatillo, Prende el LED pero el Motor No Gira al Volver a Usar un Taladro Guardado por Más de un Año | arreglatudepa.com",
+  "metaDescription": "Taladro guardado más de un año que prende el LED pero no gira: diagnostica batería en subvoltaje, terminales oxidados y caja reductora trabada paso a paso.",
+  "excerpt": "Descubre por qué un taladro guardado más de un año enciende el LED pero no gira al apretar el gatillo y cómo reactivar batería, contactos y engranajes de forma segura.",
+  "quickAnswer": "Tras más de un año guardado, que el LED encienda pero el motor no gire suele deberse a una batería de litio en descarga profunda bloqueada por su BMS, sulfatación en las lengüetas metálicas o grasa endurecida en los engranajes. Cargar con el cargador original, limpiar terminales con alcohol isopropílico y girar el mandril sin batería resuelve la mayoría de casos.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial apartment DIY and power tool photography, Eye-level realistic apartment DIY action photograph with authentic natural hands-on framing: well-lit home repair bench showing safety glasses, cleaning brush, microfiber cloth and a cordless drill ready for maintenance, on a minimalist home office desk installation with cable grommet and hex drivers, directional home workshop task lamp illumination with authentic contrast. Photorealistic brushed steel, rubberized grips and wood textures, no text, no letters, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Diagnóstico Cuando Presionas el Gatillo, Prende el LED pero el Motor No Gira al Volver a Usar un Taladro Guardado por Más de un Año' (que hacer cuando el gatillo falla o la luz solo parpadea cuando la herramienta estuvo guardada mucho tiempo) for arreglatudepa.com, featuring equipment in matte charcoal black with brushed aluminum accents, in a clean modern garage or studio corner with slate flooring, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Diagnóstico Cuando Presionas el Gatillo, Prende el LED pero el Motor No Gira al Volver a Usar un Taladro Guardado por Más de un Año"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Diagnóstico Cuando Presionas el Gatillo, Prende el LED pero el Motor No Gira al Volver a Usar un Taladro Guardado por Más de un Año** evita los errores más costosos al hacer arreglos en un departamento: desde quemar un cargador o comprar una batería que no encaja en el riel, hasta barrer la cabeza de un tornillo en melamina o rajar una pared. En **ArreglaTuDepa.com** preparamos esta **guía técnica y práctica sobre diagnóstico cuando presionas el gatillo, prende el led pero el motor no gira al volver a usar un taladro guardado por más de un año, explicando compatibilidad real y pasos seguros** aplicada a los ecosistemas **DEWALT, Bosch, Makita y BLACK+DECKER** disponibles en **Amazon Estados Unidos**."
+      "text": "Sacas del clóset el taladro que usaste hace catorce meses para colgar un televisor, colocas la batería, aprietas el gatillo y la única respuesta es un destello débil del **LED** frontal mientras el mandril permanece congelado. Antes de asumir que la herramienta murió por desuso, conviene entender qué ocurre electroquímicamente y mecánicamente durante un almacenamiento prolongado en departamento."
     },
     {
       "type": "h2",
-      "text": "Fundamento técnico y práctico: Diagnóstico Cuando Presionas el Gatillo, Prende el LED pero el Motor No Gira al Volver a Usar un Taladro Guardado por Más de un Año"
+      "text": "Qué pasa dentro de la batería y el motor tras un año de inactividad"
     },
     {
       "type": "p",
-      "text": "Cuando trabajas en casa o en un departamento moderno, cada superficie y cada herramienta tiene una tolerancia mecánica precisa. Aplicar correctamente esta **guía técnica y práctica sobre diagnóstico cuando presionas el gatillo, prende el led pero el motor no gira al volver a usar un taladro guardado por más de un año, explicando compatibilidad real y pasos seguros** te garantiza elegir la combinación exacta de **voltaje (`4V/8V`, `12V` o `18V/20V MAX`)**, **posición del anillo de embrague**, **velocidad de caja (`1` para torque alto o `2` para altas RPM)** y **tipo de broca o punta `1/4\" Hex`**."
+      "text": "Las celdas de iones de litio de plataformas como **20V MAX**, **18V LXT** o **12V Max** sufren autodescarga lenta. Si guardaste la batería casi vacía, el voltaje por celda cae por debajo de **2.5 V** y el chip de protección (**BMS**) bloquea la entrega de corriente de alto amperaje: alcanza para alimentar el **LED** de pocos miliamperios, pero corta la salida apenas el motor exige pico de arranque. En modelos con escobillas como el **BLACK+DECKER LDX120C**, la humedad ambiental también puede oxidar ligeramente el colector de cobre e impedir el paso inicial de corriente."
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo seguro para despertar un taladro almacenado por meses"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Verifica el voltaje en vacío y los indicadores de carga**: inserta la batería en su cargador original durante **30 a 45 minutos**; si el cargador parpadea en rojo o código de falla térmica, retírala y déjala a temperatura ambiente.",
+        "**Limpia la película de óxido en las lengüetas**: frota los contactos planos de la herramienta y de la batería con un hisopo humedecido en alcohol isopropílico al **99 %** y deja evaporar **5 minutos**.",
+        "**Libera el rotor manualmente antes de dar corriente**: sin batería puesta, gira el mandril con la mano en velocidad **1** para comprobar que los engranajes planetarios no estén pegados por grasa reseca.",
+        "**Prueba con pulsaciones suaves al 30 % del gatillo**: con la batería ya cargada, acciona el interruptor de forma progresiva para evitar picos bruscos sobre un colector o placa fría."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Humedad costera, polvo residual y pruebas de respaldo"
+    },
+    {
+      "type": "p",
+      "text": "Si el equipo se guardó en un cuarto de lavado o en zonas costeras húmedas, es habitual encontrar polvo endurecido junto al interruptor. Revisa cómo [limpiar polvo de concreto y drywall tras un almacenamiento largo](/mantenimiento-seguridad-y-solucion-de-fallas/como-limpiar-el-polvo-de-concreto-y-yeso-despues-de-taladrar-cuando-la-herramienta-estuvo-guardada-mucho-tiempo/) y complementa la revisión siguiendo esta [guía preventiva de seguridad eléctrica y mecánica](/mantenimiento-seguridad-y-solucion-de-fallas/como-limpiar-el-polvo-de-concreto-y-yeso-despues-de-taladrar-revisando-seguridad-electrica-y-mecanica/). Si sospechas que la humedad afectó también el cabezal, consulta el diagnóstico de [mordazas en equipos Makita 18V LXT](/mantenimiento-seguridad-y-solucion-de-fallas/por-que-la-broca-gira-chueca-o-descentrada-wobble-solucion-en-equipos-makita-18v-lxt/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Síntoma observado",
+        "Elemento responsable",
+        "Solución segura en casa"
+      ],
+      "rows": [
+        [
+          "LED enciende 1 segundo y se apaga al presionar a fondo",
+          "Batería en subvoltaje protegida por el BMS",
+          "Recargar en cargador original o probar con otra batería sana"
+        ],
+        [
+          "LED fijo, zumbido leve sin giro del mandril",
+          "Grasa endurecida en caja reductora o escobillas pegadas",
+          "Girar mandril a mano sin batería y aplicar aire seco en rejillas"
+        ],
+        [
+          "LED intermitente sin carga en indicador de batería",
+          "Terminales sulfatados por humedad ambiental",
+          "Limpiar lengüetas con alcohol isopropílico al 99 % y secar bien"
+        ]
+      ],
+      "caption": "Diagnóstico rápido al reactivar un taladro guardado más de 12 meses"
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla de taller antes de empezar el trabajo",
-      "text": "Retira siempre la batería o pon el selector de giro en la posición central de bloqueo antes de cambiar brocas o puntas en el mandril, y haz una prueba de medio segundo al aire para verificar que el accesorio gire perfectamente centrado."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo se aplica en DEWALT, Bosch, Makita y BLACK+DECKER"
-    },
-    {
-      "type": "table",
-      "caption": "Referencia de compatibilidad por marca aplicada a Diagnóstico Cuando Presionas el Gatillo, Prende el LED pero el Motor No Gira al Volver a Usar un Taladro Guardado por Más de un Año",
-      "headers": [
-        "Marca y Plataforma",
-        "Modelos de Referencia en Amazon",
-        "Batería y Cargador Oficial",
-        "Mandril y Brocas / Puntas"
-      ],
-      "rows": [
-        [
-          "**DEWALT 20V MAX / XR / ATOMIC**",
-          "[DCD777D1](/resenas-taladros-y-atornilladores/dewalt-dcd777d1-taladro-brushless-20v-max-resena-y-compatibilidad/) · [DCD805D2 Percutor](/resenas-taladros-y-atornilladores/dewalt-dcd805d2-taladro-percutor-xr-concreto-resena/)",
-          "DCB203 (2.0Ah), DCB205 (5.0Ah), PowerStack + Cargador DCB115 / USB-C DCB094K",
-          "Mandril 1/2\" (13 mm) · Puntas FlexTorq 1/4\" Hex y brocas carburo/titanio"
-        ],
-        [
-          "**Bosch 12V Max & 18V CORE18V**",
-          "[PS31-2A 12V](/resenas-taladros-y-atornilladores/bosch-ps31-2a-taladro-12v-max-compacto-resena-y-baterias/) · GSR12V-300 Flexiclick · GSB18V-490",
-          "BAT414 / GBA12V30 (en 12V) o GBA18V40 (en 18V) — rieles separados",
-          "Mandril 3/8\" (12V) o 1/2\" (18V) · Puntas Impact Tough y brocas Multi-Construction"
-        ],
-        [
-          "**Makita 18V LXT & 12V CXT**",
-          "[XFD131 Brushless](/resenas-taladros-y-atornilladores/makita-xfd131-taladro-18v-lxt-brushless-resena-completa/) · XPH12Z Percutor · FD09R1",
-          "BL1820B / BL1840B / BL1850B + Cargador rápido con ventilador DC18RC (30-45 min)",
-          "Mandril 1/2\" (LXT) o 3/8\" (CXT) · Puntas Makita Impact XPS 1/4\" Hex"
-        ],
-        [
-          "**BLACK+DECKER 20V PowerConnect**",
-          "[LDX120C](/resenas-taladros-y-atornilladores/black-decker-ldx120c-taladro-20v-max-economico-resena/) · [Kit 68 pzs LDX120PK](/juegos-y-kits-de-herramientas/black-decker-ldx120pk-juego-68-herramientas-taladro-resena/)",
-          "LBXR20 (1.5Ah), LBXR2020 (2.0Ah) + Cargador LCS1620 o rápido BDCAC202B",
-          "Mandril 3/8\" (10 mm) · Maletín de 109 brocas y puntas BDA91109"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Procedimiento paso a paso: Diagnóstico Cuando Presionas el Gatillo, Prende el LED pero el Motor No Gira al Volver a Usar un Taladro Guardado por Más de un Año"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Identifica el código de tu equipo y el material de trabajo",
-          "text": "Revisa la placa lateral de tu taladro o destornillador (voltaje exacto, capacidad del mandril en pulgadas/milímetros y si cuenta con selector de velocidades 1/2 o modo percutor)."
-        },
-        {
-          "name": "Configura el torque, la velocidad y el accesorio correcto",
-          "text": "Aplica el criterio de esta guía técnica y práctica sobre diagnóstico cuando presionas el gatillo, prende el led pero el motor no gira al volver a usar un taladro guardado por más de un año, explicando compatibilidad real y pasos seguros: usa niveles bajos de embrague (1 a 5) en melamina/muebles en Velocidad 1, y reserva el símbolo de broca o martillo en Velocidad 2 para perforación según el diámetro."
-        },
-        {
-          "name": "Verifica el ajuste y realiza una prueba controlada",
-          "text": "Comprueba que la batería tenga al menos 2 barras de carga, sujeta la herramienta perpendicular a 90° respecto a la superficie y deja que el filo de la broca o la punta corte sin forzar con el peso del cuerpo."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes en departamento que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Activar el percutor en materiales frágiles o huecos:** en porcelanato, mayólica de baño y ladrillo hueco pandereta se perfora **sin percusión** con **[sets de brocas multiconstrucción o cerámica](/brocas-puntas-y-accesorios-compatibles/mejores-sets-de-brocas-y-puntas-dewalt-bosch-makita-amazon/)** para no reventar el material.",
-        "**Atornillar muebles en modo broca (`100 %` de torque):** deja siempre que el **[embrague numerado](/armado-de-muebles-madera-y-melamina/en-que-numero-poner-el-torque-del-taladro-para-melamina-y-muebles/)** patine suavemente al llegar al ras del tablero.",
-        "**Confundir equipos Bare Tool con Kits en Amazon:** revisa nuestra guía de **[códigos B, Z, C2 y D2 en Amazon EE. UU.](/organizacion-de-herramientas-y-compra-en-amazon/que-significa-bare-tool-tool-only-codigos-b-z-c2-d2-en-amazon/)** antes de comprar."
-      ]
+      "text": "Jamás intentes \"revivir\" una batería de litio puenteando cables desde otra batería o un cargador externo: anulas la protección térmica del **BMS** y provocas riesgo real de sobrecalentamiento o fuga de electrolito.",
+      "title": "Prohibido puentear baterías de litio dormidas"
     },
     {
       "type": "cta",
-      "text": "¿Necesitas que te recomendemos la herramienta, batería o broca exacta en Amazon para resolver esto hoy mismo? Consulta gratis a nuestro Asesor IA."
+      "text": "¿El cargador marca error o necesitas una batería de repuesto certificada? Consulta al Asesor IA de arreglatudepa.com o revisa disponibilidad actual en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Necesito comprar accesorios de la misma marca de mi taladro para aplicar Diagnóstico Cuando Presionas el Gatillo, Prende el LED pero el Motor No Gira al Volver a Usar un Taladro Guardado por Más de un Año?",
-      "a": "Solo en baterías y cargadores (donde cada marca y voltaje usa su propio riel electrónico). En cambio, las brocas cilíndricas y las puntas hexagonales de 1/4\" son totalmente universales entre DEWALT, Bosch, Makita y BLACK+DECKER."
+      "q": "¿Puede prender el LED si la batería está dañada o descargada?",
+      "a": "Sí. Un LED consume miliamperios y logra encender incluso cuando las celdas cayeron por debajo del umbral de arranque; en cuanto el motor solicita corriente alta, la electrónica de protección corta la descarga para evitar daño irreversible."
     },
     {
-      "q": "¿Qué herramienta me conviene si recién empiezo a equipar mi departamento?",
-      "a": "Si tu presupuesto es menor a US$65, el BLACK+DECKER LDX120C o el kit de 68 piezas LDX120PK cumplen excelente para tareas básicas. Si buscas mayor durabilidad o perforar concreto, salta a un Bosch 12V Max (para muebles) o a un DEWALT 20V MAX / Makita 18V LXT."
+      "q": "¿Con qué nivel de carga debo guardar la batería si no usaré el taladro en meses?",
+      "a": "Alrededor del 40 % al 60 % de carga (dos barras en el indicador), en un lugar seco y separado del cuerpo del taladro. Guardarla al 0 % induce descarga profunda y dejarla al 100 % acelera la degradación química."
     },
     {
-      "q": "¿Dónde puedo ver el precio actualizado de los repuestos y accesorios compatibles?",
-      "a": "En las tarjetas de productos integradas en esta página tienes acceso directo a las ofertas verificadas en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Power Tool Institute – Safe Operation & Compatibility Guidelines",
-      "url": "https://www.powertoolinstitute.com/"
+      "q": "¿Qué hago si el mandril está tan duro que no gira con la mano sin batería?",
+      "a": "No con la mano directamente; usa una llave hexagonal de 10 mm o 1/2\" apretada en las mordazas para girar suavemente en velocidad 1. Si está completamente bloqueado, el óxido interno requiere servicio técnico."
     }
   ],
   "related": [
-    "/mantenimiento-seguridad-y-solucion-de-fallas/",
-    "/mantenimiento-seguridad-y-solucion-de-fallas/como-limpiar-el-polvo-de-concreto-y-yeso-despues-de-taladrar-en-taladros-black-decker-20v-max/",
-    "/mantenimiento-seguridad-y-solucion-de-fallas/como-limpiar-el-polvo-de-concreto-y-yeso-despues-de-taladrar-despues-de-perforar-techo-o-concreto/",
-    "/mantenimiento-seguridad-y-solucion-de-fallas/como-limpiar-el-polvo-de-concreto-y-yeso-despues-de-taladrar-en-climas-humedos-como-lima-o-costa/"
+    "/mantenimiento-seguridad-y-solucion-de-fallas/como-limpiar-el-polvo-de-concreto-y-yeso-despues-de-taladrar-cuando-la-herramienta-estuvo-guardada-mucho-tiempo/",
+    "/mantenimiento-seguridad-y-solucion-de-fallas/como-limpiar-el-polvo-de-concreto-y-yeso-despues-de-taladrar-revisando-seguridad-electrica-y-mecanica/",
+    "/mantenimiento-seguridad-y-solucion-de-fallas/por-que-la-broca-gira-chueca-o-descentrada-wobble-solucion-en-equipos-makita-18v-lxt/",
+    "/mantenimiento-seguridad-y-solucion-de-fallas/por-que-la-broca-gira-chueca-o-descentrada-wobble-solucion-en-climas-humedos-como-lima-o-costa/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-hacer-cuando-el-gatillo-falla-o-la-luz-solo-parpadea-cuando-la-herramienta-estuvo-guardada-mucho-tiempo.webp"
 }
