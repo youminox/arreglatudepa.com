@@ -19,6 +19,10 @@ const SITE = "https://arreglatudepa.com";
 const ALLOWED_MODELS = ["gpt-4o-mini", "gpt-4o"];
 const AMAZON_TAG_US = "arreglatudepa-20";
 const AMAZON_TAG_ES = "arreglatudepa-21";
+const AMAZON_PRODUCTS_FN_URL = SUPABASE_URL
+  ? `${SUPABASE_URL.replace(/\/+$/, "")}/functions/v1/amazon-products`
+  : "https://ehwjvuhbimqakvzqbvvg.supabase.co/functions/v1/amazon-products";
+const CREATORS_TIMEOUT_MS = 2200;
 
 export interface ArticleRow {
   slug: string;
@@ -42,25 +46,65 @@ export interface ArticleCard {
   excerpt: string;
 }
 
+interface CatalogProductDef {
+  id: string;
+  badge: string;
+  title: string;
+  subtitle: string;
+  asinES?: string;
+  queryUS: string;
+  queryES: string;
+  urlUS: string;
+  urlES: string;
+}
+
 export interface AmazonProductCard {
   id: string;
   badge: string;
   title: string;
   subtitle: string;
-  rating: string;
-  reviewsCount: string;
   urlUS: string;
   urlES: string;
+  asin?: string | null;
+  imageUrl?: string | null;
+  priceDisplay?: string | null;
+  listPriceDisplay?: string | null;
+  savingsPercentage?: number | null;
+  inStock?: boolean;
+  isOutOfStock?: boolean;
+  fetchedAt?: string | null;
+  live?: boolean;
+  detailUrl?: string | null;
+  region?: "ES" | "US";
 }
 
-const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
+interface LiveAmazonRawItem {
+  asin?: string;
+  title?: string | null;
+  detail_page_url?: string | null;
+  image_large_url?: string | null;
+  image_medium_url?: string | null;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  availability_type?: string | null;
+  in_stock?: boolean;
+  is_out_of_stock?: boolean;
+  fetched_at?: string | null;
+}
+
+const AMAZON_PRODUCTS: Record<string, CatalogProductDef> = {
   "dewalt-dcd777d1-20v-brushless": {
     id: "dewalt-dcd777d1-20v-brushless",
     badge: "🏆 #1 Mejor Calidad-Precio Todoterreno DEWALT 20V MAX",
     title:
       "DEWALT 20V MAX Cordless Drill/Driver Kit Brushless (DCD777D1 / DCD794D1) — Batería 2.0Ah y Cargador Incluidos",
     subtitle:
-      "Motor Brushless sin escobillas de 340 UWO, mandril sin llave de 1/2\" (13 mm), 15 niveles de torque. Compatible con todas las baterías DEWALT 20V MAX (DCB203, DCB204, DCB205).",
+      'Motor Brushless sin escobillas de 340 UWO, mandril sin llave de 1/2" (13 mm), 15 niveles de torque. Compatible con todas las baterías DEWALT 20V MAX (DCB203, DCB204, DCB205).',
+    queryUS:
+      "DEWALT 20V MAX Brushless Cordless Drill Driver Kit DCD777D1 DCD794D1",
+    queryES:
+      "DEWALT taladro atornillador sin escobillas 18V XR bateria cargador",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("DEWALT 20V MAX Brushless Cordless Drill Driver Kit DCD777D1 DCD794D1")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("DEWALT taladro atornillador sin escobillas 18V XR bateria cargador")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -68,9 +112,11 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     id: "dewalt-dcd805d2-xr-hammer",
     badge: "🧱 Mejor Taladro Percutor para Paredes de Concreto y Ladrillo",
     title:
-      "DEWALT 20V MAX XR Brushless 1/2\" Hammer Drill/Driver Kit (DCD805D2 / DCD796D2) — 2 Baterías + Cargador",
+      'DEWALT 20V MAX XR Brushless 1/2" Hammer Drill/Driver Kit (DCD805D2 / DCD796D2) — 2 Baterías + Cargador',
     subtitle:
-      "Hasta 34.000 BPM en modo percutor para perforar concreto y mampostería en departamento sin esfuerzo, mandril metálico de 1/2\" y luz LED pivotante de 3 posiciones.",
+      'Hasta 34.000 BPM en modo percutor para perforar concreto y mampostería en departamento sin esfuerzo, mandril metálico de 1/2" y luz LED pivotante de 3 posiciones.',
+    queryUS: "DEWALT 20V MAX XR Brushless Hammer Drill Kit DCD805D2",
+    queryES: "DEWALT DCD805 taladro percutor 18V XR sin escobillas",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("DEWALT 20V MAX XR Brushless Hammer Drill Kit DCD805D2")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("DEWALT DCD805 taladro percutor 18V XR sin escobillas")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -78,9 +124,11 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     id: "bosch-ps31-12v-compact",
     badge: "🪵 Mejor Compacto 12V para Muebles, Melamina y Gabinetes",
     title:
-      "Bosch 12V Max 3/8\" Drill/Driver Kit (PS31-2A / PS32-02) — 2 Baterías 2.0Ah, Cargador y Bolso",
+      'Bosch 12V Max 3/8" Drill/Driver Kit (PS31-2A / PS32-02) — 2 Baterías 2.0Ah, Cargador y Bolso',
     subtitle:
       "Ultraligero (< 1 kg), cabezal corto ideal para interiores de alacenas y 20+1 niveles de embrague suave que evitan barrer tornillos en melamina y MDF.",
+    queryUS: "Bosch 12V Max 3/8 Inch Drill Driver Kit PS31-2A",
+    queryES: "Bosch Professional GSR 12V-15 taladro atornillador 2 baterias",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Bosch 12V Max 3/8 Inch Drill Driver Kit PS31-2A")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Bosch Professional GSR 12V-15 taladro atornillador 2 baterias")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -90,7 +138,10 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title:
       "Bosch 12V Max Flexiclick 5-in-1 Drill/Driver System (GSR12V-140FCB22 / GSR12V-300FCB22)",
     subtitle:
-      "Incluye portapuntas magnético 1/4\" Hex, mandril 3/8\", cabezal excéntrico para bordes y cabezal en ángulo recto 90° con 2 baterías Bosch 12V Max.",
+      'Incluye portapuntas magnético 1/4" Hex, mandril 3/8", cabezal excéntrico para bordes y cabezal en ángulo recto 90° con 2 baterías Bosch 12V Max.',
+    queryUS:
+      "Bosch 12V Max Flexiclick 5-in-1 Drill Driver System GSR12V",
+    queryES: "Bosch Professional GSR 12V-15 FC FlexiClick 5 en 1",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Bosch 12V Max Flexiclick 5-in-1 Drill Driver System GSR12V")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Bosch Professional GSR 12V-15 FC FlexiClick 5 en 1")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -98,9 +149,12 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     id: "makita-xfd131-18v-lxt",
     badge: "⚡ Mejor Ergonomía y Durabilidad Profesional Makita 18V LXT",
     title:
-      "Makita 18V LXT Lithium-Ion Brushless Cordless 1/2\" Driver-Drill Kit (XFD131 / XPH12) — Batería 3.0Ah y Cargador Rápido",
+      'Makita 18V LXT Lithium-Ion Brushless Cordless 1/2" Driver-Drill Kit (XFD131 / XPH12) — Batería 3.0Ah y Cargador Rápido',
     subtitle:
       "440 in-lbs (50 Nm) de torque, motor Brushless japonés ultra eficiente y carga ultrarrápida en 30 min. Compatible con toda la línea Makita 18V LXT (BL1830B, BL1840B, BL1850B).",
+    queryUS:
+      "Makita XFD131 18V LXT Lithium-Ion Brushless Cordless Driver-Drill Kit",
+    queryES: "Makita DDF484 DHP484 taladro 18V LXT sin escobillas",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Makita XFD131 18V LXT Lithium-Ion Brushless Cordless Driver-Drill Kit")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Makita DDF484 DHP484 taladro 18V LXT sin escobillas")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -110,17 +164,23 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
     title:
       "BLACK+DECKER 20V MAX Cordless Drill/Driver (LDX120C) o Kit Hogar 68 Piezas (LDX120PK)",
     subtitle:
-      "La opción #1 en Amazon EE. UU. para presupuestos ajustados: incluye taladro 20V MAX PowerConnect con 11 posiciones de embrague, batería LBXR20, cargador y herramientas manuales.",
+      "La opción #1 para presupuestos ajustados: incluye taladro 20V MAX PowerConnect con 11 posiciones de embrague, batería LBXR20, cargador y herramientas manuales.",
+    queryUS:
+      "BLACK+DECKER 20V MAX Cordless Drill Driver Project Kit LDX120PK LDX120C",
+    queryES: "BLACK+DECKER taladro sin cable 18V maletin accesorios",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("BLACK+DECKER 20V MAX Cordless Drill Driver Project Kit LDX120PK LDX120C")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("BLACK+DECKER taladro sin cable 18V maletin accesorios")}&tag=${AMAZON_TAG_ES}`,
   },
   "dewalt-dck240c2-combo": {
     id: "dewalt-dck240c2-combo",
-    badge: "🧰 Combo #1 Más Vendido en Amazon EE. UU. (Taladro + Impacto)",
+    badge: "🧰 Combo #1 Más Vendido (Taladro + Impacto)",
     title:
       "DEWALT 20V MAX Cordless Drill and Impact Driver Combo Kit (DCK240C2 / DCK277D2) — 2 Baterías y Cargador",
     subtitle:
-      "El dúo definitivo: taladro 1/2\" para perforar con precisión + atornillador de impacto 1/4\" Hex para meter tornillos largos sin esfuerzo, con 2 baterías 20V MAX, cargador y bolso.",
+      'El dúo definitivo: taladro 1/2" para perforar con precisión + atornillador de impacto 1/4" Hex para meter tornillos largos sin esfuerzo, con 2 baterías 20V MAX, cargador y bolso.',
+    queryUS:
+      "DEWALT 20V MAX Cordless Drill Impact Driver Combo Kit DCK240C2 DCK277D2",
+    queryES: "DEWALT kit combo taladro y atornillador de impacto 18V XR",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("DEWALT 20V MAX Cordless Drill Impact Driver Combo Kit DCK240C2 DCK277D2")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("DEWALT kit combo taladro y atornillador de impacto 18V XR")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -131,6 +191,9 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "DEWALT 8V MAX Gyroscopic Cordless Screwdriver (DCF680N2) / Bosch GO Smart USB Screwdriver",
     subtitle:
       "Control giroscópico de velocidad y embrague de 15 posiciones para armar muebles tipo IKEA, bisagras, enchufes y gabinetes sin dañar cabezas de tornillos.",
+    queryUS: "DEWALT 8V MAX Cordless Screwdriver Kit Gyroscopic DCF680N2",
+    queryES:
+      "Bosch Professional Bosch GO destornillador a bateria DEWALT DCF680",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("DEWALT 8V MAX Cordless Screwdriver Kit Gyroscopic DCF680N2")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Bosch Professional Bosch GO destornillador a bateria DEWALT DCF680")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -141,26 +204,38 @@ const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
       "DEWALT 20V MAX XR Battery 5.0Ah / 2.0Ah Pack (DCB205 / DCB203) + Cargador Rápido DCB115 / USB-C DCB094K",
     subtitle:
       "100 % compatible con todos los taladros y atornilladores DEWALT 20V MAX, XR y ATOMIC, con indicador LED de carga de 3 luces.",
+    queryUS:
+      "DEWALT 20V MAX Battery 5.0Ah 2.0Ah Charger Starter Kit DCB205 DCB115",
+    queryES: "DEWALT bateria 18V XR 5.0Ah DCB184 cargador DCB115",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("DEWALT 20V MAX Battery 5.0Ah 2.0Ah Charger Starter Kit DCB205 DCB115")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("DEWALT bateria 18V XR 5.0Ah DCB184 cargador DCB115")}&tag=${AMAZON_TAG_ES}`,
   },
   "makita-bosch-bd-batteries": {
     id: "makita-bosch-bd-batteries",
-    badge: "🔌 Baterías y Cargadores Oficiales Makita 18V LXT / Bosch 12V-18V / B+D 20V",
+    badge:
+      "🔌 Baterías y Cargadores Oficiales Makita 18V LXT / Bosch 12V-18V / B+D 20V",
     title:
       "Baterías Originales Makita BL1850B 18V LXT · Bosch GBA12V30 / CORE18V · BLACK+DECKER LBXR20 20V MAX",
     subtitle:
       "Reemplazos auténticos con protección electrónica contra sobrecarga y sobrecalentamiento para mantener el torque real de tu herramienta.",
+    queryUS:
+      "Makita BL1850B 18V LXT Bosch 12V Max Battery BLACK+DECKER 20V LBXR20",
+    queryES: "Makita BL1850B bateria 18V Bosch GBA 12V BLACK DECKER 18V",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Makita BL1850B 18V LXT Bosch 12V Max Battery BLACK+DECKER 20V LBXR20")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Makita BL1850B bateria 18V Bosch GBA 12V BLACK DECKER 18V")}&tag=${AMAZON_TAG_ES}`,
   },
   "dewalt-bosch-impact-bits-masonry": {
     id: "dewalt-bosch-impact-bits-masonry",
-    badge: "🔩 Set #1 de Brocas y Puntas Compatibles (Concreto, Madera, Metal e Impacto)",
+    badge:
+      "🔩 Set #1 de Brocas y Puntas Compatibles (Concreto, Madera, Metal e Impacto)",
     title:
       "DEWALT MaxFit / FlexTorq Screwdriver Bit Set (DWA2T40IR) + Bosch Multi-Construction / Masonry Drill Bits",
     subtitle:
-      "Vástago universal 1/4\" Hex y cilíndrico compatible con mandriles de 3/8\" y 1/2\" de DEWALT, Bosch, Makita y BLACK+DECKER para concreto, ladrillo, melamina y metal.",
+      'Vástago universal 1/4" Hex y cilíndrico compatible con mandriles de 3/8" y 1/2" de DEWALT, Bosch, Makita y BLACK+DECKER para concreto, ladrillo, melamina y metal.',
+    queryUS:
+      "DEWALT Screwdriver Bit Set Impact Ready DWA2T40IR Bosch Masonry Drill Bit Set",
+    queryES:
+      "DEWALT Bosch juego puntas atornillar impacto y brocas hormigon madera metal",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("DEWALT Screwdriver Bit Set Impact Ready DWA2T40IR Bosch Masonry Drill Bit Set")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("DEWALT Bosch juego puntas atornillar impacto y brocas hormigon madera metal")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -230,6 +305,234 @@ function extractTokens(text: string): string[] {
   return norm(text)
     .split(" ")
     .filter((w) => w.length >= 2 && !STOPWORDS.has(w));
+}
+
+function deriveStockFlags(item: LiveAmazonRawItem): {
+  inStock: boolean;
+  isOutOfStock: boolean;
+} {
+  if (typeof item.is_out_of_stock === "boolean" && typeof item.in_stock === "boolean") {
+    return { inStock: item.in_stock, isOutOfStock: item.is_out_of_stock };
+  }
+  const avail = String(item.availability_type || "").toUpperCase();
+  const isOut =
+    avail === "OUT_OF_STOCK" ||
+    avail === "UNAVAILABLE" ||
+    avail === "PREORDER_UNAVAILABLE";
+  const inStock =
+    !isOut &&
+    (avail === "IN_STOCK" ||
+      avail === "IN_STOCK_SCARCE" ||
+      Boolean(item.price_display));
+  return { inStock, isOutOfStock: isOut };
+}
+
+function ensureEsTag(rawUrl: string | null | undefined, asin?: string | null): string | null {
+  if (!rawUrl && !asin) return null;
+  const fallback = asin
+    ? `https://www.amazon.es/dp/${asin}?tag=${AMAZON_TAG_ES}`
+    : null;
+  if (!rawUrl) return fallback;
+  try {
+    const parsed = new URL(rawUrl);
+    parsed.searchParams.set("tag", AMAZON_TAG_ES);
+    return parsed.toString();
+  } catch {
+    return fallback;
+  }
+}
+
+async function lookupLiveProductES(
+  def: CatalogProductDef
+): Promise<LiveAmazonRawItem | null> {
+  const nowIso = new Date().toISOString();
+
+  // 1. Direct ASIN lookup in amazon_products_cache if asinES is configured
+  if (def.asinES) {
+    try {
+      const { data: prodRow } = await supabase
+        .from("amazon_products_cache")
+        .select(
+          "asin,title,detail_page_url,image_large_url,image_medium_url,price_display,list_price_display,savings_percentage,availability_type,fetched_at"
+        )
+        .eq("country", "ES")
+        .eq("asin", def.asinES.toUpperCase())
+        .eq("partner_tag", AMAZON_TAG_ES)
+        .gt("expires_at", nowIso)
+        .maybeSingle();
+
+      if (prodRow && prodRow.asin) {
+        return prodRow as LiveAmazonRawItem;
+      }
+    } catch {
+      // silent fallback
+    }
+  }
+
+  // 2. Search cache lookup in amazon_search_cache
+  const cleanQuery = def.queryES.trim().slice(0, 140);
+  const queryKey = `all:${cleanQuery.toLowerCase()}`;
+  try {
+    const { data: searchRow } = await supabase
+      .from("amazon_search_cache")
+      .select("items")
+      .eq("country", "ES")
+      .eq("query_key", queryKey)
+      .eq("partner_tag", AMAZON_TAG_ES)
+      .gt("expires_at", nowIso)
+      .maybeSingle();
+
+    if (searchRow && Array.isArray(searchRow.items) && searchRow.items.length > 0) {
+      const items = searchRow.items as LiveAmazonRawItem[];
+      const preferred =
+        items.find((it) => {
+          const flags = deriveStockFlags(it);
+          return flags.inStock && !flags.isOutOfStock;
+        }) || items[0];
+      if (preferred) return preferred;
+    }
+  } catch {
+    // silent fallback
+  }
+
+  // 3. Fallback call to amazon-products Edge Function (action: "search", timeout 2200ms)
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), CREATORS_TIMEOUT_MS);
+  try {
+    const res = await fetch(AMAZON_PRODUCTS_FN_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        action: "search",
+        country: "ES",
+        partner_tag: AMAZON_TAG_ES,
+        keywords: cleanQuery,
+        limit: 3,
+      }),
+      signal: controller.signal,
+    });
+    if (!res.ok) return null;
+    const data = await res.json().catch(() => null);
+    const results = Array.isArray(data?.results)
+      ? (data.results as LiveAmazonRawItem[])
+      : [];
+    if (results.length === 0) return null;
+    return (
+      results.find((it) => {
+        const flags = deriveStockFlags(it);
+        return flags.inStock && !flags.isOutOfStock;
+      }) || results[0]
+    );
+  } catch {
+    // silent fallback on timeout or network error
+    return null;
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
+async function enrichRecommendedProducts(
+  defs: CatalogProductDef[],
+  region: "ES" | "US"
+): Promise<AmazonProductCard[]> {
+  if (region !== "ES") {
+    return defs.map((d) => ({
+      id: d.id,
+      badge: d.badge,
+      title: d.title,
+      subtitle: d.subtitle,
+      urlUS: d.urlUS,
+      urlES: d.urlES,
+      live: false,
+      region: "US",
+    }));
+  }
+
+  return Promise.all(
+    defs.map(async (d): Promise<AmazonProductCard> => {
+      const liveItem = await lookupLiveProductES(d);
+      if (!liveItem) {
+        return {
+          id: d.id,
+          badge: d.badge,
+          title: d.title,
+          subtitle: d.subtitle,
+          urlUS: d.urlUS,
+          urlES: d.urlES,
+          live: false,
+          region: "ES",
+        };
+      }
+
+      const { inStock, isOutOfStock } = deriveStockFlags(liveItem);
+      const imageUrl =
+        liveItem.image_large_url || liveItem.image_medium_url || null;
+      const detailUrl =
+        ensureEsTag(liveItem.detail_page_url, liveItem.asin) || d.urlES;
+      const hasLiveSignal = Boolean(liveItem.price_display || imageUrl);
+
+      return {
+        id: d.id,
+        badge: d.badge,
+        title: d.title,
+        subtitle: d.subtitle,
+        urlUS: d.urlUS,
+        urlES: detailUrl,
+        asin: liveItem.asin || null,
+        imageUrl,
+        priceDisplay: liveItem.price_display || null,
+        listPriceDisplay: liveItem.list_price_display || null,
+        savingsPercentage:
+          typeof liveItem.savings_percentage === "number"
+            ? liveItem.savings_percentage
+            : null,
+        inStock,
+        isOutOfStock,
+        fetchedAt: liveItem.fetched_at || null,
+        live: hasLiveSignal,
+        detailUrl,
+        region: "ES",
+      };
+    })
+  );
+}
+
+function inferFallbackProductIds(userMessage: string): string[] {
+  const q = norm(userMessage);
+  if (
+    q.includes("concreto") ||
+    q.includes("hormigon") ||
+    q.includes("percutor") ||
+    q.includes("ladrillo") ||
+    q.includes("pared")
+  ) {
+    return [
+      "dewalt-dcd805d2-xr-hammer",
+      "dewalt-bosch-impact-bits-masonry",
+    ];
+  }
+  if (q.includes("bosch") || q.includes("melamina") || q.includes("mueble")) {
+    return ["bosch-ps31-12v-compact", "dewalt-bosch-impact-bits-masonry"];
+  }
+  if (q.includes("makita")) {
+    return ["makita-xfd131-18v-lxt", "makita-bosch-bd-batteries"];
+  }
+  if (q.includes("bateria") || q.includes("cargador")) {
+    return ["dewalt-dcb205-battery-charger", "makita-bosch-bd-batteries"];
+  }
+  if (q.includes("broca") || q.includes("punta")) {
+    return [
+      "dewalt-bosch-impact-bits-masonry",
+      "dewalt-dcd777d1-20v-brushless",
+    ];
+  }
+  if (q.includes("economico") || q.includes("barato") || q.includes("black")) {
+    return ["black-decker-ldx120pk-kit", "dewalt-bosch-impact-bits-masonry"];
+  }
+  return [
+    "dewalt-dcd777d1-20v-brushless",
+    "dewalt-bosch-impact-bits-masonry",
+  ];
 }
 
 let catalogCache: {
@@ -406,7 +709,7 @@ Deno.serve(async (req: Request) => {
       return json({ success: true, count: rows.length });
     }
 
-    // 1. Load live config (Default: gpt-4o-mini as requested by user)
+    // 1. Load live config (Default: gpt-4o-mini)
     const { data: configRow } = await supabase
       .from("arreglatudepa_chat_config")
       .select("*")
@@ -420,7 +723,7 @@ Deno.serve(async (req: Request) => {
       max_messages_per_session: 30,
       daily_budget_usd: 5.0,
       welcome_message:
-        "¡Hola! 🛠️🔋 Soy tu Asesor de Herramientas y Compatibilidad IA de ArreglaTuDepa.com (modelo mini rápido). Cuéntame tu presupuesto, el trabajo que vas a hacer (armar muebles, drywall o concreto) o el modelo DEWALT, Bosch, Makita o BLACK+DECKER que tienes, y te recomendaré la herramienta, batería, cargador y brocas exactas en Amazon Estados Unidos.",
+        "¡Hola! 🛠️🔋 Soy tu Asesor de Herramientas y Compatibilidad IA de ArreglaTuDepa.com (modelo mini rápido). Cuéntame tu presupuesto, el trabajo que vas a hacer (armar muebles, drywall o concreto) o el modelo DEWALT, Bosch, Makita o BLACK+DECKER que tienes, y te recomendaré la herramienta, batería, cargador y brocas exactas en Amazon.",
       custom_instructions: "",
     };
 
@@ -505,7 +808,7 @@ Deno.serve(async (req: Request) => {
     const visitorId = String(
       body.visitor_id || "atd-" + crypto.randomUUID().slice(0, 8)
     ).slice(0, 80);
-    const region = body.region === "ES" ? "ES" : "US";
+    const region: "ES" | "US" = body.region === "ES" ? "ES" : "US";
     const storeName = region === "ES" ? "Amazon.es" : "Amazon.com";
     const pageUrl = String(body.page_url || SITE + "/").slice(0, 500);
     const userAgent = String(
@@ -589,16 +892,16 @@ Deno.serve(async (req: Request) => {
       ? `\nINSTRUCCIONES ADICIONALES DEL ADMINISTRADOR:\n${config.custom_instructions}\n`
       : "";
 
-    const systemPrompt = `Eres el Asesor Oficial de Herramientas y Compatibilidad IA de ArreglaTuDepa.com (${SITE}), la guía líder en español con más de 2,000 artículos especializados para elegir herramientas de DEWALT, Bosch, Makita y BLACK+DECKER en Amazon Estados Unidos (fundado por Carlos Lingan Borja, info@charlielingan.com).
+    const systemPrompt = `Eres el Asesor Oficial de Herramientas y Compatibilidad IA de ArreglaTuDepa.com (${SITE}), la guía líder en español con más de 2,000 artículos especializados para elegir herramientas de DEWALT, Bosch, Makita y BLACK+DECKER en Amazon (fundado por Carlos Lingan Borja, info@charlielingan.com).
 
 Tu doble misión es:
 1. RESPONDER TODAS LAS DUDAS DEL USUARIO con precisión técnica y lenguaje claro en español:
-   - PRESUPUESTO Y TIPO DE TRABAJO: Compara taladros atornilladores, taladros percutores (concreto/ladrillo), destornilladores eléctricos (4V/8V para muebles y melamina) y juegos/kits de herramientas según el presupuesto.
+   - PRESUPUESTO Y TIPO DE TRABAJO: Compara taladros atornilladores, taladros percutores (concreto/ladrillo), destornilladores eléctricos (4V/8V para muebles y melamina) y juegos/kits de herramientas sin inventar precios exactos (los precios y stock en vivo se muestran en las tarjetas de ${storeName}).
    - COMPATIBILIDAD EXACTA: Indica siempre qué baterías, cargadores, brocas y puntas son compatibles con cada modelo:
-     * DEWALT 20V MAX / XR / ATOMIC usan baterías deslizantes 20V MAX (DCB203, DCB204, DCB205, PowerStack) y cargadores DCB112/DCB115/DCB094K (NO son compatibles con herramientas DEWALT 12V MAX XTREME).
+     * DEWALT 20V MAX / 18V XR / ATOMIC usan baterías deslizantes 20V MAX / 18V XR (DCB203, DCB204, DCB205, DCB184, PowerStack) y cargadores DCB112/DCB115/DCB094K (NO son compatibles con herramientas DEWALT 12V MAX XTREME).
      * Bosch 12V Max usa baterías GBA12V / BAT414 y cargador GAL12V-20; Bosch 18V usa baterías CORE18V / AMPShare GBA18V.
      * Makita 18V LXT usa baterías BL1820B/BL1840B/BL1850B y cargador rápido DC18RC (NO mezclar con 12V CXT BL1021B ni 40V XGT).
-     * BLACK+DECKER 20V MAX PowerConnect usa baterías LBXR20 / LB2X4020 y cargador LCS1620.
+     * BLACK+DECKER 20V MAX / 18V PowerConnect usa baterías LBXR20 / BL2018 y cargador LCS1620.
      * Recuerda avisar que los códigos terminados en "B" o "Z" en Amazon son "Bare Tool" (solo herramienta sin batería ni cargador), mientras que "C1/C2/D1/D2/P2" incluyen batería y cargador.
      * Indica mandril compatible (3/8" acepta brocas hasta 10 mm; 1/2" hasta 13 mm; 1/4" Hex para puntas de impacto PH2/PZ2/Torx).
    - Enlaza en tu respuesta entre 1 y 3 guías de nuestro listado inferior usando Markdown exacto: [Título](${SITE}/categoria/slug/) e incluye sus slugs en "recommended_slugs".
@@ -663,11 +966,11 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
       parsed = {
         reply: rawContent,
         recommended_slugs: candidateRows.slice(0, 2).map((r) => r.slug),
-        recommended_product_ids: ["dewalt-dcd777d1-20v-brushless"],
+        recommended_product_ids: inferFallbackProductIds(userMessage),
         suggested_options: [
           "¿Qué taladro sirve para concreto en departamento?",
           "Compatibilidad de baterías DEWALT 20V MAX",
-          "Mejor kit económico por menos de $70 en Amazon",
+          "Mejor kit económico para primer departamento",
         ],
       };
     }
@@ -680,12 +983,26 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
       .filter((r): r is ArticleRow => Boolean(r))
       .map(toArticleCard);
 
-    const productIds: string[] = Array.isArray(parsed.recommended_product_ids)
-      ? parsed.recommended_product_ids.slice(0, 2)
-      : ["dewalt-dcd777d1-20v-brushless"];
-    const recommendedProducts: AmazonProductCard[] = productIds
+    const rawProductIds: string[] = Array.isArray(
+      parsed.recommended_product_ids
+    )
+      ? parsed.recommended_product_ids
+          .map((id: unknown) => String(id || "").trim())
+          .filter((id: string) => Boolean(AMAZON_PRODUCTS[id]))
+          .slice(0, 2)
+      : [];
+
+    const effectiveProductIds =
+      rawProductIds.length > 0
+        ? rawProductIds
+        : inferFallbackProductIds(userMessage);
+
+    const selectedDefs: CatalogProductDef[] = effectiveProductIds
       .map((id) => AMAZON_PRODUCTS[id])
-      .filter((p): p is AmazonProductCard => Boolean(p));
+      .filter((p): p is CatalogProductDef => Boolean(p));
+
+    const recommendedProducts: AmazonProductCard[] =
+      await enrichRecommendedProducts(selectedDefs, region);
 
     const suggestedOptions: string[] = Array.isArray(parsed.suggested_options)
       ? parsed.suggested_options
@@ -713,6 +1030,7 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
         role: "assistant",
         content: replyText,
         recommended_articles: recommendedArticles,
+        recommended_products: recommendedProducts,
         suggested_options: suggestedOptions,
         model: activeModel,
         prompt_tokens: promptTokens,

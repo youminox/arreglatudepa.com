@@ -17,10 +17,12 @@ import {
   detectUserAmazonRegion,
   type AmazonStoreRegion,
 } from "@/lib/amazon";
+import { formatAmazonFetchedAt } from "@/lib/amazon-creators-client";
 
 const STORAGE_SESSION_KEY = "atd_chat_session";
 const STORAGE_MESSAGES_KEY = "atd_chat_messages";
 const STORAGE_TEASER_KEY = "atd_chat_teaser";
+const REGION_SYNC_EVENT = "atd:amazon-region-change";
 
 export interface ChatArticleCard {
   slug: string;
@@ -40,6 +42,17 @@ export interface ChatAmazonProductCard {
   subtitle: string;
   urlUS: string;
   urlES: string;
+  asin?: string | null;
+  imageUrl?: string | null;
+  priceDisplay?: string | null;
+  listPriceDisplay?: string | null;
+  savingsPercentage?: number | null;
+  inStock?: boolean;
+  isOutOfStock?: boolean;
+  fetchedAt?: string | null;
+  live?: boolean;
+  detailUrl?: string | null;
+  region?: AmazonStoreRegion;
 }
 
 interface ChatMessage {
@@ -62,7 +75,124 @@ const INITIAL_QUICK_OPTIONS = [
 ];
 
 const DEFAULT_WELCOME =
-  "¡Hola! 🛠️🔋 Soy tu Asesor de Herramientas y Compatibilidad IA de ArreglaTuDepa.com (modelo mini rápido). Cuéntame tu presupuesto, el trabajo que vas a hacer (muebles, drywall o concreto) o el modelo DEWALT, Bosch, Makita o BLACK+DECKER que tienes, y te recomendaré la herramienta, batería, cargador y brocas exactas en Amazon Estados Unidos.";
+  "¡Hola! 🛠️🔋 Soy tu Asesor de Herramientas y Compatibilidad IA de ArreglaTuDepa.com (modelo mini rápido). Cuéntame tu presupuesto, el trabajo que vas a hacer (muebles, drywall o concreto) o el modelo DEWALT, Bosch, Makita o BLACK+DECKER que tienes, y te recomendaré la herramienta, batería, cargador y brocas exactas en Amazon.";
+
+function ChatProductCardView({
+  prod,
+  region,
+  storeName,
+  sessionId,
+}: {
+  prod: ChatAmazonProductCard;
+  region: AmazonStoreRegion;
+  storeName: string;
+  sessionId: string | null;
+}) {
+  const [imgError, setImgError] = useState(false);
+
+  const isESLive =
+    region === "ES" &&
+    prod.live === true &&
+    Boolean(prod.priceDisplay);
+  const prodUrl =
+    region === "ES" ? prod.detailUrl || prod.urlES : prod.urlUS;
+  const showListPrice =
+    isESLive &&
+    Boolean(prod.listPriceDisplay) &&
+    prod.listPriceDisplay !== prod.priceDisplay;
+  const showDiscount =
+    isESLive &&
+    typeof prod.savingsPercentage === "number" &&
+    prod.savingsPercentage > 0;
+  const formattedDate = isESLive ? formatAmazonFetchedAt(prod.fetchedAt) : null;
+
+  return (
+    <div className="rounded-xl border border-amber-200 bg-white p-3 shadow-2xs">
+      <div className="flex items-start gap-2.5">
+        {prod.imageUrl && !imgError && (
+          <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-slate-200 bg-white p-1">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={prod.imageUrl}
+              alt={prod.title}
+              loading="lazy"
+              decoding="async"
+              onError={() => setImgError(true)}
+              className="h-full w-full object-contain"
+            />
+          </div>
+        )}
+        <div className="min-w-0 flex-1">
+          <span className="inline-block rounded-full bg-[#0F172A] px-2 py-0.5 text-[10px] font-bold text-amber-300">
+            {prod.badge}
+          </span>
+          <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug line-clamp-2">
+            {prod.title}
+          </p>
+          {isESLive && (
+            <div className="mt-1.5 flex flex-wrap items-baseline gap-1.5">
+              <span className="font-display text-sm font-extrabold text-slate-950">
+                {prod.priceDisplay}
+              </span>
+              {showListPrice && (
+                <span className="text-[11px] text-slate-500 line-through">
+                  {prod.listPriceDisplay}
+                </span>
+              )}
+              {showDiscount && (
+                <span className="inline-flex items-center rounded-full bg-emerald-600 px-1.5 py-0.5 text-[10px] font-extrabold text-white">
+                  -{prod.savingsPercentage}%
+                </span>
+              )}
+              {prod.isOutOfStock ? (
+                <span className="inline-flex items-center rounded-full bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-900">
+                  ⚠️ Sin stock
+                </span>
+              ) : prod.inStock ? (
+                <span className="inline-flex items-center rounded-full bg-emerald-50 border border-emerald-200 px-1.5 py-0.5 text-[10px] font-bold text-emerald-800">
+                  ✓ En stock
+                </span>
+              ) : null}
+            </div>
+          )}
+        </div>
+      </div>
+
+      <p className="mt-1.5 text-[11px] text-slate-600 line-clamp-2">
+        {prod.subtitle}
+      </p>
+
+      <a
+        href={prodUrl}
+        target="_blank"
+        rel="nofollow sponsored noopener noreferrer"
+        onClick={() =>
+          trackClick("chat-product-card", {
+            session_id: sessionId,
+            article_slug: prod.asin || prod.id,
+            article_title: prod.title,
+            category: "amazon",
+            target_url: prodUrl,
+          })
+        }
+        className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#D97706] px-3 py-2 text-xs font-extrabold text-white hover:bg-[#B45309] transition"
+      >
+        <span>
+          {isESLive
+            ? `🛒 Ver oferta (${prod.priceDisplay}) en ${storeName}`
+            : `🛠️ Ver precio hoy en ${storeName}`}
+        </span>
+        <span>↗</span>
+      </a>
+
+      {formattedDate && (
+        <p className="mt-1 text-[9.5px] text-slate-400 text-center">
+          Amazon.es actualizado: {formattedDate} · Sujeto a cambios
+        </p>
+      )}
+    </div>
+  );
+}
 
 export default function ArreglaTuDepaChatWidget() {
   const [isOpen, setIsOpen] = useState(false);
@@ -78,8 +208,26 @@ export default function ArreglaTuDepaChatWidget() {
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const pendingPromptRef = useRef<string | null>(null);
 
+  const changeRegion = useCallback((next: AmazonStoreRegion) => {
+    setRegion(next);
+    try {
+      window.localStorage.setItem("atd_amazon_region", next);
+      window.dispatchEvent(new CustomEvent(REGION_SYNC_EVENT, { detail: next }));
+    } catch {
+      // ignore
+    }
+  }, []);
+
   useEffect(() => {
     setRegion(detectUserAmazonRegion());
+    const onRegionSync = (ev: Event) => {
+      const next = (ev as CustomEvent<AmazonStoreRegion>).detail;
+      if (next === "US" || next === "ES") {
+        setRegion(next);
+      }
+    };
+    window.addEventListener(REGION_SYNC_EVENT, onRegionSync);
+
     try {
       const savedSession = localStorage.getItem(STORAGE_SESSION_KEY);
       if (savedSession) setSessionId(savedSession);
@@ -122,6 +270,7 @@ export default function ArreglaTuDepaChatWidget() {
       .catch(() => {});
 
     return () => {
+      window.removeEventListener(REGION_SYNC_EVENT, onRegionSync);
       if (t1) clearTimeout(t1);
       if (t2) clearTimeout(t2);
     };
@@ -389,10 +538,10 @@ export default function ArreglaTuDepaChatWidget() {
             </div>
 
             <div className="flex items-center gap-1">
-              <div className="hidden sm:flex items-center rounded-full bg-white/10 p-0.5 text-[10px] font-bold mr-1">
+              <div className="flex items-center rounded-full bg-white/10 p-0.5 text-[10px] font-bold mr-1">
                 <button
                   type="button"
-                  onClick={() => setRegion("US")}
+                  onClick={() => changeRegion("US")}
                   className={`px-1.5 py-0.5 rounded-full cursor-pointer ${
                     region === "US"
                       ? "bg-amber-400 text-slate-950"
@@ -403,7 +552,7 @@ export default function ArreglaTuDepaChatWidget() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => setRegion("ES")}
+                  onClick={() => changeRegion("ES")}
                   className={`px-1.5 py-0.5 rounded-full cursor-pointer ${
                     region === "ES"
                       ? "bg-amber-400 text-slate-950"
@@ -480,44 +629,15 @@ export default function ArreglaTuDepaChatWidget() {
                   m.recommendedProducts &&
                   m.recommendedProducts.length > 0 && (
                     <div className="space-y-2 pl-1">
-                      {m.recommendedProducts.map((prod) => {
-                        const prodUrl =
-                          region === "US" ? prod.urlUS : prod.urlES;
-                        return (
-                          <div
-                            key={prod.id}
-                            className="rounded-xl border border-amber-200 bg-amber-50/50 p-3"
-                          >
-                            <span className="inline-block rounded-full bg-[#0F172A] px-2 py-0.5 text-[10px] font-bold text-amber-300">
-                              {prod.badge}
-                            </span>
-                            <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
-                              {prod.title}
-                            </p>
-                            <p className="mt-0.5 text-[11px] text-slate-600 line-clamp-2">
-                              {prod.subtitle}
-                            </p>
-                            <a
-                              href={prodUrl}
-                              target="_blank"
-                              rel="nofollow sponsored noopener noreferrer"
-                              onClick={() =>
-                                trackClick("chat-product-card", {
-                                  session_id: sessionId,
-                                  article_slug: prod.id,
-                                  article_title: prod.title,
-                                  category: "amazon",
-                                  target_url: prodUrl,
-                                })
-                              }
-                              className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#D97706] px-3 py-2 text-xs font-extrabold text-white hover:bg-[#B45309] transition"
-                            >
-                              <span>🛠️ Ver precio hoy en {storeName}</span>
-                              <span>↗</span>
-                            </a>
-                          </div>
-                        );
-                      })}
+                      {m.recommendedProducts.map((prod) => (
+                        <ChatProductCardView
+                          key={prod.asin || prod.id}
+                          prod={prod}
+                          region={region}
+                          storeName={storeName}
+                          sessionId={sessionId}
+                        />
+                      ))}
                     </div>
                   )}
 
@@ -634,8 +754,8 @@ export default function ArreglaTuDepaChatWidget() {
             🛠️ ¿Buscas taladro, batería o broca compatible?
           </span>
           <span className="mt-0.5 block text-slate-600">
-            Dime tu presupuesto o modelo y te indico la opción exacta en Amazon
-            EE. UU.
+            Dime tu presupuesto o modelo y te indico la opción exacta en{" "}
+            {storeName}.
           </span>
         </button>
       )}
