@@ -29,7 +29,7 @@ export type ToolTier = {
 export default function ToolFinderBlock({ options }: { options: ToolTier[] }) {
   const [k, setK] = useState(options[0].key);
   const [ampHours, setAmpHours] = useState(2);
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());

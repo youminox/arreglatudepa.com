@@ -203,7 +203,7 @@ export default function ArreglaTuDepaChatWidget() {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const pendingPromptRef = useRef<string | null>(null);
@@ -211,7 +211,7 @@ export default function ArreglaTuDepaChatWidget() {
   const changeRegion = useCallback((next: AmazonStoreRegion) => {
     setRegion(next);
     try {
-      window.localStorage.setItem("atd_amazon_region", next);
+      window.localStorage.setItem("atd_amazon_region_v2", next);
       window.dispatchEvent(new CustomEvent(REGION_SYNC_EVENT, { detail: next }));
     } catch {
       // ignore
